@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
-import './globals.css'
+
 import { vazir } from '@/font'
+import './globals.css'
 
 export const metadata: Metadata = {
   title: 'وبسایت وکیل | خدمات حقوقی',
