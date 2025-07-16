@@ -1,13 +1,14 @@
 import Image from 'next/image'
-import React from 'react'
 
 import { AlignLeft } from 'lucide-react'
-
+import logo from '../../public/images/logo2.png'
 export default function Navbar() {
   return (
     <div className="bg-WHITE_95 shadow-navbarShadow2 flex items-center justify-between px-5 py-3.5 md:px-10 lg:px-14 xl:px-16 2xl:px-36">
       <div className="flex items-center gap-3">
-        <Image alt="" src={''} className="h-12 w-12 rounded-full bg-blue-600" />
+        <div className="flex h-12 w-12 items-center justify-center rounded-full bg-blue-600 p-2.5">
+          <Image alt="" src={logo} className="" />
+        </div>
         <div className="flex flex-col">
           <span className="text-2xl font-bold text-[#173cde]">دفتر وکالت</span>
           <span className="text-BLUE_RIBBON text-sm font-medium">
