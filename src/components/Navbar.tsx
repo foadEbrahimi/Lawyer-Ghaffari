@@ -6,7 +6,7 @@ import { AlignLeft } from 'lucide-react'
 
 export default function Navbar() {
   return (
-    <div className="bg-WHITE_95 shadow-navbarShadow2 flex items-center justify-between px-5 py-4 md:px-10 lg:px-14 xl:px-16 2xl:px-36">
+    <div className="bg-WHITE_95 shadow-navbarShadow2 flex items-center justify-between px-5 py-3.5 md:px-10 lg:px-14 xl:px-16 2xl:px-36">
       <div className="flex items-center gap-3">
         <Image
           alt=""
@@ -14,9 +14,7 @@ export default function Navbar() {
           className="h-12 w-12 rounded-full bg-blue-600"
         />
         <div className="flex flex-col">
-          <span className="text-[#173cde] text-2xl font-bold">
-            دفتر وکالت
-          </span>
+          <span className="text-2xl font-bold text-[#173cde]">دفتر وکالت</span>
           <span className="text-BLUE_RIBBON text-sm font-medium">
             مرضیه غفاری
           </span>
