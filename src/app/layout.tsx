@@ -4,8 +4,19 @@ import { vazir } from '@/font'
 import './globals.css'
 
 export const metadata: Metadata = {
-  title: 'وبسایت وکیل | خدمات حقوقی',
-  description: 'معرفی خدمات وکیل، سوابق و راه‌های ارتباط با ما',
+  title: 'مرضیه غفاری | وکیل پایه یک دادگستری',
+  description: 'وکالت و مشاوره حقوقی در دعاوی حقوقی و کیفری',
+  keywords: ['وکیل', 'وکالت', 'مشاوره حقوقی', 'مرضیه غفاری'],
+  authors: [{ name: 'مرضیه غفاری' }],
+  creator: 'مرضیه غفاری',
+  openGraph: {
+    title: 'مرضیه غفاری | وکیل و مشاور حقوقی',
+    description: 'وکالت و مشاوره حقوقی تخصصی',
+    url: 'https://domain.ir',
+    siteName: 'مرضیه غفاری',
+    locale: 'fa_IR',
+    type: 'website',
+  },
 }
 
 export default function RootLayout({
