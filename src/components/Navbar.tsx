@@ -1,7 +1,7 @@
 import Image from 'next/image'
 
 import { AlignLeft } from 'lucide-react'
-import logo from '../../public/images/logo2.png'
+import logo from '../../public/images/logo.png'
 export default function Navbar() {
   return (
     <div className="bg-WHITE_95 shadow-navbarShadow2 flex items-center justify-between px-5 py-3.5 md:px-10 lg:px-14 xl:px-16 2xl:px-36">
