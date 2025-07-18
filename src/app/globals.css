@@ -53,3 +53,7 @@
 .navbar-item:hover {
   color: var(--color-blue-ribbon);
 }
+
+#hero {
+  background: linear-gradient(45deg, #1a4ff2 0%, #2a6dfc 50%, #173cde 100%);
+}
