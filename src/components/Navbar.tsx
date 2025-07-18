@@ -19,7 +19,7 @@ export default function Navbar() {
       </div>
       <div className="hidden md:block">
         <ul className="text-oxford-blue flex items-center gap-10 font-medium [&>*]:cursor-pointer">
-          <a href="/" className="navbar-item">
+          <a href="" className="navbar-item">
             خانه
           </a>
           <a href="#biography" className="navbar-item">
