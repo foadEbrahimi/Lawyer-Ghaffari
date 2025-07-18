@@ -1,13 +1,14 @@
 import Image from 'next/image'
-
 import { AlignLeft } from 'lucide-react'
+
 import logo from '../../public/images/logo.png'
+
 export default function Navbar() {
   return (
     <div className="bg-white-95 shadow-navbarShadow2 flex items-center justify-between px-5 py-3.5 md:px-10 lg:px-14 xl:px-16 2xl:px-36">
       <div className="flex items-center gap-3">
         <div className="flex h-12 w-12 items-center justify-center rounded-full bg-blue-600 p-2.5">
-          <Image alt="" src={logo} className="" />
+          <Image alt="لوگو مرضیه غفاری" src={logo} />
         </div>
         <div className="flex flex-col">
           <span className="text-2xl font-bold text-[#173cde]">دفتر وکالت</span>
@@ -19,18 +20,16 @@ export default function Navbar() {
       <div className="hidden md:block">
         <ul className="text-oxford-blue flex items-center gap-10 font-medium [&>*]:cursor-pointer">
           <li className="navbar-item">خانه</li>
-          <li className="navbar-item">درباره ما</li>
-          <li className="navbar-item">خدمات</li>
-          <li className="navbar-item">نمونه کارها</li>
-          <li className="navbar-item">ارتباط با ما</li>
+          <li className="navbar-item">یبوگرافی</li>
+          <li className="navbar-item">خدمات حقوقی</li>
+          <li className="navbar-item">پرونده های موفق</li>
+          <li className="navbar-item">راه های ارتباط</li>
         </ul>
       </div>
-      <div>
-        <button className="hidden cursor-pointer rounded-full bg-gradient-to-r from-blue-500 to-blue-800 px-6 py-2 text-white transition-all duration-300 hover:scale-105 hover:from-blue-600 hover:to-blue-900 md:block">
-          مشاوره رایگان
-        </button>
-        <AlignLeft className="h-7 w-7 cursor-pointer md:hidden" />
-      </div>
+      <button className="hidden cursor-pointer rounded-full bg-gradient-to-r from-blue-500 to-blue-800 px-6 py-2 text-white transition-all duration-300 hover:scale-105 hover:from-blue-600 hover:to-blue-900 md:block">
+        مشاوره رایگان
+      </button>
+      <AlignLeft className="h-7 w-7 cursor-pointer md:hidden" />
     </div>
   )
 }
