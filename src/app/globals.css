@@ -1,5 +1,9 @@
 @import 'tailwindcss';
 
+html {
+  scroll-behavior: smooth;
+}
+
 @theme {
   --color-primary-50: oklch(98.5% 0.012 255.6);
   --color-primary-100: oklch(95.5% 0.027 255.6);
