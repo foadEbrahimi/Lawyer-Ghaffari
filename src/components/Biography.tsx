@@ -32,7 +32,7 @@ export default function Biography() {
             حقوقی با کیفیت ارائه داده‌اند.
           </p>
 
-          <div className="flex items-center gap-1">
+          <div className="flex items-center gap-1 sm:gap-5">
             <div className="bg-zumthor flex w-1/3 flex-col items-center gap-2 rounded-lg px-5 py-3 sm:w-fit sm:flex-row">
               <GraduationCap className="stroke-blue-ribbon size-6 md:size-8" />
               <div className="flex flex-col items-center sm:items-start">
