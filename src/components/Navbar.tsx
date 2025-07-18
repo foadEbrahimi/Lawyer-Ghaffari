@@ -19,8 +19,12 @@ export default function Navbar() {
       </div>
       <div className="hidden md:block">
         <ul className="text-oxford-blue flex items-center gap-10 font-medium [&>*]:cursor-pointer">
-          <li className="navbar-item">خانه</li>
-          <li className="navbar-item">یبوگرافی</li>
+          <a href="/" className="navbar-item">
+            خانه
+          </a>
+          <a href="#biography" className="navbar-item">
+            یبوگرافی
+          </a>
           <li className="navbar-item">خدمات حقوقی</li>
           <li className="navbar-item">پرونده های موفق</li>
           <li className="navbar-item">راه های ارتباط</li>
