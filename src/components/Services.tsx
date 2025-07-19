@@ -2,7 +2,7 @@ import { BookUser, Check, Scale } from 'lucide-react'
 
 export default function Services() {
   return (
-    <div className="flex h-screen flex-col items-center px-5 py-10 md:px-10 lg:px-14 xl:px-16 2xl:px-36">
+    <div id="services" className="flex h-screen flex-col items-center px-5 py-10 md:px-10 lg:px-14 xl:px-16 2xl:px-36">
       <span className="text-persian-blue bg-pattents-blue mb-4 rounded-full px-5 py-2 text-sm font-medium">
         خدمات تخصصی
       </span>

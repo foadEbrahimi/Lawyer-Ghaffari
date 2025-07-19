@@ -25,7 +25,9 @@ export default function Navbar() {
           <a href="#biography" className="navbar-item">
             یبوگرافی
           </a>
-          <li className="navbar-item">خدمات حقوقی</li>
+          <a href="#services" className="navbar-item">
+            خدمات حقوقی
+          </a>
           <li className="navbar-item">پرونده های موفق</li>
           <li className="navbar-item">راه های ارتباط</li>
         </ul>
