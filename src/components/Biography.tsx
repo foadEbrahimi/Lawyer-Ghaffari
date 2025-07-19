@@ -9,7 +9,10 @@ export default function Biography() {
       id="biography"
       className="flex min-h-screen flex-col items-center justify-center px-5 py-10 md:px-10 lg:px-14 xl:px-16 2xl:px-36"
     >
-      <span className="text-persian-blue border-b-2 border-dodger-blue pb-2 mb-10 text-3xl font-bold xl:mb-20">
+      <span className="text-persian-blue bg-pattents-blue mb-4 rounded-full px-5 py-2 text-sm font-medium">
+        درباره من
+      </span>
+      <span className="text-persian-blue border-dodger-blue mb-10 rounded-lg border-b-4 pb-2 text-3xl font-bold xl:mb-16">
         بیوگرافی
       </span>
       <div className="flex flex-col items-center gap-5 md:flex-row">
