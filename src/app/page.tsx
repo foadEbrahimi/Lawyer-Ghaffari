@@ -1,6 +1,7 @@
 import Biography from '@/components/Biography'
 import Hero from '@/components/Hero'
 import Navbar from '@/components/Navbar'
+import Services from '@/components/Services'
 
 export default function page() {
   return (
@@ -8,6 +9,7 @@ export default function page() {
       <Navbar />
       <Hero />
       <Biography />
+      <Services />
     </div>
   )
 }
