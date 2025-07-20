@@ -9,7 +9,7 @@ export default function Hero() {
   return (
     <div
       id="hero"
-      className="flex min-h-[89.2dvh] flex-col gap-5 px-5 py-10 md:flex-row md:items-center md:justify-between md:px-10 lg:px-14 xl:px-16 2xl:px-36"
+      className="flex min-h-[89.1dvh] flex-col gap-5 px-5 py-10 md:flex-row md:items-center md:justify-between md:px-10 lg:px-14 xl:px-16 2xl:px-36"
     >
       <div className="md:w-1/2">
         <div className="mb-8 flex w-fit items-center gap-1 rounded-full border border-white/20 bg-white/10 px-4 py-2 font-medium text-white backdrop-blur-lg">

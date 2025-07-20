@@ -4,7 +4,7 @@ export default function Services() {
   return (
     <div
       id="services"
-      className="flex min-h-screen bg-gray-50 flex-col items-center px-5 py-10 md:px-10 lg:px-14 xl:px-16 2xl:px-36"
+      className="my-10 flex min-h-screen flex-col md:my-0 items-center justify-center bg-gray-50 px-5 py-10 md:px-10 lg:px-14 xl:px-16 2xl:px-36"
     >
       <span className="text-persian-blue bg-pattents-blue mb-4 rounded-full px-5 py-2 text-sm font-medium">
         خدمات تخصصی
