@@ -2,6 +2,7 @@ import Biography from '@/components/Biography'
 import Hero from '@/components/Hero'
 import Navbar from '@/components/Navbar'
 import Services from '@/components/Services'
+import SuccessCases from '@/components/SuccessCases'
 
 export default function page() {
   return (
@@ -10,6 +11,7 @@ export default function page() {
       <Hero />
       <Biography />
       <Services />
+      <SuccessCases />
     </div>
   )
 }
