@@ -2,15 +2,18 @@ import { BookUser, Check, Scale } from 'lucide-react'
 
 export default function Services() {
   return (
-    <div id="services" className="flex h-screen flex-col items-center px-5 py-10 md:px-10 lg:px-14 xl:px-16 2xl:px-36">
+    <div
+      id="services"
+      className="flex h-screen flex-col items-center px-5 py-10 md:px-10 lg:px-14 xl:px-16 2xl:px-36"
+    >
       <span className="text-persian-blue bg-pattents-blue mb-4 rounded-full px-5 py-2 text-sm font-medium">
         خدمات تخصصی
       </span>
       <span className="text-persian-blue border-dodger-blue mb-4 rounded-lg border-b-4 pb-2 text-3xl font-bold">
         خدمات حقوقی
       </span>
-      <div className="mt-10 grid w-full items-center gap-10 md:grid-cols-3">
-        <div className="group flex h-full flex-col items-center rounded-2xl px-4 py-5 shadow-lg">
+      <div className="mt-10 flex w-full items-center justify-center gap-6">
+        <div className="group flex h-full max-w-[350px] flex-col items-center rounded-2xl border border-black/5 px-4 py-7 shadow-lg transition-all duration-300 hover:shadow-2xl">
           <div className="mb-6 w-fit rounded-xl bg-gradient-to-tr from-[#2A6DFC] to-[#1A4FF2] p-5 transition-all duration-300 group-hover:scale-110">
             <Scale className="size-9 text-white" />
           </div>
@@ -44,7 +47,7 @@ export default function Services() {
             مشاوره رایگان
           </button>
         </div>
-        <div className="group flex h-full flex-col items-center rounded-2xl px-4 py-5 shadow-lg">
+        <div className="group flex h-full max-w-[350px] flex-col items-center rounded-2xl border border-black/5 px-4 py-7 shadow-lg transition-all duration-300 hover:shadow-2xl">
           <div className="mb-6 w-fit rounded-xl bg-gradient-to-tr from-[#22C55E] to-[#16A34A] p-5 transition-all duration-300 group-hover:scale-110">
             <BookUser className="size-9 text-white" />
           </div>
@@ -78,7 +81,7 @@ export default function Services() {
             مشاوره محرمانه
           </button>
         </div>
-        <div className="group flex h-full flex-col items-center rounded-2xl px-4 py-5 shadow-lg">
+        <div className="group flex h-full max-w-[350px] flex-col items-center rounded-2xl border border-black/5 px-4 py-7 shadow-lg transition-all duration-300 hover:shadow-2xl">
           <div className="mb-6 w-fit rounded-xl bg-gradient-to-tr from-[#EF4444] to-[#DC2626] p-5 transition-all duration-300 group-hover:scale-110">
             <BookUser className="size-9 text-white" />
           </div>
