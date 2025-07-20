@@ -4,7 +4,7 @@ export default function Services() {
   return (
     <div
       id="services"
-      className="flex h-screen flex-col items-center px-5 py-10 md:px-10 lg:px-14 xl:px-16 2xl:px-36"
+      className="flex min-h-screen bg-gray-50 flex-col items-center px-5 py-10 md:px-10 lg:px-14 xl:px-16 2xl:px-36"
     >
       <span className="text-persian-blue bg-pattents-blue mb-4 rounded-full px-5 py-2 text-sm font-medium">
         خدمات تخصصی
@@ -12,7 +12,7 @@ export default function Services() {
       <span className="text-persian-blue border-dodger-blue mb-4 rounded-lg border-b-4 pb-2 text-3xl font-bold">
         خدمات حقوقی
       </span>
-      <div className="mt-10 flex w-full items-center justify-center gap-6">
+      <div className="mt-10 flex w-full flex-col items-center justify-center gap-6 sm:flex-row">
         <div className="group flex h-full max-w-[350px] flex-col items-center rounded-2xl border border-black/5 px-4 py-7 shadow-lg transition-all duration-300 hover:shadow-2xl">
           <div className="mb-6 w-fit rounded-xl bg-gradient-to-tr from-[#2A6DFC] to-[#1A4FF2] p-5 transition-all duration-300 group-hover:scale-110">
             <Scale className="size-9 text-white" />
@@ -24,12 +24,11 @@ export default function Services() {
             ارائه مشاوره و خدمات حقوقی در زمینه‌های مختلف شامل حقوق تجاری،
             قراردادها، املاک و دعاوی حقوقی عمومی
           </p>
-          <ul className="text-oxford-blue mb-8 space-y-3 self-start font-normal">
+          <ul className="text-oxford-blue mb-8 space-y-3 self-start text-[14px] font-normal md:text-base">
             <li className="flex items-center gap-2">
               <Check className="text-dodger-blue size-6" />
               تنظیم و بررسی قراردادها
             </li>
-
             <li className="flex items-center gap-2">
               <Check className="text-dodger-blue size-6" />
               مشاوره حقوق تجاری
@@ -58,7 +57,7 @@ export default function Services() {
             تخصص در امور خانوادگی شامل طلاق، حضانت، نفقه، مهریه و سایر مسائل
             مربوط به روابط خانوادگی با رویکرد حساس و دلسوزانه
           </p>
-          <ul className="text-oxford-blue mb-8 space-y-3 self-start font-normal">
+          <ul className="text-oxford-blue mb-8 space-y-3 self-start text-[14px] font-normal md:text-base">
             <li className="flex items-center gap-2">
               <Check className="size-6 text-[#22C55E]" />
               دعاوی طلاق و خلع
@@ -92,7 +91,7 @@ export default function Services() {
             دفاع قوی و حرفه‌ای از متهمان در پرونده‌های کیفری، جرایم مالی و
             اقتصادی با تجربه گسترده در دادگاه‌های کیفری
           </p>
-          <ul className="text-oxford-blue mb-8 space-y-3 self-start font-normal">
+          <ul className="text-oxford-blue mb-8 space-y-3 self-start text-[14px] font-normal md:text-base">
             <li className="flex items-center gap-2">
               <Check className="size-6 text-[#EF4444]" />
               دفاع در جرایم مالی
