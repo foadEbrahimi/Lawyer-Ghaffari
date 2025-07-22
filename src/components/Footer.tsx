@@ -19,31 +19,41 @@ export default function Footer() {
             <div>
               <h4 className="mb-4 text-lg font-semibold">دسترسی سریع</h4>
               <ul className="flex flex-col gap-2">
-                <a href="">
-                  <span className="cursor-pointer text-gray-300 transition duration-300 hover:text-white">
-                    خانه
-                  </span>
-                </a>
-                <a href="#biography">
-                  <span className="cursor-pointer text-gray-300 transition duration-300 hover:text-white">
-                    بیوگرافی
-                  </span>
-                </a>
-                <a href="#services">
-                  <span className="cursor-pointer text-gray-300 transition duration-300 hover:text-white">
-                    خدمات حقوقی
-                  </span>
-                </a>
-                <a href="#case-studies">
-                  <span className="cursor-pointer text-gray-300 transition duration-300 hover:text-white">
-                    پرونده های موفق
-                  </span>
-                </a>
-                <a href="#contact">
-                  <span className="cursor-pointer text-gray-300 transition duration-300 hover:text-white">
-                    راه های ارتباط
-                  </span>
-                </a>
+                <li>
+                  <a href="">
+                    <span className="cursor-pointer text-gray-300 transition duration-300 hover:text-white">
+                      خانه
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#biography">
+                    <span className="cursor-pointer text-gray-300 transition duration-300 hover:text-white">
+                      بیوگرافی
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#services">
+                    <span className="cursor-pointer text-gray-300 transition duration-300 hover:text-white">
+                      خدمات حقوقی
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#case-studies">
+                    <span className="cursor-pointer text-gray-300 transition duration-300 hover:text-white">
+                      پرونده های موفق
+                    </span>
+                  </a>
+                </li>
+                <li>
+                  <a href="#contact">
+                    <span className="cursor-pointer text-gray-300 transition duration-300 hover:text-white">
+                      راه های ارتباط
+                    </span>
+                  </a>
+                </li>
               </ul>
             </div>
 

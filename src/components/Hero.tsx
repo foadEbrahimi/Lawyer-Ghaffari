@@ -58,6 +58,7 @@ export default function Hero() {
         <div className="relative h-[500px] w-[400px] rounded-2xl border border-white/20 bg-white/10 p-5 backdrop-blur-md">
           <Image
             src={person}
+            loading="eager"
             alt="عکس وکیل مرضیه غفاری"
             className="h-full w-full rounded-2xl object-cover"
           />
