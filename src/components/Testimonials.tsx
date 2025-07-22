@@ -43,9 +43,9 @@ export default function Testimonials() {
             </div>
           </div>
           <blockquote className="text-oxford-blue mt-8 mb-8 text-xl leading-8 font-semibold">
-            "دکتر غفاری با تخصص و تجربه بالای خود، توانست اختلاف حقوقی شرکت ما
-            را در کوتاه‌ترین زمان ممکن حل کند. رویکرد حرفه‌ای و دقت در جزئیات
-            ایشان واقعاً قابل تحسین است."
+            دکتر غفاری با تخصص و تجربه بالای خود، توانست اختلاف حقوقی شرکت ما را
+            در کوتاه‌ترین زمان ممکن حل کند. رویکرد حرفه‌ای و دقت در جزئیات ایشان
+            واقعاً قابل تحسین است.
           </blockquote>
           <span className="text-persian-blue bg-pattents-blue rounded-full px-4 py-2 text-sm font-medium">
             حقوق تجاری
