@@ -3,18 +3,11 @@
 html {
   scroll-behavior: smooth;
 }
+::-webkit-inner-spin-button {
+  display: none;
+}
 
 @theme {
-  --color-primary-50: oklch(98.5% 0.012 255.6);
-  --color-primary-100: oklch(95.5% 0.027 255.6);
-  --color-primary-200: oklch(90.5% 0.048 255.6);
-  --color-primary-300: oklch(82.5% 0.099 255.6);
-  --color-primary-400: oklch(71.5% 0.166 255.6);
-  --color-primary-500: oklch(60.5% 0.203 255.6);
-  --color-primary-600: oklch(52.5% 0.188 255.6);
-  --color-primary-700: oklch(44.5% 0.162 255.6);
-  --color-primary-800: oklch(38.5% 0.142 255.6);
-  --color-primary-900: oklch(33.5% 0.116 255.6);
   --color-athens-gray: rgb(249, 250, 251);
   --color-blue-ribbon: rgb(26, 79, 242);
   --color-bright-sun: rgb(253, 224, 71);
