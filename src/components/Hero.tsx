@@ -32,10 +32,10 @@ export default function Hero() {
             <CalendarCheck className="h-5 w-5" />
             مشاوره رایگان
           </button>
-          <button className="hover:bg-white-10 flex cursor-pointer items-center justify-center gap-1.5 rounded-full border border-white px-6 py-4 text-lg font-bold text-white transition-all duration-300 hover:-translate-y-1.5">
+          <a href='#services' className="hover:bg-white-10 flex cursor-pointer items-center justify-center gap-1.5 rounded-full border border-white px-6 py-4 text-lg font-bold text-white transition-all duration-300 hover:-translate-y-1.5">
             <Play fill="white" className="h-5 w-5" />
             خدمات ما
-          </button>
+          </a>
         </div>
         <div className="mt-8 flex items-center gap-8">
           <div className="flex flex-col items-center">
@@ -59,7 +59,6 @@ export default function Hero() {
             alt="lawyer photo"
             className="h-full w-full rounded-2xl object-cover"
           />
-          {/* <div className="h-full w-full rounded-2xl bg-red-200"></div> */}
           <div className="absolute -right-2 -bottom-4 flex w-[150px] items-center justify-center gap-4 rounded-2xl border border-white/20 bg-white/10 py-4 text-sm font-medium text-white backdrop-blur-xl md:-right-5">
             <span className="h-3 w-3 animate-pulse rounded-full bg-green-500"></span>
             آماده پاسخگویی
