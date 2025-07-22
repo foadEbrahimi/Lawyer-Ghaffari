@@ -22,16 +22,16 @@ export default function Navbar() {
           <a href="" className="navbar-item">
             خانه
           </a>
-          <a href="/#biography" className="navbar-item">
-            بیوگرافی
+          <a href="&quot;biography" className="navbar-item">
+            یبوگرافی
           </a>
-          <a href="/#services" className="navbar-item">
+          <a href="#services" className="navbar-item">
             خدمات حقوقی
           </a>
-          <a href="/#success-cases" className="navbar-item">
+          <a href="#success-cases" className="navbar-item">
             پرونده های موفق
           </a>
-          <a href="/#contact" className="navbar-item">
+          <a href="#contact" className="navbar-item">
             راه های ارتباط
           </a>
         </ul>
