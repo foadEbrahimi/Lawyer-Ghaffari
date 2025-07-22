@@ -1,48 +1,45 @@
 import {
-  Instagram,
-  InstagramIcon,
-  Linkedin,
-  Mail,
-  Map,
-  MapPin,
-  Phone,
-  PhoneCall,
   Send,
+  Linkedin,
+  MapPin,
+  PhoneCall,
+  Mail,
+  Instagram,
 } from 'lucide-react'
-import React from 'react'
 
 export default function Contact() {
   return (
-    <div
+    <section
       id="contact"
       className="flex min-h-screen flex-col items-center justify-center px-5 py-10 md:px-10 lg:px-14 xl:px-16 2xl:px-36"
+      aria-label="راه‌های ارتباطی"
     >
       <span className="text-persian-blue bg-pattents-blue mb-4 rounded-full px-5 py-2 text-sm font-medium">
         راه‌های ارتباطی
       </span>
-      <span className="text-persian-blue border-dodger-blue mb-10 rounded-lg border-b-4 pb-2 text-3xl font-bold xl:mb-14">
+      <h2 className="text-persian-blue border-dodger-blue mb-10 rounded-lg border-b-4 pb-2 text-3xl font-bold xl:mb-14">
         ارتباط با من
-      </span>
+      </h2>
       <div className="flex w-full flex-col items-center gap-8 sm:flex-row">
-        <div className="flex h-[16rem] w-full flex-col items-center rounded-xl border border-black/5 p-3 py-8 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl md:w-1/3">
+        <article className="flex h-[16rem] w-full flex-col items-center rounded-xl border border-black/5 p-3 py-8 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl md:w-1/3">
           <div className="bg-blue-ribbon flex min-h-16 min-w-16 items-center justify-center rounded-full">
             <MapPin className="size-8 text-white" />
           </div>
-          <span className="text-persian-blue mt-4 text-2xl font-bold">
+          <h3 className="text-persian-blue mt-4 text-2xl font-bold">
             آدرس دفتر
-          </span>
+          </h3>
           <p className="mt-3 text-center leading-relaxed font-medium text-gray-600">
             تهران، میدان رسالت انتهای دردشت میدان شقایق جنب بانک کشاورزی پلاک ۱۵
-            طبفه فوقانی دفترخانه
+            طبقه فوقانی دفترخانه
           </p>
-        </div>
-        <div className="flex h-[16rem] w-full flex-col items-center rounded-xl border border-black/5 p-3 py-8 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl md:w-1/3">
+        </article>
+        <article className="flex h-[16rem] w-full flex-col items-center rounded-xl border border-black/5 p-3 py-8 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl md:w-1/3">
           <div className="bg-blue-ribbon flex h-16 w-16 items-center justify-center rounded-full">
             <PhoneCall className="size-8 text-white" />
           </div>
-          <span className="text-persian-blue mt-4 text-2xl font-bold">
+          <h3 className="text-persian-blue mt-4 text-2xl font-bold">
             شماره تماس
-          </span>
+          </h3>
           <span dir="ltr" className="mt-3 font-medium text-gray-600">
             +9802177935324
           </span>
@@ -52,28 +49,24 @@ export default function Contact() {
           <span dir="ltr" className="font-medium text-gray-600">
             +49015906105113
           </span>
-        </div>
-        <div className="flex h-[16rem] w-full flex-col items-center rounded-xl border border-black/5 p-3 py-8 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl md:w-1/3">
+        </article>
+        <article className="flex h-[16rem] w-full flex-col items-center rounded-xl border border-black/5 p-3 py-8 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl md:w-1/3">
           <div className="bg-blue-ribbon flex min-h-16 min-w-16 items-center justify-center rounded-full">
             <Mail className="size-8 text-white" />
           </div>
-          <span className="text-persian-blue mt-4 text-2xl font-bold">
-            ایمیل
-          </span>
+          <h3 className="text-persian-blue mt-4 text-2xl font-bold">ایمیل</h3>
           <span className="mt-3 font-medium text-gray-600">
             info@lawyer-example.com
           </span>
           <span className="mt-1 font-medium text-gray-600">
             info@lawyer-example.com
           </span>
-        </div>
+        </article>
       </div>
       <div className="mt-10 flex w-full flex-col gap-10 md:flex-row">
-        <div className="w-full rounded-xl bg-white px-10 py-7 shadow-lg md:w-7/12">
-          <span className="text-persian-blue text-2xl font-bold">
-            ارسال پیام
-          </span>
-          <div className="mt-5 flex w-full flex-col gap-4">
+        <article className="w-full rounded-xl bg-white px-10 py-7 shadow-lg md:w-7/12">
+          <h3 className="text-persian-blue text-2xl font-bold">ارسال پیام</h3>
+          <form className="mt-5 flex w-full flex-col gap-4">
             <div className="flex items-center gap-5">
               <div className="flex w-1/2 flex-col gap-2">
                 <label htmlFor="name" className="text-lg">
@@ -111,17 +104,18 @@ export default function Contact() {
                 className="max-h-[9rem] min-h-[7rem] rounded-lg border border-black/20 p-2 outline-none focus:ring focus:ring-blue-700"
               />
             </div>
-            <button className="bg-blue-ribbon hover:bg-persian-blue mt-3 flex w-full cursor-pointer items-center justify-center gap-2 rounded-lg p-3 text-white transition-all duration-300 hover:scale-105">
+            <button
+              type="submit"
+              className="bg-blue-ribbon hover:bg-persian-blue mt-3 flex w-full cursor-pointer items-center justify-center gap-2 rounded-lg p-3 text-white transition-all duration-300 hover:scale-105"
+            >
               <Send />
               ارسال پیام
             </button>
-          </div>
-        </div>
+          </form>
+        </article>
         <div className="flex w-full flex-col gap-5 md:w-5/12">
-          <div className="h-fit w-full rounded-xl bg-white px-4 py-9 shadow-lg md:px-6">
-            <span className="text-blue-ribbon text-2xl font-bold">
-              ساعت کاری
-            </span>
+          <article className="h-fit w-full rounded-xl bg-white px-4 py-9 shadow-lg md:px-6">
+            <h3 className="text-blue-ribbon text-2xl font-bold">ساعت کاری</h3>
             <div className="mt-3 flex items-center justify-between rounded-lg bg-[#F9FAFB] py-2">
               <span className="px-4 py-2 text-lg font-medium">
                 شنبه تا چهارشنبه
@@ -136,25 +130,45 @@ export default function Contact() {
                 تعطیل
               </span>
             </div>
-          </div>
-          <div className="h-fit w-full rounded-xl bg-white px-4 py-9 shadow-lg md:px-6">
-            <span className="text-blue-ribbon text-2xl font-bold">
+          </article>
+          <article className="h-fit w-full rounded-xl bg-white px-4 py-9 shadow-lg md:px-6">
+            <h3 className="text-blue-ribbon text-2xl font-bold">
               شبکه‌های اجتماعی
-            </span>
+            </h3>
             <div className="mt-4 grid grid-cols-2 items-center gap-5">
-              <div className="col-span-1 flex cursor-pointer items-center justify-center gap-2 rounded-xl bg-blue-50 p-4 transition-colors hover:bg-blue-100">
+              <a
+                href="https://t.me/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="col-span-1 flex cursor-pointer items-center justify-center gap-2 rounded-xl bg-blue-50 p-4 transition-colors hover:bg-blue-100"
+              >
                 <Send className="text-blue-600" />
                 <span className="font-medium text-blue-600">تلگرام</span>
-              </div>
-              <div className="col-span-1 flex cursor-pointer items-center justify-center gap-2 rounded-xl bg-pink-50 p-4 transition-colors hover:bg-pink-100">
-                <InstagramIcon className="text-pink-600" />
+              </a>
+              <a
+                href="https://instagram.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="col-span-1 flex cursor-pointer items-center justify-center gap-2 rounded-xl bg-pink-50 p-4 transition-colors hover:bg-pink-100"
+              >
+                <Instagram className="text-pink-600" />
                 <span className="font-medium text-pink-600">اینستاگرام</span>
-              </div>
-              <div className="col-span-1 flex cursor-pointer items-center justify-center gap-2 rounded-xl bg-blue-50 p-4 transition-colors hover:bg-blue-100">
+              </a>
+              <a
+                href="https://linkedin.com/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="col-span-1 flex cursor-pointer items-center justify-center gap-2 rounded-xl bg-blue-50 p-4 transition-colors hover:bg-blue-100"
+              >
                 <Linkedin className="text-blue-700" />
                 <span className="text-blue-ribbon font-medium">لینکدین</span>
-              </div>
-              <div className="col-span-1 flex cursor-pointer items-center justify-center gap-2 rounded-xl bg-green-50 p-4 transition-colors hover:bg-green-100">
+              </a>
+              <a
+                href="https://wa.me/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="col-span-1 flex cursor-pointer items-center justify-center gap-2 rounded-xl bg-green-50 p-4 transition-colors hover:bg-green-100"
+              >
                 <svg
                   aria-hidden="true"
                   className="h-6 w-6 text-green-600"
@@ -164,7 +178,6 @@ export default function Contact() {
                   role="img"
                   xmlns="http://www.w3.org/2000/svg"
                   viewBox="0 0 448 512"
-                  data-fa-i2svg=""
                 >
                   <path
                     fill="currentColor"
@@ -172,11 +185,11 @@ export default function Contact() {
                   ></path>
                 </svg>
                 <span className="font-medium text-green-600">واتساپ</span>
-              </div>
+              </a>
             </div>
-          </div>
+          </article>
         </div>
       </div>
-    </div>
+    </section>
   )
 }
