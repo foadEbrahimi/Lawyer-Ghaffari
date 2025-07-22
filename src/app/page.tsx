@@ -3,6 +3,7 @@ import Hero from '@/components/Hero'
 import Navbar from '@/components/Navbar'
 import Services from '@/components/Services'
 import SuccessCases from '@/components/SuccessCases'
+import Testimonials from '@/components/Testimonials'
 
 export default function page() {
   return (
@@ -12,6 +13,7 @@ export default function page() {
       <Biography />
       <Services />
       <SuccessCases />
+      <Testimonials />
     </div>
   )
 }
