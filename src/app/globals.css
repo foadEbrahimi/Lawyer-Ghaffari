@@ -24,6 +24,10 @@ html {
   --color-white-20: rgba(255, 255, 255, 0.2);
   --color-white-95: rgba(255, 255, 255, 0.95);
   --color-zumthor: rgb(248, 248, 248);
+  --color-yellow-custom: rgb(250, 204, 21);
+  --color-light-blue: #d9e7ff;
+  --color-light-green: #f0fdf4;
+  --color-dark-gray: #4b5563;
   --shadow-navbarShadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.1);
   --shadow-navbarShadow2: 0px 4px 6px -4px rgba(0, 0, 0, 0.1);
 }

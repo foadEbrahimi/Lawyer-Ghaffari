@@ -18,7 +18,7 @@ export default function Testimonials() {
       <div className="flex h-full w-full items-start gap-5">
         <article className="relative h-[470px] w-7/12 overflow-hidden rounded-xl border border-black/5 p-10 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
           <div className="absolute -top-16 -right-16 h-32 w-32 rounded-full bg-black/5"></div>
-          <div className="absolute -bottom-20 -left-20 h-32 w-32 rounded-full bg-[#D9E7FF]"></div>
+          <div className="bg-light-blue absolute -bottom-20 -left-20 h-32 w-32 rounded-full"></div>
           <div className="flex items-center gap-4">
             <Image
               src={img}
@@ -29,16 +29,16 @@ export default function Testimonials() {
               <span className="text-oxford-blue text-2xl font-bold">
                 علی محمدی
               </span>
-              <span className="text-[#4B5563]">مدیرعامل شرکت آرمان</span>
+              <span className="text-dark-gray">مدیرعامل شرکت آرمان</span>
               <div
                 className="flex items-center gap-1"
                 aria-label="امتیاز ۵ ستاره"
               >
-                <Star className="size-4.5 fill-[#FACC15] text-[#FACC15]" />
-                <Star className="size-4.5 fill-[#FACC15] text-[#FACC15]" />
-                <Star className="size-4.5 fill-[#FACC15] text-[#FACC15]" />
-                <Star className="size-4.5 fill-[#FACC15] text-[#FACC15]" />
-                <Star className="size-4.5 fill-[#FACC15] text-[#FACC15]" />
+                <Star className="fill-yellow-custom text-yellow-custom size-4.5" />
+                <Star className="fill-yellow-custom text-yellow-custom size-4.5" />
+                <Star className="fill-yellow-custom text-yellow-custom size-4.5" />
+                <Star className="fill-yellow-custom text-yellow-custom size-4.5" />
+                <Star className="fill-yellow-custom text-yellow-custom size-4.5" />
               </div>
             </div>
           </div>
@@ -61,18 +61,18 @@ export default function Testimonials() {
               />
               <div className="flex flex-col gap-1">
                 <span className="text-oxford-blue font-bold">علی محمدی</span>
-                <span className="text-sm text-[#4B5563]">
+                <span className="text-dark-gray text-sm">
                   مدیرعامل شرکت آرمان
                 </span>
                 <div
                   className="flex items-center gap-1"
                   aria-label="امتیاز ۵ ستاره"
                 >
-                  <Star className="size-3 fill-[#FACC15] text-[#FACC15]" />
-                  <Star className="size-3 fill-[#FACC15] text-[#FACC15]" />
-                  <Star className="size-3 fill-[#FACC15] text-[#FACC15]" />
-                  <Star className="size-3 fill-[#FACC15] text-[#FACC15]" />
-                  <Star className="size-3 fill-[#FACC15] text-[#FACC15]" />
+                  <Star className="fill-yellow-custom text-yellow-custom size-3" />
+                  <Star className="fill-yellow-custom text-yellow-custom size-3" />
+                  <Star className="fill-yellow-custom text-yellow-custom size-3" />
+                  <Star className="fill-yellow-custom text-yellow-custom size-3" />
+                  <Star className="fill-yellow-custom text-yellow-custom size-3" />
                 </div>
               </div>
             </div>
@@ -80,7 +80,7 @@ export default function Testimonials() {
               در پرونده طلاق من، دکتر غفاری با صبر و حوصله تمام مراحل را توضیح
               داد و حقوق من و فرزندم را تأمین کرد.
             </blockquote>
-            <span className="rounded-lg bg-[#F0FDF4] px-4 py-2 text-sm font-medium text-[#15803D]">
+            <span className="bg-light-green rounded-lg px-4 py-2 text-sm font-medium text-[#15803D]">
               حقوق خانواده
             </span>
           </article>
@@ -93,18 +93,18 @@ export default function Testimonials() {
               />
               <div className="flex flex-col gap-1">
                 <span className="text-oxford-blue font-bold">علی محمدی</span>
-                <span className="text-sm text-[#4B5563]">
+                <span className="text-dark-gray text-sm">
                   مدیرعامل شرکت آرمان
                 </span>
                 <div
                   className="flex items-center gap-1"
                   aria-label="امتیاز ۵ ستاره"
                 >
-                  <Star className="size-3 fill-[#FACC15] text-[#FACC15]" />
-                  <Star className="size-3 fill-[#FACC15] text-[#FACC15]" />
-                  <Star className="size-3 fill-[#FACC15] text-[#FACC15]" />
-                  <Star className="size-3 fill-[#FACC15] text-[#FACC15]" />
-                  <Star className="size-3 fill-[#FACC15] text-[#FACC15]" />
+                  <Star className="fill-yellow-custom text-yellow-custom size-3" />
+                  <Star className="fill-yellow-custom text-yellow-custom size-3" />
+                  <Star className="fill-yellow-custom text-yellow-custom size-3" />
+                  <Star className="fill-yellow-custom text-yellow-custom size-3" />
+                  <Star className="fill-yellow-custom text-yellow-custom size-3" />
                 </div>
               </div>
             </div>
