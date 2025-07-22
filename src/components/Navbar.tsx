@@ -22,7 +22,7 @@ export default function Navbar() {
           <a href="" className="navbar-item">
             خانه
           </a>
-          <a href="&quot;biography" className="navbar-item">
+          <a href="#biography" className="navbar-item">
             یبوگرافی
           </a>
           <a href="#services" className="navbar-item">
