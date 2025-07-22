@@ -15,7 +15,7 @@ export default function Contact() {
   return (
     <div
       id="contact"
-      className="flex min-h-screen flex-col items-center justify-center bg-gray-50 px-5 py-10 md:px-10 lg:px-14 xl:px-16 2xl:px-36"
+      className="flex min-h-screen flex-col items-center justify-center px-5 py-10 md:px-10 lg:px-14 xl:px-16 2xl:px-36"
     >
       <span className="text-persian-blue bg-pattents-blue mb-4 rounded-full px-5 py-2 text-sm font-medium">
         راه‌های ارتباطی
@@ -23,7 +23,6 @@ export default function Contact() {
       <span className="text-persian-blue border-dodger-blue mb-10 rounded-lg border-b-4 pb-2 text-3xl font-bold xl:mb-14">
         ارتباط با من
       </span>
-
       <div className="flex w-full flex-col items-center gap-8 sm:flex-row">
         <div className="flex h-[16rem] w-full flex-col items-center rounded-xl border border-black/5 p-3 py-8 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl md:w-1/3">
           <div className="bg-blue-ribbon flex min-h-16 min-w-16 items-center justify-center rounded-full">
@@ -33,8 +32,8 @@ export default function Contact() {
             آدرس دفتر
           </span>
           <p className="mt-3 text-center leading-relaxed font-medium text-gray-600">
-            تهران، خیابان ولیعصر، بالاتر از میدان ونک، برج آسمان، طبقه ۱۲، واحد
-            ۱۲۳
+            تهران، میدان رسالت انتهای دردشت میدان شقایق جنب بانک کشاورزی پلاک ۱۵
+            طبفه فوقانی دفترخانه
           </p>
         </div>
         <div className="flex h-[16rem] w-full flex-col items-center rounded-xl border border-black/5 p-3 py-8 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl md:w-1/3">
@@ -44,8 +43,15 @@ export default function Contact() {
           <span className="text-persian-blue mt-4 text-2xl font-bold">
             شماره تماس
           </span>
-          <span className="mt-3 font-medium text-gray-600">۰۲۱-۸۸۶۶۵۵۴۴</span>
-          <span className="mt-1 font-medium text-gray-600">۰۹۱۲۱۲۳۴۵۶۷</span>
+          <span dir="ltr" className="mt-3 font-medium text-gray-600">
+            +9802177935324
+          </span>
+          <span dir="ltr" className="font-medium text-gray-600">
+            +989122409217
+          </span>
+          <span dir="ltr" className="font-medium text-gray-600">
+            +49015906105113
+          </span>
         </div>
         <div className="flex h-[16rem] w-full flex-col items-center rounded-xl border border-black/5 p-3 py-8 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl md:w-1/3">
           <div className="bg-blue-ribbon flex min-h-16 min-w-16 items-center justify-center rounded-full">
@@ -112,7 +118,7 @@ export default function Contact() {
           </div>
         </div>
         <div className="flex w-full flex-col gap-5 md:w-5/12">
-          <div className="h-fit w-full rounded-xl bg-white px-4 py-7 shadow-lg md:px-6">
+          <div className="h-fit w-full rounded-xl bg-white px-4 py-9 shadow-lg md:px-6">
             <span className="text-blue-ribbon text-2xl font-bold">
               ساعت کاری
             </span>
@@ -121,15 +127,7 @@ export default function Contact() {
                 شنبه تا چهارشنبه
               </span>
               <span className="text-blue-ribbon px-4 py-2 font-medium">
-                9 صبح تا 5 بعد از ظهر
-              </span>
-            </div>
-            <div className="mt-3 flex items-center justify-between rounded-lg bg-[#F9FAFB] py-2">
-              <span className="px-4 py-2 text-lg font-medium">
-                شنبه تا چهارشنبه
-              </span>
-              <span className="text-blue-ribbon px-4 py-2 font-medium">
-                9 صبح تا 5 بعد از ظهر
+                9 صبح تا 4 بعد از ظهر
               </span>
             </div>
             <div className="mt-3 flex items-center justify-between rounded-lg bg-[#FEF2F2] py-2">
@@ -139,7 +137,7 @@ export default function Contact() {
               </span>
             </div>
           </div>
-          <div className="h-fit w-full rounded-xl bg-white px-4 py-7 shadow-lg md:px-6">
+          <div className="h-fit w-full rounded-xl bg-white px-4 py-9 shadow-lg md:px-6">
             <span className="text-blue-ribbon text-2xl font-bold">
               شبکه‌های اجتماعی
             </span>
