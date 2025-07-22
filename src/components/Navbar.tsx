@@ -22,14 +22,18 @@ export default function Navbar() {
           <a href="" className="navbar-item">
             خانه
           </a>
-          <a href="#biography" className="navbar-item">
-            یبوگرافی
+          <a href="/#biography" className="navbar-item">
+            بیوگرافی
           </a>
-          <a href="#services" className="navbar-item">
+          <a href="/#services" className="navbar-item">
             خدمات حقوقی
           </a>
-          <a href='#success-cases' className="navbar-item">پرونده های موفق</a>
-          <li className="navbar-item">راه های ارتباط</li>
+          <a href="/#success-cases" className="navbar-item">
+            پرونده های موفق
+          </a>
+          <a href="/#contact" className="navbar-item">
+            راه های ارتباط
+          </a>
         </ul>
       </div>
       <button className="hidden cursor-pointer rounded-full bg-gradient-to-r from-blue-500 to-blue-800 px-6 py-2 text-white transition-all duration-300 hover:scale-105 hover:from-blue-600 hover:to-blue-900 md:block">
