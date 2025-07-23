@@ -1,6 +1,5 @@
 import { BriefcaseBusiness, GraduationCap, Trophy } from 'lucide-react'
 import Image from 'next/image'
-import img from '../../public/images/Container.png'
 
 export default function Biography() {
   return (

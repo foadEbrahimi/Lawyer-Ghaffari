@@ -1,7 +1,6 @@
 import { CalendarCheck, Play, Star } from 'lucide-react'
 import Image from 'next/image'
 import React from 'react'
-import person from '../../public/images/lawyer.jpg'
 
 export default function Hero() {
   return (
