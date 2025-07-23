@@ -12,7 +12,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: 'مرضیه غفاری | وکیل و مشاور حقوقی',
     description: 'وکالت و مشاوره حقوقی تخصصی',
-    url: 'https://domain.ir',
+    url: 'https://marziehghafari.com',
     siteName: 'مرضیه غفاری',
     locale: 'fa_IR',
     type: 'website',
