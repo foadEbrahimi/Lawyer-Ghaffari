@@ -23,7 +23,6 @@ jobs:
       - name: Build & Export
         run: |
           npm run build
-          npx next export
 
       - name: FTP Deploy
         uses: SamKirkland/FTP-Deploy-Action@v4.3.4
