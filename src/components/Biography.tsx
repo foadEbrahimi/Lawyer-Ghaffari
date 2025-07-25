@@ -18,7 +18,6 @@ export default function Biography() {
         <div className="w-full flex-1 md:max-w-lg">
           <Image
             src="/images/Container.png"
-            unoptimized
             alt="تصویر دکتر مرضیه غفاری وکیل پایه یک دادگستری"
             width={500}
             height={500}

@@ -59,7 +59,6 @@ export default function Hero() {
             src="/images/lawyer.jpg"
             width={500}
             height={500}
-            unoptimized
             loading="eager"
             alt="عکس وکیل مرضیه غفاری"
             className="h-full w-full rounded-2xl object-cover"

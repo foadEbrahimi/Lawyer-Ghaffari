@@ -14,7 +14,7 @@ export default function Testimonials() {
       <h2 className="text-persian-blue border-dodger-blue mb-10 rounded-lg border-b-4 pb-2 text-3xl font-bold xl:mb-14">
         نظرات موکلین
       </h2>
-      <div className="flex h-full w-full md:flex-row flex-col items-start gap-5">
+      <div className="flex h-full w-full flex-col items-start gap-5 md:flex-row">
         <article className="relative h-[470px] w-full overflow-hidden rounded-xl border border-black/5 p-10 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl md:w-7/12">
           <div className="absolute -top-16 -right-16 h-32 w-32 rounded-full bg-black/5"></div>
           <div className="bg-light-blue absolute -bottom-20 -left-20 h-32 w-32 rounded-full"></div>
@@ -23,7 +23,6 @@ export default function Testimonials() {
               src="/images/lawyer.jpg"
               width={64}
               height={64}
-              unoptimized
               className="h-18 w-18 rounded-full object-cover"
               alt="عکس علی محمدی"
             />
@@ -60,7 +59,6 @@ export default function Testimonials() {
                 src="/images/lawyer.jpg"
                 width={56}
                 height={56}
-                unoptimized
                 className="h-14 w-14 rounded-full object-cover"
                 alt="عکس علی محمدی"
               />
@@ -95,7 +93,6 @@ export default function Testimonials() {
                 src="/images/lawyer.jpg"
                 width={56}
                 height={56}
-                unoptimized
                 className="h-14 w-14 rounded-full object-cover"
                 alt="عکس علی محمدی"
               />
