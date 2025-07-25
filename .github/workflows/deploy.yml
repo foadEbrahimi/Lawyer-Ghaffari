@@ -1,38 +1,32 @@
-name: Deploy Next.js App (Normal Build)
+name: Deploy to cPanel
 
 on:
   workflow_dispatch:
 
 jobs:
-  build-and-deploy:
+  deploy:
     runs-on: ubuntu-latest
-
     steps:
-      - name: Checkout repository
+      - name: Checkout code
         uses: actions/checkout@v3
 
-      - name: Set up Node.js
+      - name: Setup Node.js
         uses: actions/setup-node@v3
         with:
-          node-version: 18
+          node-version: '20'
 
       - name: Install dependencies
-        run: npm install
+        run: npm ci
 
-      - name: Build Next.js app
-        run: npm run build
+      - name: Build & Export
+        run: |
+          npm run build
 
-      - name: Copy files to server via FTP
+      - name: FTP Deploy
         uses: SamKirkland/FTP-Deploy-Action@v4.3.4
         with:
-          server: ${{ secrets.FTP_SERVER }}
-          username: ${{ secrets.FTP_USERNAME }}
+          server: ftp.marziehghafari.com
+          username: deploy@marziehghafari.com
           password: ${{ secrets.FTP_PASSWORD }}
-          server-dir: public_html/
-          local-dir: .
-          exclude: |
-            **/.git*
-            **/node_modules/**
-            **/tests/**
-            **/README.md
-            **/package-lock.json
+          local-dir: ./out/
+          server-dir: /public_html/
