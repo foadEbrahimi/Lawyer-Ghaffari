@@ -1,5 +1,8 @@
-import { AlignLeft } from 'lucide-react'
 import Link from 'next/link'
+import { AlignLeft } from 'lucide-react'
+
+import logo from '../../public/images/logo.png'
+import Image from 'next/image'
 
 export default function Navbar() {
   return (
@@ -9,12 +12,7 @@ export default function Navbar() {
     >
       <div className="flex items-center gap-3">
         <div className="flex h-12 w-12 items-center justify-center rounded-full bg-blue-600 p-2.5">
-          <img
-            width={48}
-            height={48}
-            alt="لوگو مرضیه غفاری"
-            src="/images/logo.png"
-          />
+          <Image unoptimized width={48} height={48} alt="لوگو مرضیه غفاری" src={logo} />
         </div>
         <div className="flex flex-col">
           <span className="text-2xl font-bold text-[#173cde]">دفتر وکالت</span>
