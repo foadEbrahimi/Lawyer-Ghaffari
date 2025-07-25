@@ -1,5 +1,4 @@
 import { CalendarCheck, Play, Star } from 'lucide-react'
-import Image from 'next/image'
 import React from 'react'
 
 export default function Hero() {
@@ -55,7 +54,7 @@ export default function Hero() {
       </div>
       <div className="flex items-center justify-center md:w-1/2">
         <div className="relative h-[500px] w-[400px] rounded-2xl border border-white/20 bg-white/10 p-5 backdrop-blur-md">
-          <Image
+          <img
             src="/images/lawyer.jpg"
             width={500}
             height={500}

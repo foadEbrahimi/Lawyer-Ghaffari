@@ -16,7 +16,7 @@ export default function Biography() {
       </h2>
       <div className="flex flex-col items-center gap-5 md:flex-row">
         <div className="w-full flex-1 md:max-w-lg">
-          <Image
+          <img
             src="/images/Container.png"
             alt="تصویر دکتر مرضیه غفاری وکیل پایه یک دادگستری"
             width={500}

@@ -1,4 +1,3 @@
-import Image from 'next/image'
 import { Star } from 'lucide-react'
 
 export default function Testimonials() {
@@ -19,7 +18,7 @@ export default function Testimonials() {
           <div className="absolute -top-16 -right-16 h-32 w-32 rounded-full bg-black/5"></div>
           <div className="bg-light-blue absolute -bottom-20 -left-20 h-32 w-32 rounded-full"></div>
           <div className="flex items-center gap-4">
-            <Image
+            <img
               src="/images/lawyer.jpg"
               width={64}
               height={64}
@@ -55,7 +54,7 @@ export default function Testimonials() {
         <div className="flex w-full flex-col gap-5 md:w-5/12">
           <article className="w-full rounded-xl border border-black/5 px-4 py-6 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
             <div className="flex items-center gap-4">
-              <Image
+              <img
                 src="/images/lawyer.jpg"
                 width={56}
                 height={56}
@@ -89,7 +88,7 @@ export default function Testimonials() {
           </article>
           <article className="w-full rounded-xl border border-black/5 px-4 py-6 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
             <div className="flex items-center gap-4">
-              <Image
+              <img
                 src="/images/lawyer.jpg"
                 width={56}
                 height={56}
