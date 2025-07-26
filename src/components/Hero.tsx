@@ -1,6 +1,5 @@
-import { CalendarCheck, Play, Star } from 'lucide-react'
 import Image from 'next/image'
-import React from 'react'
+import { CalendarCheck, Play, Star } from 'lucide-react'
 
 export default function Hero() {
   return (
@@ -26,10 +25,13 @@ export default function Hero() {
           کنیم.
         </p>
         <div className="flex items-center gap-3">
-          <button className="text-blue-ribbon flex cursor-pointer items-center justify-center gap-1.5 rounded-full border border-white/80 bg-white px-6 py-4 text-lg font-bold transition-all duration-300 hover:-translate-y-1.5">
+          <a
+            href="#contact"
+            className="text-blue-ribbon flex cursor-pointer items-center justify-center gap-1.5 rounded-full border border-white/80 bg-white px-6 py-4 text-lg font-bold transition-all duration-300 hover:-translate-y-1.5"
+          >
             <CalendarCheck className="h-5 w-5" />
             مشاوره رایگان
-          </button>
+          </a>
           <a
             href="#services"
             className="hover:bg-white-10 flex cursor-pointer items-center justify-center gap-1.5 rounded-full border border-white px-6 py-4 text-lg font-bold text-white transition-all duration-300 hover:-translate-y-1.5"
@@ -57,10 +59,10 @@ export default function Hero() {
         <div className="relative h-[500px] w-[400px] rounded-2xl border border-white/20 bg-white/10 p-5 backdrop-blur-md">
           <Image
             unoptimized
-            src="/images/lawyer.jpg"
+            src="/images/lawyer-ghafari.png"
             width={500}
             height={500}
-            loading="eager"
+            loading="lazy"
             alt="عکس وکیل مرضیه غفاری"
             className="h-full w-full rounded-2xl object-cover"
           />
