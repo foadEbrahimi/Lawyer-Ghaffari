@@ -56,10 +56,7 @@ export default function Contact() {
           </div>
           <h3 className="text-persian-blue mt-4 text-2xl font-bold">ایمیل</h3>
           <span className="mt-3 font-medium text-gray-600">
-            info@lawyer-example.com
-          </span>
-          <span className="mt-1 font-medium text-gray-600">
-            info@lawyer-example.com
+            Info@marziehghafari.com
           </span>
         </article>
       </div>
