@@ -1,36 +1,33 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# وب‌سایت وکیل مرضیه غفاری
 
-## Getting Started
+این مخزن شامل کد منبع وب‌سایت رسمی وکیل مرضیه غفاری است. پروژه با هدف نمایش حرفه‌ای خدمات حقوقی، نمونه پرونده‌های موفق و نظرات موکلین طراحی و پیاده‌سازی شده است. این ریپازیتوری خصوصی است و فقط برای نگهداری کد و مستندسازی داخلی استفاده می‌شود.
 
-First, run the development server:
+## ⚙️ تکنولوژی‌های استفاده‌شده
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+- [Next.js](https://nextjs.org/) — فریم‌ورک React برای ساخت اپلیکیشن‌های وب مدرن
+- [React](https://react.dev/) — کتابخانه رابط کاربری
+- [Tailwind CSS](https://tailwindcss.com/) — ابزار طراحی رابط کاربری با کلاس‌های utility-first
+- [Lucide Icons](https://lucide.dev/) — آیکون‌های مدرن و متن‌باز
+- [Framer Motion](https://www.framer.com/motion/) — برای ایجاد انیمیشن‌های روان
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 📁 ساختار پروژه
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+پروژه بر پایه ساختار مدرن `app/` در Next.js 13+ پیاده‌سازی شده است:
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `app/` — صفحات مسیر‌بندی‌شده و layout کلی سایت
+- `components/` — کامپوننت‌های قابل استفاده مجدد
+- `public/` — فایل‌های استاتیک مانند تصاویر
+- `styles/` — استایل‌های عمومی و تنظیمات Tailwind
 
-## Learn More
+## 🚀 نحوه دیپلوی
 
-To learn more about Next.js, take a look at the following resources:
+پروژه به صورت **استاتیک** با دستور `next export` بیلد و روی هاست CPanel آپلود می‌شود. عملیات دیپلوی از طریق GitHub Actions و اکشن `ftp-deploy` انجام می‌شود.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📄 لایسنس
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+این پروژه **متعلق به صاحب اثر است** و برای استفاده عمومی منتشر نشده است. هرگونه کپی‌برداری یا انتشار بدون اجازه ممنوع است.
 
-## Deploy on Vercel
+## ©️ کپی‌رایت
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+© ۲۰۲۵ مرضیه غفاری – تمامی حقوق محفوظ است.
+توسعه داده شده توسط [فواد ابراهیمی](https://github.com/foadEbrahimi)
