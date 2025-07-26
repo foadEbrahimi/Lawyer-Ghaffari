@@ -1,4 +1,5 @@
 import { BriefcaseBusiness, GraduationCap, Trophy } from 'lucide-react'
+import Image from 'next/image'
 
 export default function Biography() {
   return (
@@ -15,8 +16,11 @@ export default function Biography() {
       </h2>
       <div className="flex flex-col items-center gap-5 md:flex-row">
         <div className="w-full flex-1 md:max-w-lg">
-          <img
-            src="/images/Container.png"
+          <Image
+            className="rounded-2xl"
+            unoptimized
+            loading="lazy"
+            src="/images/biography-lawyer.png"
             alt="تصویر دکتر مرضیه غفاری وکیل پایه یک دادگستری"
             width={500}
             height={500}
@@ -24,12 +28,12 @@ export default function Biography() {
         </div>
         <div className="flex-1">
           <h3 className="text-blue-ribbon mb-5 text-2xl font-bold">
-            دکتر مرضیه غفاری
+            وکیل مرضیه غفاری
           </h3>
           <p className="text-oxford-blue mb-6 text-lg">
-            دکتر مرضیه غفاری فارغ‌التحصیل دانشگاه تهران در رشته حقوق و دارای
-            مدرک دکترای حقوق بین‌الملل است. ایشان با بیش از ۱۵ سال سابقه در
-            زمینه‌های مختلف حقوقی، یکی از برجسته‌ترین وکلای کشور محسوب می‌شوند.
+            خانوم مرضیه غفاری فارغ‌التحصیل دانشگاه تهران در رشته حقوق و دارای
+            مدرک لیسانس رشته حقوق است. ایشان با بیش از ۱۵ سال سابقه در زمینه‌های
+            مختلف حقوقی، یکی از برجسته‌ترین وکلای کشور محسوب می‌شوند.
           </p>
           <p className="text-oxford-blue mb-6 text-lg">
             تخصص اصلی دکتر غفاری در حوزه‌های حقوق تجاری، حقوق خانواده و دعاوی
@@ -43,8 +47,7 @@ export default function Biography() {
               <div className="flex flex-col items-center sm:items-start">
                 <h4 className="text-ebony-clay font-semibold">تحصیلات</h4>
                 <span className="text-ebony-clay text-sm md:text-base">
-                  دکترای حقوق{' '}
-                  <span className="sr-only sm:not-sr-only">بین الملل</span>
+                  لیسانس رشته حقوق
                 </span>
               </div>
             </div>
