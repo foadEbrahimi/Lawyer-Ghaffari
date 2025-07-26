@@ -5,6 +5,12 @@ const nextConfig: NextConfig = {
   output: 'export',
   images: {
     unoptimized: true,
+    localPatterns: [
+      {
+        pathname: '/images/**',
+        search: '',
+      },
+    ],
   },
 }
 
