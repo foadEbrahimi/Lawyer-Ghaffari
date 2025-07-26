@@ -1,3 +1,4 @@
+import Image from 'next/image'
 import { Star } from 'lucide-react'
 
 export default function Testimonials() {
@@ -18,34 +19,36 @@ export default function Testimonials() {
           <div className="absolute -top-16 -right-16 h-32 w-32 rounded-full bg-black/5"></div>
           <div className="bg-light-blue absolute -bottom-20 -left-20 h-32 w-32 rounded-full"></div>
           <div className="flex items-center gap-4">
-            <img
-              src="/images/lawyer.jpg"
+            <Image
+              unoptimized
+              loading="lazy"
+              src="/images/woman1.jpg"
               width={64}
               height={64}
               className="h-18 w-18 rounded-full object-cover"
-              alt="عکس علی محمدی"
+              alt="عکس سارا احمدی"
             />
             <div className="flex flex-col gap-1">
               <span className="text-oxford-blue text-2xl font-bold">
-                علی محمدی
+                سارا احمدی
               </span>
-              <span className="text-dark-gray">مدیرعامل شرکت آرمان</span>
               <div
                 className="flex items-center gap-1"
                 aria-label="امتیاز ۵ ستاره"
               >
-                <Star className="fill-yellow-custom text-yellow-custom size-4.5" />
-                <Star className="fill-yellow-custom text-yellow-custom size-4.5" />
-                <Star className="fill-yellow-custom text-yellow-custom size-4.5" />
-                <Star className="fill-yellow-custom text-yellow-custom size-4.5" />
-                <Star className="fill-yellow-custom text-yellow-custom size-4.5" />
+                {Array.from({ length: 5 }).map((_, index: number) => (
+                  <Star
+                    key={index}
+                    className="fill-yellow-custom text-yellow-custom size-4.5"
+                  />
+                ))}
               </div>
             </div>
           </div>
           <blockquote className="text-oxford-blue mt-8 mb-8 text-xl leading-8 font-semibold">
-            دکتر غفاری با تخصص و تجربه بالای خود، توانست اختلاف حقوقی شرکت ما را
-            در کوتاه‌ترین زمان ممکن حل کند. رویکرد حرفه‌ای و دقت در جزئیات ایشان
-            واقعاً قابل تحسین است.
+            پرونده‌ای داشتم درباره‌ی اختلاف ملکی که چند سال طول کشیده بود. خانم
+            غفاری با دقت و دانش بالا باعث شدن که در نهایت حکم به نفع من صادر
+            بشه. ممنونم از زحماتشون
           </blockquote>
           <span className="text-persian-blue bg-pattents-blue rounded-full px-4 py-2 text-sm font-medium">
             حقوق تجاری
@@ -54,33 +57,34 @@ export default function Testimonials() {
         <div className="flex w-full flex-col gap-5 md:w-5/12">
           <article className="w-full rounded-xl border border-black/5 px-4 py-6 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
             <div className="flex items-center gap-4">
-              <img
-                src="/images/lawyer.jpg"
+              <Image
+                unoptimized
+                loading="lazy"
+                src="/images/man1.jpg"
                 width={56}
                 height={56}
                 className="h-14 w-14 rounded-full object-cover"
-                alt="عکس علی محمدی"
+                alt="عکس ناصر رسولی"
               />
               <div className="flex flex-col gap-1">
-                <span className="text-oxford-blue font-bold">علی محمدی</span>
-                <span className="text-dark-gray text-sm">
-                  مدیرعامل شرکت آرمان
-                </span>
+                <span className="text-oxford-blue font-bold"> ناصر رسولی</span>
                 <div
                   className="flex items-center gap-1"
                   aria-label="امتیاز ۵ ستاره"
                 >
-                  <Star className="fill-yellow-custom text-yellow-custom size-3" />
-                  <Star className="fill-yellow-custom text-yellow-custom size-3" />
-                  <Star className="fill-yellow-custom text-yellow-custom size-3" />
-                  <Star className="fill-yellow-custom text-yellow-custom size-3" />
-                  <Star className="fill-yellow-custom text-yellow-custom size-3" />
+                  {Array.from({ length: 5 }).map((_, index: number) => (
+                    <Star
+                      key={index}
+                      className="fill-yellow-custom text-yellow-custom size-4.5"
+                    />
+                  ))}
                 </div>
               </div>
             </div>
             <blockquote className="text-oxford-blue my-4 text-sm leading-7 font-semibold">
-              در پرونده طلاق من، دکتر غفاری با صبر و حوصله تمام مراحل را توضیح
-              داد و حقوق من و فرزندم را تأمین کرد.
+              پرونده‌ی طلاق و حضانت فرزندم برام خیلی حساس بود. خوشبختانه خانم
+              غفاری با مهارت بالا تونستن از حقوق من و فرزندم به خوبی دفاع کنن.
+              حضورشون باعث آرامش خاطرم شد.
             </blockquote>
             <span className="bg-light-green rounded-lg px-4 py-2 text-sm font-medium text-[#15803D]">
               حقوق خانواده
@@ -88,33 +92,34 @@ export default function Testimonials() {
           </article>
           <article className="w-full rounded-xl border border-black/5 px-4 py-6 shadow-lg transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
             <div className="flex items-center gap-4">
-              <img
-                src="/images/lawyer.jpg"
+              <Image
+                unoptimized
+                loading="lazy"
+                src="/images/man2.jpg"
                 width={56}
                 height={56}
                 className="h-14 w-14 rounded-full object-cover"
-                alt="عکس علی محمدی"
+                alt="عکس علی کاظمی"
               />
               <div className="flex flex-col gap-1">
-                <span className="text-oxford-blue font-bold">علی محمدی</span>
-                <span className="text-dark-gray text-sm">
-                  مدیرعامل شرکت آرمان
-                </span>
+                <span className="text-oxford-blue font-bold">علی کاظمی</span>
                 <div
                   className="flex items-center gap-1"
                   aria-label="امتیاز ۵ ستاره"
                 >
-                  <Star className="fill-yellow-custom text-yellow-custom size-3" />
-                  <Star className="fill-yellow-custom text-yellow-custom size-3" />
-                  <Star className="fill-yellow-custom text-yellow-custom size-3" />
-                  <Star className="fill-yellow-custom text-yellow-custom size-3" />
-                  <Star className="fill-yellow-custom text-yellow-custom size-3" />
+                  {Array.from({ length: 5 }).map((_, index: number) => (
+                    <Star
+                      key={index}
+                      className="fill-yellow-custom text-yellow-custom size-4.5"
+                    />
+                  ))}
                 </div>
               </div>
             </div>
             <blockquote className="text-oxford-blue my-4 text-sm leading-7 font-semibold">
-              در پرونده پیچیده ملکی که سال‌ها بلاتکلیف بود، دکتر غفاری با تسلط
-              کامل بر قوانین حق مرا ثابت کرد.
+              درگیر یک پرونده‌ی کیفری پیچیده بودم و واقعاً نگران آینده‌م بودم.
+              خانم غفاری با تسلط کامل و دفاع قوی، باعث شدن که بی‌گناهی‌م ثابت
+              بشه. واقعاً ازشون ممنونم.
             </blockquote>
             <span className="text-persian-blue bg-pattents-blue rounded-lg px-4 py-2 text-sm font-medium">
               دعاوی ملکی
