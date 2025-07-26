@@ -1,4 +1,4 @@
-import { Baby, Building, Gavel, LandPlot } from 'lucide-react'
+import { Baby, Gavel, LandPlot } from 'lucide-react'
 import React from 'react'
 
 export default function SuccessCases() {
