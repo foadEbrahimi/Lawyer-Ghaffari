@@ -56,6 +56,5 @@ html {
 }
 
 #hero {
-  /* background: linear-gradient(45deg, #1a4ff2 0%, #2a6dfc 50%, #173cde 100%); */
-  background: rgb(158, 10, 10);
+  background: linear-gradient(45deg, #1a4ff2 0%, #2a6dfc 50%, #173cde 100%);
 }
