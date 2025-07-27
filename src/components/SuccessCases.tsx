@@ -1,5 +1,5 @@
-import { Baby, Gavel, LandPlot } from 'lucide-react'
 import React from 'react'
+import { Baby, Gavel, LandPlot } from 'lucide-react'
 
 export default function SuccessCases() {
   return (
@@ -16,7 +16,7 @@ export default function SuccessCases() {
       <div className="flex w-full flex-col items-center justify-center gap-7 md:flex-row">
         <article
           key={1}
-          className="group w-1/3 rounded-xl bg-white shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-2xl"
+          className="group w-full rounded-xl bg-white shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-2xl md:w-1/3"
         >
           <div className="bg-pattents-blue flex h-40 items-center justify-center rounded-t-xl">
             <LandPlot
@@ -48,7 +48,7 @@ export default function SuccessCases() {
         </article>
         <article
           key={2}
-          className="group w-1/3 rounded-xl bg-white shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-2xl"
+          className="group w-full rounded-xl bg-white shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-2xl md:w-1/3"
         >
           <div className="bg-pattents-blue flex h-40 items-center justify-center rounded-t-xl">
             <Baby
@@ -79,7 +79,7 @@ export default function SuccessCases() {
         </article>
         <article
           key={3}
-          className="group w-1/3 rounded-xl bg-white shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-2xl"
+          className="group w-full rounded-xl bg-white shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-2xl md:w-1/3"
         >
           <div className="bg-pattents-blue flex h-40 items-center justify-center rounded-t-xl">
             <Gavel
