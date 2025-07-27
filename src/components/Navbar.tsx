@@ -55,9 +55,12 @@ export default function Navbar() {
           </li>
         </ul>
       </div>
-      <button className="hidden cursor-pointer rounded-full bg-gradient-to-r from-blue-500 to-blue-800 px-6 py-2 text-white transition-all duration-300 hover:scale-105 hover:from-blue-600 hover:to-blue-900 md:block">
+      <a
+        href="#contact"
+        className="hidden cursor-pointer rounded-full bg-gradient-to-r from-blue-500 to-blue-800 px-6 py-2 text-white transition-all duration-300 hover:scale-105 hover:from-blue-600 hover:to-blue-900 md:block"
+      >
         مشاوره رایگان
-      </button>
+      </a>
       <NavbarMobile />
     </nav>
   )

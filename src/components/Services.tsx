@@ -43,9 +43,12 @@ export default function Services() {
               حقوق کار و بیمه
             </li>
           </ul>
-          <button className="hover:bg-persian-blue w-full cursor-pointer rounded-lg bg-[#1A4FF2] py-2.5 font-medium text-white transition-all duration-300">
+          <a
+            href="#contact"
+            className="hover:bg-persian-blue flex w-full cursor-pointer items-center justify-center rounded-lg bg-[#1A4FF2] py-2.5 font-medium text-white transition-all duration-300"
+          >
             مشاوره رایگان
-          </button>
+          </a>
         </article>
         <article className="group flex h-full max-w-[350px] flex-col items-center rounded-2xl border border-black/5 px-4 py-7 shadow-lg transition-all duration-300 hover:shadow-2xl">
           <div className="mb-6 w-fit rounded-xl bg-gradient-to-tr from-[#22C55E] to-[#16A34A] p-5 transition-all duration-300 group-hover:scale-110">
@@ -76,9 +79,12 @@ export default function Services() {
               تقسیم اموال مشترک
             </li>
           </ul>
-          <button className="w-full cursor-pointer rounded-lg bg-[#16A34A] py-2.5 font-medium text-white transition-all duration-300 hover:bg-[#15803D]">
+          <a
+            href="#contact"
+            className="flex w-full cursor-pointer items-center justify-center rounded-lg bg-[#16A34A] py-2.5 font-medium text-white transition-all duration-300 hover:bg-[#15803D]"
+          >
             مشاوره محرمانه
-          </button>
+          </a>
         </article>
         <article className="group flex h-full max-w-[350px] flex-col items-center rounded-2xl border border-black/5 px-4 py-7 shadow-lg transition-all duration-300 hover:shadow-2xl">
           <div className="mb-6 w-fit rounded-xl bg-gradient-to-tr from-[#EF4444] to-[#DC2626] p-5 transition-all duration-300 group-hover:scale-110">
@@ -109,9 +115,12 @@ export default function Services() {
               وثیقه و آزادی موقت
             </li>
           </ul>
-          <button className="w-full cursor-pointer rounded-lg bg-[#DC2626] py-2.5 font-medium text-white transition-all duration-300 hover:bg-[#B91C1C]">
+          <a
+            href="#contact"
+            className="flex w-full cursor-pointer items-center justify-center rounded-lg bg-[#DC2626] py-2.5 font-medium text-white transition-all duration-300 hover:bg-[#B91C1C]"
+          >
             مشاوره فوری
-          </button>
+          </a>
         </article>
       </div>
     </section>
