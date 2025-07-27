@@ -1,5 +1,8 @@
 import Image from 'next/image'
+
 import { CalendarCheck, Play, Star } from 'lucide-react'
+
+import HeroCounter from './HeroCounter'
 
 export default function Hero() {
   return (
@@ -37,23 +40,10 @@ export default function Hero() {
             className="hover:bg-white-10 flex cursor-pointer items-center justify-center gap-1.5 rounded-full border border-white px-6 py-4 text-lg font-bold text-white transition-all duration-300 hover:-translate-y-1.5"
           >
             <Play fill="white" className="h-5 w-5" />
-            خدمات ما
+            خدمات من
           </a>
         </div>
-        <dl className="mt-8 flex items-center gap-8">
-          <div className="flex flex-col items-center">
-            <dt className="text-3xl font-bold text-white">500+</dt>
-            <dd className="text-french-pass">پرونده موفق</dd>
-          </div>
-          <div className="flex flex-col items-center">
-            <dt className="text-3xl font-bold text-white">15+</dt>
-            <dd className="text-french-pass">سال تجربه</dd>
-          </div>
-          <div className="flex flex-col items-center">
-            <dt className="text-3xl font-bold text-white">98٪</dt>
-            <dd className="text-french-pass">رضایت موکلین</dd>
-          </div>
-        </dl>
+        <HeroCounter />
       </div>
       <div className="flex items-center justify-center md:w-1/2">
         <div className="relative h-[500px] w-[400px] rounded-2xl border border-white/20 bg-white/10 p-5 backdrop-blur-md">
