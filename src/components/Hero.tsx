@@ -11,7 +11,7 @@ export default function Hero() {
       <div className="md:w-1/2">
         <div className="mb-8 flex w-fit items-center gap-1 rounded-full border border-white/20 bg-white/10 px-4 py-2 font-medium text-white backdrop-blur-lg">
           <Star className="fill-bright-sun h-5 w-5" stroke="" />
-          <span> بیش از ۱۵ سال تجربه موفق</span>
+          <span> بیش از 18 سال تجربه موفق</span>
         </div>
         <h1 className="mt-4 text-5xl leading-[4rem] font-bold text-white lg:text-6xl">
           مشاوره حقوقی <br />

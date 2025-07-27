@@ -32,7 +32,7 @@ export default function Biography() {
           </h3>
           <p className="text-oxford-blue mb-6 text-lg">
             خانوم مرضیه غفاری فارغ‌التحصیل دانشگاه تهران در رشته حقوق و دارای
-            مدرک لیسانس رشته حقوق است. ایشان با بیش از ۱۵ سال سابقه در زمینه‌های
+            مدرک فوق لیسانس رشته حقوق است. ایشان با بیش از ۱۵ سال سابقه در زمینه‌های
             مختلف حقوقی، یکی از برجسته‌ترین وکلای کشور محسوب می‌شوند.
           </p>
           <p className="text-oxford-blue mb-6 text-lg">
@@ -47,7 +47,7 @@ export default function Biography() {
               <div className="flex flex-col items-center sm:items-start">
                 <h4 className="text-ebony-clay font-semibold">تحصیلات</h4>
                 <span className="text-ebony-clay text-sm md:text-base">
-                  لیسانس رشته حقوق
+                  فوق لیسانس رشته حقوق
                 </span>
               </div>
             </div>
@@ -56,7 +56,7 @@ export default function Biography() {
               <div className="flex flex-col items-center sm:items-start">
                 <h4 className="text-ebony-clay font-semibold">سابقه کاری</h4>
                 <span className="text-ebony-clay text-sm md:text-base">
-                  15 سال تجربه
+                  18 سال تجربه
                 </span>
               </div>
             </div>
