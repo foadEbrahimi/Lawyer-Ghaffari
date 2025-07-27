@@ -1,7 +1,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 
-import { AlignLeft } from 'lucide-react'
+import NavbarMobile from './NavbarMobile'
 
 export default function Navbar() {
   return (
@@ -58,7 +58,7 @@ export default function Navbar() {
       <button className="hidden cursor-pointer rounded-full bg-gradient-to-r from-blue-500 to-blue-800 px-6 py-2 text-white transition-all duration-300 hover:scale-105 hover:from-blue-600 hover:to-blue-900 md:block">
         مشاوره رایگان
       </button>
-      <AlignLeft className="h-7 w-7 cursor-pointer md:hidden" />
+      <NavbarMobile />
     </nav>
   )
 }
