@@ -15,7 +15,7 @@ export default function HeroCounter() {
           duration={3}
           separator=" "
         >
-          {({ countUpRef }: any) => (
+          {({ countUpRef }: { countUpRef: React.RefObject<HTMLElement> }) => (
             <dt className="text-3xl font-bold text-white" ref={countUpRef}></dt>
           )}
         </CountUp>
@@ -30,7 +30,7 @@ export default function HeroCounter() {
           duration={3}
           separator=" "
         >
-          {({ countUpRef }: any) => (
+          {({ countUpRef }: { countUpRef: React.RefObject<HTMLElement> }) => (
             <dt className="text-3xl font-bold text-white" ref={countUpRef}></dt>
           )}
         </CountUp>
@@ -45,7 +45,7 @@ export default function HeroCounter() {
           duration={3}
           separator=" "
         >
-          {({ countUpRef }: any) => (
+          {({ countUpRef }: { countUpRef: React.RefObject<HTMLElement> }) => (
             <dt className="text-3xl font-bold text-white" ref={countUpRef}></dt>
           )}
         </CountUp>
