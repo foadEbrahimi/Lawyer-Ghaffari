@@ -63,6 +63,16 @@ export default function SendForm() {
         </div>
       </div>
       <div className="flex flex-col gap-2">
+        <label htmlFor="email">ایمیل شما</label>
+        <input
+          required
+          id="email"
+          name="email"
+          type="email"
+          className="rounded-lg border border-black/20 p-2 outline-none focus:ring focus:ring-blue-700"
+        />
+      </div>
+      <div className="flex flex-col gap-2">
         <label htmlFor="subject">موضوع</label>
         <input
           required
