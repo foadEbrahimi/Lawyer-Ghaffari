@@ -11,7 +11,7 @@ export default function NavbarMobile() {
         className="h-7 w-7 cursor-pointer md:hidden"
       />
       <div
-        className={`fixed ${open ? 'top-0 right-0 z-10 h-full w-full scale-100 rounded-none transition-all duration-300' : 'top-[50%] right-[50%] h-20 w-20 translate-x-[50%] -translate-y-[50%] scale-50 opacity-0 transition-all duration-300'} bg-persian-blue flex flex-col px-5 py-3.5`}
+        className={`fixed ${open ? 'top-0 right-0 z-10 min-h-screen w-full scale-100 rounded-none transition-all duration-300' : 'top-[50%] right-[50%] h-20 w-20 translate-x-[50%] -translate-y-[50%] scale-50 opacity-0 transition-all duration-300'} bg-persian-blue flex flex-col px-5 py-3.5`}
       >
         <X
           onClick={() => setOpen(false)}
