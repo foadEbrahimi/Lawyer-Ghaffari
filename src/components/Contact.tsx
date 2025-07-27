@@ -6,6 +6,7 @@ import {
   Mail,
   Instagram,
 } from 'lucide-react'
+import SendForm from './SendForm'
 
 export default function Contact() {
   return (
@@ -63,52 +64,7 @@ export default function Contact() {
       <div className="mt-10 flex w-full flex-col gap-10 md:flex-row">
         <article className="w-full rounded-xl bg-white px-10 py-7 shadow-lg md:w-7/12">
           <h3 className="text-persian-blue text-2xl font-bold">ارسال پیام</h3>
-          <form className="mt-5 flex w-full flex-col gap-4">
-            <div className="flex items-center gap-5">
-              <div className="flex w-1/2 flex-col gap-2">
-                <label htmlFor="name" className="text-lg">
-                  نام و نام خانوادگی
-                </label>
-                <input
-                  type="text"
-                  className="rounded-lg border border-black/20 p-2 outline-none focus:ring focus:ring-blue-700"
-                  id="name"
-                />
-              </div>
-              <div className="flex w-1/2 flex-col gap-2">
-                <label htmlFor="phoneNumber" className="text-lg">
-                  شماره تماس
-                </label>
-                <input
-                  type="number"
-                  className="rounded-lg border border-black/20 p-2 outline-none focus:ring focus:ring-blue-700"
-                  id="phoneNumber"
-                />
-              </div>
-            </div>
-            <div className="flex flex-col gap-2">
-              <label htmlFor="topic">موضوع</label>
-              <input
-                id="topic"
-                type="text"
-                className="rounded-lg border border-black/20 p-2 outline-none focus:ring focus:ring-blue-700"
-              />
-            </div>
-            <div className="flex flex-col gap-2">
-              <label htmlFor="message">پیام</label>
-              <textarea
-                id="message"
-                className="max-h-[9rem] min-h-[7rem] rounded-lg border border-black/20 p-2 outline-none focus:ring focus:ring-blue-700"
-              />
-            </div>
-            <button
-              type="submit"
-              className="bg-blue-ribbon hover:bg-persian-blue mt-3 flex w-full cursor-pointer items-center justify-center gap-2 rounded-lg p-3 text-white transition-all duration-300 hover:scale-105"
-            >
-              <Send />
-              ارسال پیام
-            </button>
-          </form>
+          <SendForm />
         </article>
         <div className="flex w-full flex-col gap-5 md:w-5/12">
           <article className="h-fit w-full rounded-xl bg-white px-4 py-9 shadow-lg md:px-6">
