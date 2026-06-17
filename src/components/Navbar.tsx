@@ -2,66 +2,34 @@ import Image from 'next/image'
 import Link from 'next/link'
 
 import NavbarMobile from './NavbarMobile'
+import NavLinks from './NavLinks'
 
 export default function Navbar() {
   return (
     <nav
-      className="bg-white-95 shadow-navbarShadow2 flex items-center justify-between px-5 py-3.5 md:px-10 lg:px-14 xl:px-16 2xl:px-36"
+      className="bg-surface border-outline-variant sticky top-0 z-50 border-b"
       aria-label="ناوبری اصلی"
     >
-      <div className="flex items-center gap-3">
-        <div className="flex h-12 w-12 items-center justify-center rounded-full bg-blue-600 p-2.5">
+      <div className="mx-auto flex max-w-[1200px] items-center justify-between px-6 py-4">
+        <Link href="/" className="block h-12 w-auto">
           <Image
             unoptimized
-            width={48}
-            height={48}
+            width={35}
+            height={35}
             alt="لوگو مرضیه غفاری"
-            src={'/images/logo.png'}
+            src="/images/logo.png"
+            className="h-full w-auto object-contain"
           />
-        </div>
-        <div className="flex flex-col">
-          <span className="text-2xl font-bold text-[#173cde]">دفتر وکالت</span>
-          <span className="text-blue-ribbon text-sm font-medium">
-            مرضیه غفاری
-          </span>
-        </div>
+        </Link>
+        <NavLinks />
+        <a
+          href="#contact"
+          className="bg-secondary text-on-secondary hover:bg-on-secondary-fixed hover:text-secondary-fixed rounded px-6 py-2 text-[13px] font-semibold tracking-wider uppercase transition-colors"
+        >
+          درخواست مشاوره
+        </a>
+        <NavbarMobile />
       </div>
-      <div className="hidden md:block">
-        <ul className="text-oxford-blue flex items-center gap-10 font-medium [&>*]:cursor-pointer">
-          <li>
-            <Link href="/" className="navbar-item">
-              خانه
-            </Link>
-          </li>
-          <li>
-            <a href="#biography" className="navbar-item">
-              بیوگرافی
-            </a>
-          </li>
-          <li>
-            <a href="#services" className="navbar-item">
-              خدمات حقوقی
-            </a>
-          </li>
-          <li>
-            <a href="#success-cases" className="navbar-item">
-              پرونده های موفق
-            </a>
-          </li>
-          <li>
-            <a href="#contact" className="navbar-item">
-              راه های ارتباط
-            </a>
-          </li>
-        </ul>
-      </div>
-      <a
-        href="#contact"
-        className="hidden cursor-pointer rounded-full bg-gradient-to-r from-blue-500 to-blue-800 px-6 py-2 text-white transition-all duration-300 hover:scale-105 hover:from-blue-600 hover:to-blue-900 md:block"
-      >
-        مشاوره رایگان
-      </a>
-      <NavbarMobile />
     </nav>
   )
 }

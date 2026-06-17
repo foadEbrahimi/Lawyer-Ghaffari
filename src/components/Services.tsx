@@ -1,127 +1,153 @@
-import { BookUser, Check, Scale } from 'lucide-react'
+import {
+  Building,
+  Briefcase,
+  Users,
+  Gavel,
+} from 'lucide-react'
 
 export default function Services() {
   return (
     <section
       id="services"
-      className="flex min-h-screen flex-col items-center justify-center bg-gray-50 px-5 py-10 md:px-10 lg:px-14 xl:px-16 2xl:px-36"
+      className="bg-surface-bright scroll-mt-5 py-20"
       aria-label="خدمات حقوقی"
     >
-      <span className="text-persian-blue bg-pattents-blue mb-4 rounded-full px-5 py-2 text-sm font-medium">
-        خدمات تخصصی
-      </span>
-      <h2 className="text-persian-blue border-dodger-blue mb-4 rounded-lg border-b-4 pb-2 text-3xl font-bold">
-        خدمات حقوقی
-      </h2>
-      <div className="mt-10 flex w-full flex-col items-center justify-center gap-6 sm:flex-row">
-        <article className="group flex h-full max-w-[350px] flex-col items-center rounded-2xl border border-black/5 px-4 py-7 shadow-lg transition-all duration-300 hover:shadow-2xl">
-          <div className="mb-6 w-fit rounded-xl bg-gradient-to-tr from-[#2A6DFC] to-[#1A4FF2] p-5 transition-all duration-300 group-hover:scale-110">
-            <Scale className="size-9 text-white" />
+      <div className="mx-auto max-w-[1200px] px-6">
+        <div className="mb-16 text-center">
+          <h2 className="mb-4 text-[32px] font-semibold leading-[44px] text-on-surface">
+            حوزه‌های تخصص
+          </h2>
+          <div className="mx-auto h-px w-24 bg-secondary"></div>
+        </div>
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-12">
+          {/* Real Estate */}
+          <div className="group relative overflow-hidden rounded border border-outline-variant/30 bg-surface-container-lowest p-8 transition-colors hover:border-secondary md:col-span-6">
+            <div className="absolute top-0 right-0 h-full w-2 origin-top scale-y-0 bg-secondary transition-transform group-hover:scale-y-100"></div>
+            <Building className="mb-4 block text-3xl text-secondary" />
+            <h3 className="mb-3 text-[20px] font-semibold leading-[28px] text-on-surface">
+              دعاوی ملکی
+            </h3>
+            <p className="mb-4 text-[16px] font-normal leading-[26px] text-on-surface-variant">
+              مشاوره تخصصی در کلیه مراحل خرید و فروش ملک و حل و فصل اختلافات
+              ملکی.
+            </p>
+            <ul className="space-y-2 border-t border-outline-variant/20 pt-4">
+              <li className="flex items-center text-sm text-on-surface-variant">
+                <span className="ml-2 text-xs text-secondary">●</span>
+                الزام به تنظیم سند رسمی
+              </li>
+              <li className="flex items-center text-sm text-on-surface-variant">
+                <span className="ml-2 text-xs text-secondary">●</span>
+                خلع ید و رفع تصرف عدوانی
+              </li>
+              <li className="flex items-center text-sm text-on-surface-variant">
+                <span className="ml-2 text-xs text-secondary">●</span>
+                دعاوی شهرداری و کمیسیون ماده ۱۰۰
+              </li>
+              <li className="flex items-center text-sm text-on-surface-variant">
+                <span className="ml-2 text-xs text-secondary">●</span>
+                قراردادهای مشارکت در ساخت
+              </li>
+            </ul>
           </div>
-          <h3 className="text-persian-blue mb-4 text-2xl font-bold">
-            خدمات حقوقی
-          </h3>
-          <p className="mb-6 max-w-[350px] text-center text-[#4B5563]">
-            ارائه مشاوره و خدمات حقوقی در زمینه‌های مختلف شامل حقوق تجاری،
-            قراردادها، املاک و دعاوی حقوقی عمومی
-          </p>
-          <ul className="text-oxford-blue mb-8 space-y-3 self-start text-[14px] font-normal md:text-base">
-            <li className="flex items-center gap-2">
-              <Check className="text-dodger-blue size-6" />
-              تنظیم و بررسی قراردادها
-            </li>
-            <li className="flex items-center gap-2">
-              <Check className="text-dodger-blue size-6" />
-              مشاوره حقوق تجاری
-            </li>
-            <li className="flex items-center gap-2">
-              <Check className="text-dodger-blue size-6" />
-              دعاوی املاک و مستغلات
-            </li>
-            <li className="flex items-center gap-2">
-              <Check className="text-dodger-blue size-6" />
-              حقوق کار و بیمه
-            </li>
-          </ul>
-          <a
-            href="#contact"
-            className="hover:bg-persian-blue flex w-full cursor-pointer items-center justify-center rounded-lg bg-[#1A4FF2] py-2.5 font-medium text-white transition-all duration-300"
-          >
-            مشاوره رایگان
-          </a>
-        </article>
-        <article className="group flex h-full max-w-[350px] flex-col items-center rounded-2xl border border-black/5 px-4 py-7 shadow-lg transition-all duration-300 hover:shadow-2xl">
-          <div className="mb-6 w-fit rounded-xl bg-gradient-to-tr from-[#22C55E] to-[#16A34A] p-5 transition-all duration-300 group-hover:scale-110">
-            <BookUser className="size-9 text-white" />
+
+          {/* Commercial */}
+          <div className="group relative overflow-hidden rounded border border-outline-variant/30 bg-surface-container-lowest p-8 transition-colors hover:border-secondary md:col-span-6">
+            <div className="absolute top-0 right-0 h-full w-2 origin-top scale-y-0 bg-secondary transition-transform group-hover:scale-y-100"></div>
+            <Briefcase className="mb-4 block text-3xl text-secondary" />
+            <h3 className="mb-3 text-[20px] font-semibold leading-[28px] text-on-surface">
+              دعاوی تجاری و قراردادها
+            </h3>
+            <p className="mb-4 text-[16px] font-normal leading-[26px] text-on-surface-variant">
+              همراهی حقوقی شرکت‌ها در مسیر رشد و توسعه و مدیریت ریسک‌های
+              قراردادی.
+            </p>
+            <ul className="space-y-2 border-t border-outline-variant/20 pt-4">
+              <li className="flex items-center text-sm text-on-surface-variant">
+                <span className="ml-2 text-xs text-secondary">●</span>
+                تنظیم قراردادهای تجاری و بین‌المللی
+              </li>
+              <li className="flex items-center text-sm text-on-surface-variant">
+                <span className="ml-2 text-xs text-secondary">●</span>
+                دعاوی ورشکستگی و تصفیه
+              </li>
+              <li className="flex items-center text-sm text-on-surface-variant">
+                <span className="ml-2 text-xs text-secondary">●</span>
+                داوری در اختلافات بازرگانی
+              </li>
+              <li className="flex items-center text-sm text-on-surface-variant">
+                <span className="ml-2 text-xs text-secondary">●</span>
+                وصول مطالبات اسناد تجاری
+              </li>
+            </ul>
           </div>
-          <h3 className="mb-4 text-2xl font-bold text-[#166534]">
-            حقوق خانواده
-          </h3>
-          <p className="mb-6 max-w-[350px] text-center text-[#4B5563]">
-            تخصص در امور خانوادگی شامل طلاق، حضانت، نفقه، مهریه و سایر مسائل
-            مربوط به روابط خانوادگی با رویکرد حساس و دلسوزانه
-          </p>
-          <ul className="text-oxford-blue mb-8 space-y-3 self-start text-[14px] font-normal md:text-base">
-            <li className="flex items-center gap-2">
-              <Check className="size-6 text-[#22C55E]" />
-              دعاوی طلاق و خلع
-            </li>
-            <li className="flex items-center gap-2">
-              <Check className="size-6 text-[#22C55E]" />
-              حضانت و ملاقات فرزندان
-            </li>
-            <li className="flex items-center gap-2">
-              <Check className="size-6 text-[#22C55E]" />
-              نفقه و مهریه
-            </li>
-            <li className="flex items-center gap-2">
-              <Check className="size-6 text-[#22C55E]" />
-              تقسیم اموال مشترک
-            </li>
-          </ul>
-          <a
-            href="#contact"
-            className="flex w-full cursor-pointer items-center justify-center rounded-lg bg-[#16A34A] py-2.5 font-medium text-white transition-all duration-300 hover:bg-[#15803D]"
-          >
-            مشاوره محرمانه
-          </a>
-        </article>
-        <article className="group flex h-full max-w-[350px] flex-col items-center rounded-2xl border border-black/5 px-4 py-7 shadow-lg transition-all duration-300 hover:shadow-2xl">
-          <div className="mb-6 w-fit rounded-xl bg-gradient-to-tr from-[#EF4444] to-[#DC2626] p-5 transition-all duration-300 group-hover:scale-110">
-            <BookUser className="size-9 text-white" />
+
+          {/* Family */}
+          <div className="group relative overflow-hidden rounded border border-outline-variant/30 bg-surface-container-lowest p-8 transition-colors hover:border-secondary md:col-span-4">
+            <div className="absolute top-0 right-0 h-full w-2 origin-top scale-y-0 bg-secondary transition-transform group-hover:scale-y-100"></div>
+            <Users className="mb-4 block text-3xl text-secondary" />
+            <h3 className="mb-3 text-[20px] font-semibold leading-[28px] text-on-surface">
+              دعاوی خانواده
+            </h3>
+            <p className="mb-4 text-[16px] font-normal leading-[26px] text-on-surface-variant">
+              با رویکردی محترمانه و مصلحت‌آمیز برای حفظ حقوق طرفین در بحران‌های
+              خانوادگی.
+            </p>
+            <ul className="space-y-2 border-t border-outline-variant/20 pt-4">
+              <li className="flex items-center text-sm text-on-surface-variant">
+                <span className="ml-2 text-xs text-secondary">●</span>
+                طلاق توافقی و یک‌جانبه
+              </li>
+              <li className="flex items-center text-sm text-on-surface-variant">
+                <span className="ml-2 text-xs text-secondary">●</span>
+                مطالبه مهریه و نفقه
+              </li>
+              <li className="flex items-center text-sm text-on-surface-variant">
+                <span className="ml-2 text-xs text-secondary">●</span>
+                حضانت و ملاقات فرزندان
+              </li>
+              <li className="flex items-center text-sm text-on-surface-variant">
+                <span className="ml-2 text-xs text-secondary">●</span>
+                انحصار وراثت و تقسیم ترکه
+              </li>
+            </ul>
           </div>
-          <h3 className="mb-4 text-2xl font-bold text-[#991B1B]">
-            دعاوی کیفری
-          </h3>
-          <p className="mb-6 max-w-[350px] text-center text-[#4B5563]">
-            دفاع قوی و حرفه‌ای از متهمان در پرونده‌های کیفری، جرایم مالی و
-            اقتصادی با تجربه گسترده در دادگاه‌های کیفری
-          </p>
-          <ul className="text-oxford-blue mb-8 space-y-3 self-start text-[14px] font-normal md:text-base">
-            <li className="flex items-center gap-2">
-              <Check className="size-6 text-[#EF4444]" />
-              دفاع در جرایم مالی
-            </li>
-            <li className="flex items-center gap-2">
-              <Check className="size-6 text-[#EF4444]" />
-              پرونده‌های اقتصادی
-            </li>
-            <li className="flex items-center gap-2">
-              <Check className="size-6 text-[#EF4444]" />
-              جرایم رایانه‌ای
-            </li>
-            <li className="flex items-center gap-2">
-              <Check className="size-6 text-[#EF4444]" />
-              وثیقه و آزادی موقت
-            </li>
-          </ul>
-          <a
-            href="#contact"
-            className="flex w-full cursor-pointer items-center justify-center rounded-lg bg-[#DC2626] py-2.5 font-medium text-white transition-all duration-300 hover:bg-[#B91C1C]"
-          >
-            مشاوره فوری
-          </a>
-        </article>
+
+          {/* Criminal */}
+          <div className="group relative flex flex-col justify-center overflow-hidden rounded border border-outline-variant/30 bg-surface-container-lowest p-8 transition-colors hover:border-secondary md:col-span-8">
+            <div className="absolute top-0 right-0 h-full w-2 origin-top scale-y-0 bg-secondary transition-transform group-hover:scale-y-100"></div>
+            <Gavel className="mb-4 block text-3xl text-secondary" />
+            <h3 className="mb-3 text-[20px] font-semibold leading-[28px] text-on-surface">
+              حقوق کیفری
+            </h3>
+            <p className="mb-4 text-[16px] font-normal leading-[26px] text-on-surface-variant">
+              تحلیل دقیق پرونده بر اساس مستندات و رویه قضایی برای دفاع قاطع در
+              محاکم.
+            </p>
+            <div className="grid grid-cols-1 gap-x-8 gap-y-2 border-t border-outline-variant/20 pt-4 sm:grid-cols-2">
+              <ul className="space-y-2">
+                <li className="flex items-center text-sm text-on-surface-variant">
+                  <span className="ml-2 text-xs text-secondary">●</span>
+                  دعاوی کلاهبرداری و جعل
+                </li>
+                <li className="flex items-center text-sm text-on-surface-variant">
+                  <span className="ml-2 text-xs text-secondary">●</span>
+                  خیانت در امانت و سرقت
+                </li>
+              </ul>
+              <ul className="space-y-2">
+                <li className="flex items-center text-sm text-on-surface-variant">
+                  <span className="ml-2 text-xs text-secondary">●</span>
+                  جرایم رایانه‌ای و سایبری
+                </li>
+                <li className="flex items-center text-sm text-on-surface-variant">
+                  <span className="ml-2 text-xs text-secondary">●</span>
+                  جرایم اقتصادی و قاچاق
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
   )

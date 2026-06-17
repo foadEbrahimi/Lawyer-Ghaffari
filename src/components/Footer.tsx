@@ -1,146 +1,146 @@
-import { Instagram, Linkedin, Mail, Phone, Send } from 'lucide-react'
-import React from 'react'
+import { MapPin, Phone, Mail } from 'lucide-react'
+import Image from 'next/image'
+import Link from 'next/link'
 
 export default function Footer() {
   return (
-    <footer id="footer" className="bg-blue-900 pt-10 pb-7 text-white">
-      <div className="px-5 md:px-10 lg:px-14 xl:px-16 2xl:px-36">
-        <div className="flex flex-col justify-between md:flex-row">
-          <div className="mb-8 md:mb-0">
-            <h3 className="mb-4 text-2xl font-bold">
-              دفتر وکالت حقوقی مرضیه غفاری
+    <footer
+      id="footer"
+      className="border-outline-variant/30 bg-surface-container-low mt-20 border-t"
+    >
+      <div className="mx-auto max-w-[1200px] px-6 pt-16 pb-10">
+        <div className="grid grid-cols-1 gap-12 md:grid-cols-12">
+          {/* Column 1: Brand Identity */}
+          <div className="space-y-6 md:col-span-4">
+            <div className="h-16 w-auto">
+              <Image
+                unoptimized
+                width={64}
+                height={64}
+                alt="لوگو مرضیه غفاری"
+                src="/images/logo.png"
+                className="h-full w-auto object-contain"
+              />
+            </div>
+            <h3 className="text-on-surface text-[32px] leading-[44px] font-semibold">
+              مرضیه غفاری
             </h3>
-            <p className="max-w-md text-gray-300">
-              ارائه خدمات حقوقی با بالاترین کیفیت و تضمین رضایت موکلین. ما در
-              کنار شما هستیم تا حقوق قانونی شما را به بهترین شکل تأمین کنیم.
+            <p className="text-on-surface-variant text-[16px] leading-[26px] font-normal">
+              ارائه خدمات حقوقی تخصصی با تکیه بر دانش روز و تعهد به عدالت. همراه
+              شما در پیچیده‌ترین پرونده‌های قضایی.
             </p>
           </div>
-          <div className="grid grid-cols-2 gap-8 md:grid-cols-3">
-            <div>
-              <h4 className="mb-4 text-lg font-semibold">دسترسی سریع</h4>
-              <ul className="flex flex-col gap-2">
-                <li>
-                  <a href="">
-                    <span className="cursor-pointer text-gray-300 transition duration-300 hover:text-white">
-                      خانه
-                    </span>
-                  </a>
-                </li>
-                <li>
-                  <a href="#biography">
-                    <span className="cursor-pointer text-gray-300 transition duration-300 hover:text-white">
-                      بیوگرافی
-                    </span>
-                  </a>
-                </li>
-                <li>
-                  <a href="#services">
-                    <span className="cursor-pointer text-gray-300 transition duration-300 hover:text-white">
-                      خدمات حقوقی
-                    </span>
-                  </a>
-                </li>
-                <li>
-                  <a href="#case-studies">
-                    <span className="cursor-pointer text-gray-300 transition duration-300 hover:text-white">
-                      پرونده های موفق
-                    </span>
-                  </a>
-                </li>
-                <li>
-                  <a href="#contact">
-                    <span className="cursor-pointer text-gray-300 transition duration-300 hover:text-white">
-                      راه های ارتباط
-                    </span>
-                  </a>
-                </li>
-              </ul>
-            </div>
 
-            <div>
-              <h4 className="mb-4 text-lg font-semibold">خدمات حقوقی</h4>
-              <ul className="space-y-2">
-                <li>
-                  <span className="cursor-pointer text-gray-300 transition duration-300 hover:text-white">
-                    حقوق تجاری
-                  </span>
-                </li>
-                <li>
-                  <span className="cursor-pointer text-gray-300 transition duration-300 hover:text-white">
-                    حقوق خانواده
-                  </span>
-                </li>
-                <li>
-                  <span className="cursor-pointer text-gray-300 transition duration-300 hover:text-white">
-                    دعاوی ملکی
-                  </span>
-                </li>
-                <li>
-                  <span className="cursor-pointer text-gray-300 transition duration-300 hover:text-white">
-                    دعاوی کیفری
-                  </span>
-                </li>
-                <li>
-                  <span className="cursor-pointer text-gray-300 transition duration-300 hover:text-white">
-                    تنظیم قراردادها
-                  </span>
-                </li>
-              </ul>
-            </div>
+          {/* Column 2: Quick Links */}
+          <div className="md:col-span-2">
+            <h4 className="text-on-surface mb-6 text-[20px] leading-[28px] font-semibold">
+              دسترسی سریع
+            </h4>
+            <ul className="space-y-4">
+              <li>
+                <Link
+                  href="/"
+                  className="text-on-surface-variant hover:text-secondary text-[16px] leading-[26px] font-normal transition-colors"
+                >
+                  خانه
+                </Link>
+              </li>
+              <li>
+                <a
+                  href="#services"
+                  className="text-on-surface-variant hover:text-secondary text-[16px] leading-[26px] font-normal transition-colors"
+                >
+                  خدمات حقوقی
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#biography"
+                  className="text-on-surface-variant hover:text-secondary text-[16px] leading-[26px] font-normal transition-colors"
+                >
+                  درباره ما
+                </a>
+              </li>
+              <li>
+                <a
+                  href="#success-cases"
+                  className="text-on-surface-variant hover:text-secondary text-[16px] leading-[26px] font-normal transition-colors"
+                >
+                  پرونده‌های موفق
+                </a>
+              </li>
+            </ul>
+          </div>
 
-            <div>
-              <h4 className="mb-4 text-lg font-semibold">تماس با ما</h4>
-              <ul className="space-y-2">
-                <li className="flex items-center gap-2">
-                  <Phone className="size-5" />
-                  <span dir="ltr">+9802177935324</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <Phone className="size-5" />
-                  <span dir="ltr">+989122409217</span>
-                </li>
-                <li className="flex items-center gap-2">
-                  <Mail className="size-5" />
-                  <span>Info@marziehghafari.com</span>
-                </li>
-              </ul>
+          {/* Column 3: Contact Info */}
+          <div className="md:col-span-3">
+            <h4 className="text-on-surface mb-6 text-[20px] leading-[28px] font-semibold">
+              اطلاعات تماس
+            </h4>
+            <ul className="space-y-4">
+              <li className="flex items-start gap-3">
+                <MapPin className="text-secondary text-xl" />
+                <span className="text-on-surface-variant text-[16px] leading-[26px] font-normal">
+                  تهران، میدان رسالت انتهای دردشت میدان شقایق جنب بانک کشاورزی
+                  پلاک ۱۵ طبقه فوقانی دفترخانه
+                </span>
+              </li>
+              <li className="flex items-center gap-3">
+                <Phone className="text-secondary text-xl" />
+                <a
+                  href="tel:+9802177935324"
+                  dir="ltr"
+                  className="text-on-surface-variant text-[16px] leading-[26px] font-normal"
+                >
+                  +9802177935324
+                </a>
+              </li>
+              <li className="flex items-center gap-3">
+                <Mail className="text-secondary text-xl" />
+                <span className="text-on-surface-variant text-[16px] leading-[26px] font-normal">
+                  Info@marziehghafari.com
+                </span>
+              </li>
+            </ul>
+          </div>
+
+          {/* Column 4: Working Hours */}
+          <div className="md:col-span-3">
+            <h4 className="text-on-surface mb-6 text-[20px] leading-[28px] font-semibold">
+              ساعات کاری
+            </h4>
+            <div className="border-outline-variant/20 bg-surface-container rounded border p-4">
+              <p className="text-on-surface-variant mb-2 text-[16px] leading-[26px] font-normal">
+                شنبه تا چهارشنبه:
+              </p>
+              <p className="text-on-surface text-[20px] leading-[28px] font-semibold">
+                ۹ صبح تا 4 عصر
+              </p>
+              <div className="bg-outline-variant/30 my-3 h-px"></div>
+              <p className="text-on-surface-variant text-[16px] leading-[26px] font-normal">
+                پنجشنبه‌ها با تعیین وقت قبلی
+              </p>
             </div>
           </div>
         </div>
 
-        <div className="border-primary-800 mt-8 flex flex-col items-center justify-between border-t pt-8 md:flex-row">
-          <p className="mb-4 text-gray-400 md:mb-0">
-            تمامی حقوق مادی و معنوی محفوظ است. © 1404
+        {/* Bottom Bar */}
+        <div className="border-outline-variant/20 mt-16 flex flex-col items-center justify-between gap-4 border-t pt-8 md:flex-row">
+          <p className="text-on-surface-variant text-[13px] opacity-80">
+            © {new Date().getFullYear()} تمامی حقوق برای دفتر حقوقی مرضیه غفاری
+            محفوظ است.
           </p>
-          <div className="flex space-x-3 space-x-reverse">
-            <span className="cursor-pointer text-gray-400 transition duration-300 hover:text-white">
-              <Send className="size-5" />
-            </span>
-            <span className="cursor-pointer text-gray-400 transition duration-300 hover:text-white">
-              <Instagram className="size-5" />
-            </span>
-            <span className="cursor-pointer text-gray-400 transition duration-300 hover:text-white">
-              <Linkedin className="size-5" />
-            </span>
-            <span className="cursor-pointer text-gray-400 transition duration-300 hover:text-white">
-              <svg
-                aria-hidden="true"
-                className="h-5 w-10"
-                focusable="false"
-                data-prefix="fab"
-                data-icon="whatsapp"
-                role="img"
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="0 0 448 512"
-                data-fa-i2svg=""
-              >
-                <path
-                  fill="currentColor"
-                  d="M380.9 97.1C339 55.1 283.2 32 223.9 32c-122.4 0-222 99.6-222 222 0 39.1 10.2 77.3 29.6 111L0 480l117.7-30.9c32.4 17.7 68.9 27 106.1 27h.1c122.3 0 224.1-99.6 224.1-222 0-59.3-25.2-115-67.1-157zm-157 341.6c-33.2 0-65.7-8.9-94-25.7l-6.7-4-69.8 18.3L72 359.2l-4.4-7c-18.5-29.4-28.2-63.3-28.2-98.2 0-101.7 82.8-184.5 184.6-184.5 49.3 0 95.6 19.2 130.4 54.1 34.8 34.9 56.2 81.2 56.1 130.5 0 101.8-84.9 184.6-186.6 184.6zm101.2-138.2c-5.5-2.8-32.8-16.2-37.9-18-5.1-1.9-8.8-2.8-12.5 2.8-3.7 5.6-14.3 18-17.6 21.8-3.2 3.7-6.5 4.2-12 1.4-32.6-16.3-54-29.1-75.5-66-5.7-9.8 5.7-9.1 16.3-30.3 1.8-3.7.9-6.9-.5-9.7-1.4-2.8-12.5-30.1-17.1-41.2-4.5-10.8-9.1-9.3-12.5-9.5-3.2-.2-6.9-.2-10.6-.2-3.7 0-9.7 1.4-14.8 6.9-5.1 5.6-19.4 19-19.4 46.3 0 27.3 19.9 53.7 22.6 57.4 2.8 3.7 39.1 59.7 94.8 83.8 35.2 15.2 49 16.5 66.6 13.9 10.7-1.6 32.8-13.4 37.4-26.4 4.6-13 4.6-24.1 3.2-26.4-1.3-2.5-5-3.9-10.5-6.6z"
-                ></path>
-              </svg>
-            </span>
-          </div>
+          <p className="text-on-surface-variant text-[13px] opacity-80">
+            طراحی و توسعه توسط{' '}
+            <a
+              href="https://foad-ebrahimi.ir"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-secondary transition-colors hover:underline"
+            >
+              فؤاد ابراهیمی
+            </a>
+          </p>
         </div>
       </div>
     </footer>

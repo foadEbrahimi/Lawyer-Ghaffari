@@ -1,117 +1,100 @@
-import React from 'react'
-import { Baby, Gavel, LandPlot } from 'lucide-react'
+import {
+  Building,
+  Users,
+  Gavel,
+  ArrowLeft,
+  CheckCircle2,
+} from 'lucide-react'
+
+const cases = [
+  {
+    icon: Building,
+    title: 'الزام به تنظیم سند رسمی',
+    category: 'دعاوی ملکی',
+    duration: '۳ ماه',
+    description:
+      'موکل مالک یک واحد آپارتمان در منطقه ولنجک بود که فروشنده از تنظیم سند رسمی امتناع می‌کرد. با ارائه قولنامه رسمی و مستندات پرداخت، حکم الزام به تنظیم سند اخذ شد.',
+    result: 'حکم قطعی به نفع موکل',
+  },
+  {
+    icon: Users,
+    title: 'حضانت فرزند',
+    category: 'دعاوی خانواده',
+    duration: '۲ ماه',
+    description:
+      'پس از صدور حکم اولیه حضانت به نفع پدر، با تهیه گزارش مددکاری اجتماعی و اثبات شرایط مساعد مادر، رأی تجدیدنظر نقض و حضانت به مادر واگذار شد.',
+    result: 'نقض حکم اولیه',
+  },
+  {
+    icon: Gavel,
+    title: 'اقرار به جعل سند',
+    category: 'حقوق کیفری',
+    duration: '۴ ماه',
+    description:
+      'موکل متهم به جعل اسناد بانکی بود. با بررسی کارشناسی و تطبیق امضاها و همچنین ارائه آلیبی محرز، اتهام مردود اعلام و قرار منع تعقیب صادر شد.',
+    result: 'قرار منع تعقیب',
+  },
+]
 
 export default function SuccessCases() {
   return (
     <section
       id="success-cases"
-      className="flex min-h-screen w-full flex-col items-center justify-center px-5 py-0 md:px-10 lg:px-14 xl:px-16 2xl:px-36"
+      className="bg-surface-bright scroll-mt-5 py-20"
+      aria-label="پرونده‌های موفق"
     >
-      <span className="bg-pattents-blue text-persian-blue mb-4 rounded-full px-5 py-2 text-sm font-medium shadow">
-        موفقیت‌ها
-      </span>
-      <h2 className="border-dodger-blue text-persian-blue mb-10 rounded-lg border-b-4 pb-2 text-3xl font-bold xl:mb-16">
-        پرونده‌های موفق
-      </h2>
-      <div className="flex w-full flex-col items-center justify-center gap-7 md:flex-row">
-        <article
-          key={1}
-          className="group w-full rounded-xl bg-white shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-2xl md:w-1/3"
-        >
-          <div className="bg-pattents-blue flex h-40 items-center justify-center rounded-t-xl">
-            <LandPlot
-              className="text-blue-ribbon group-hover:text-dodger-blue size-12 transition-colors duration-300"
-              aria-label="آیکون زمین و املاک"
-            />
-          </div>
-          <div className="px-5 py-6">
-            <h3 className="text-persian-blue text-xl font-bold">
-              اختلاف ملکی – حقوقی
-            </h3>
-            <div className="text-oxford-blue mt-2 mb-4 text-sm">
-              حوزه: حقوقی | مدت زمان: 4 ماه
-            </div>
-            <p className="text-oxford-blue mb-4 line-clamp-3 font-medium">
-              موکل با شریک سابق خود درباره مالکیت یک قطعه زمین دچار اختلاف شده
-              بود. با بررسی دقیق اسناد، تنظیم لایحه قوی و دفاع در چند جلسه
-              دادگاه، موفق به اخذ رأی قطعی شد.
-            </p>
-            <div className="flex items-center justify-between">
-              <span className="rounded-full bg-[#DCFCE7] px-4 py-1.5 text-sm text-[#166534] shadow">
-                موفقیت‌آمیز
-              </span>
-              <button className="text-blue-ribbon hover:text-dodger-blue font-medium transition-colors duration-200">
-                اطلاعات بیشتر
-              </button>
-            </div>
-          </div>
-        </article>
-        <article
-          key={2}
-          className="group w-full rounded-xl bg-white shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-2xl md:w-1/3"
-        >
-          <div className="bg-pattents-blue flex h-40 items-center justify-center rounded-t-xl">
-            <Baby
-              className="text-blue-ribbon group-hover:text-dodger-blue size-12 transition-colors duration-300"
-              aria-label="آیکون کودک"
-            />
-          </div>
-          <div className="px-5 py-6">
-            <h3 className="text-persian-blue text-xl font-bold">
-              حضانت فرزند – خانواده
-            </h3>
-            <div className="text-oxford-blue mt-2 mb-4 text-sm">
-              حوزه: حقوق خانواده | مدت زمان: 2 ماه
-            </div>
-            <p className="text-oxford-blue mb-4 font-medium">
-              در ابتدا حضانت به پدر داده شده بود، اما با ارائه مدارک معتبر و
-              دفاع دقیق، رأی اولیه نقض و حضانت به مادر داده شد.
-            </p>
-            <div className="flex items-center justify-between">
-              <span className="rounded-full bg-[#DCFCE7] px-4 py-1.5 text-sm text-[#166534] shadow">
-                موفقیت‌آمیز
-              </span>
-              <button className="text-blue-ribbon hover:text-dodger-blue font-medium transition-colors duration-200">
-                اطلاعات بیشتر
-              </button>
-            </div>
-          </div>
-        </article>
-        <article
-          key={3}
-          className="group w-full rounded-xl bg-white shadow-lg transition-all duration-300 hover:scale-105 hover:shadow-2xl md:w-1/3"
-        >
-          <div className="bg-pattents-blue flex h-40 items-center justify-center rounded-t-xl">
-            <Gavel
-              className="text-blue-ribbon group-hover:text-dodger-blue size-12 transition-colors duration-300"
-              aria-label="آیکون قضاوت و دادگاه"
-            />
-          </div>
-          <div className="px-5 py-6">
-            <h3 className="text-persian-blue text-xl font-bold">
-              اتهام سرقت – کیفری
-            </h3>
-            <div className="text-oxford-blue mt-2 mb-4 text-sm">
-              حوزه: کیفری | مدت زمان: 3 ماه
-            </div>
-            <p className="text-oxford-blue mb-4 font-medium">
-              موکل به اشتباه متهم به سرقت شده بود. با ارائه مدارک و مستندات، از
-              جمله تصاویر دوربین‌های مداربسته و گواهی شاهدان، بی‌گناهی اثبات شد
-            </p>
-            <div className="flex items-center justify-between">
-              <span className="rounded-full bg-[#DCFCE7] px-4 py-1.5 text-sm text-[#166534] shadow">
-                موفقیت‌آمیز
-              </span>
-              <button className="text-blue-ribbon hover:text-dodger-blue font-medium transition-colors duration-200">
-                اطلاعات بیشتر
-              </button>
-            </div>
-          </div>
-        </article>
+      <div className="mx-auto max-w-[1200px] px-6">
+        <div className="mb-16 text-center">
+          <h2 className="mb-4 text-[32px] font-semibold leading-[44px] text-on-surface">
+            پرونده‌های موفق
+          </h2>
+          <div className="mx-auto h-px w-24 bg-secondary"></div>
+        </div>
+        <div className="grid grid-cols-1 gap-6 md:grid-cols-3">
+          {cases.map((item) => (
+            <article
+              key={item.title}
+              className="group relative overflow-hidden rounded border border-outline-variant/30 bg-surface-container-lowest p-6 transition-all duration-300 hover:border-secondary"
+            >
+              <div className="mb-5 flex items-center justify-between">
+                <div className="flex h-10 w-10 items-center justify-center rounded bg-surface-container">
+                  <item.icon className="text-secondary" size={20} />
+                </div>
+                <span className="rounded bg-surface-container px-3 py-1 text-[12px] font-semibold text-on-surface-variant">
+                  {item.category}
+                </span>
+              </div>
+              <h3 className="mb-2 text-[18px] font-semibold leading-[28px] text-on-surface">
+                {item.title}
+              </h3>
+              <p className="mb-4 text-[14px] leading-[24px] text-on-surface-variant">
+                {item.description}
+              </p>
+              <div className="flex items-center justify-between border-t border-outline-variant/20 pt-4">
+                <div className="flex items-center gap-2">
+                  <CheckCircle2 size={14} className="text-secondary" />
+                  <span className="text-[13px] font-semibold text-secondary">
+                    {item.result}
+                  </span>
+                </div>
+                <span className="text-[12px] text-on-surface-variant">
+                  {item.duration}
+                </span>
+              </div>
+              <div className="absolute top-0 right-0 h-full w-2 origin-top scale-y-0 bg-secondary transition-transform duration-300 group-hover:scale-y-100"></div>
+            </article>
+          ))}
+        </div>
+        <div className="mt-12 text-center">
+          <a
+            href="#contact"
+            className="inline-flex items-center gap-2 rounded bg-primary-container px-8 py-3 text-[13px] font-semibold uppercase tracking-wider text-on-primary-container transition-all duration-300 hover:bg-primary hover:text-on-primary"
+          >
+            مشاهده تمام پرونده‌ها
+            <ArrowLeft size={16} />
+          </a>
+        </div>
       </div>
-      <button className="bg-blue-ribbon hover:bg-dodger-blue mt-16 rounded-lg px-7 py-3 text-lg font-semibold text-white shadow-lg transition-all duration-300 hover:scale-105">
-        مشاهده تمام نمونه کارها
-      </button>
     </section>
   )
 }

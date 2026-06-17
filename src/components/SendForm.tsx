@@ -3,8 +3,6 @@ import { useRef, useState } from 'react'
 
 import emailjs from '@emailjs/browser'
 
-import { Send } from 'lucide-react'
-
 export default function SendForm() {
   const form = useRef<HTMLFormElement | null>(null)
   const [status, setStatus] = useState<string | null>(null)
@@ -34,71 +32,62 @@ export default function SendForm() {
     <form
       onSubmit={sendEmail}
       ref={form}
-      className="mt-5 flex w-full flex-col gap-4"
+      className="space-y-6 scroll-mt-5"
     >
-      <div className="flex items-center gap-5">
-        <div className="flex w-1/2 flex-col gap-2">
-          <label htmlFor="user_name" className="text-lg">
+      <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
+        <div>
+          <label
+            htmlFor="user_name"
+            className="mb-2 block text-[13px] font-semibold uppercase tracking-wider text-on-surface-variant"
+          >
             نام و نام خانوادگی
           </label>
           <input
             required
             type="text"
-            className="rounded-lg border border-black/20 p-2 outline-none focus:ring focus:ring-blue-700"
+            className="w-full rounded border border-outline-variant bg-surface-container-lowest p-3 outline-none transition-colors focus:border-secondary"
             id="user_name"
             name="user_name"
           />
         </div>
-        <div className="flex w-1/2 flex-col gap-2">
-          <label htmlFor="user_phone" className="text-lg">
-            شماره تماس
+        <div>
+          <label
+            htmlFor="user_phone"
+            className="mb-2 block text-[13px] font-semibold uppercase tracking-wider text-on-surface-variant"
+          >
+            ایمیل یا شماره تماس
           </label>
           <input
             required
-            type="number"
-            className="rounded-lg border border-black/20 p-2 outline-none focus:ring focus:ring-blue-700"
+            type="text"
+            className="w-full rounded border border-outline-variant bg-surface-container-lowest p-3 outline-none transition-colors focus:border-secondary"
             id="user_phone"
             name="user_phone"
           />
         </div>
       </div>
-      <div className="flex flex-col gap-2">
-        <label htmlFor="email">ایمیل شما</label>
-        <input
-          required
-          id="email"
-          name="email"
-          type="email"
-          className="rounded-lg border border-black/20 p-2 outline-none focus:ring focus:ring-blue-700"
-        />
-      </div>
-      <div className="flex flex-col gap-2">
-        <label htmlFor="subject">موضوع</label>
-        <input
-          required
-          id="subject"
-          name="subject"
-          type="text"
-          className="rounded-lg border border-black/20 p-2 outline-none focus:ring focus:ring-blue-700"
-        />
-      </div>
-      <div className="flex flex-col gap-2">
-        <label htmlFor="message">پیام</label>
+      <div>
+        <label
+          htmlFor="message"
+          className="mb-2 block text-[13px] font-semibold uppercase tracking-wider text-on-surface-variant"
+        >
+          پیام شما
+        </label>
         <textarea
           required
           id="message"
           name="message"
-          className="max-h-[9rem] min-h-[7rem] rounded-lg border border-black/20 p-2 outline-none focus:ring focus:ring-blue-700"
+          rows={4}
+          className="w-full rounded border border-outline-variant bg-surface-container-lowest p-3 outline-none transition-colors focus:border-secondary"
         />
       </div>
       <button
         type="submit"
-        className="bg-blue-ribbon hover:bg-persian-blue mt-3 flex w-full cursor-pointer items-center justify-center gap-2 rounded-lg p-3 text-white transition-all duration-300 hover:scale-105"
+        className="w-full rounded bg-primary-container py-4 text-[13px] font-semibold uppercase tracking-wider text-on-primary-container transition-colors hover:bg-primary hover:text-on-primary"
       >
-        <Send />
         ارسال پیام
       </button>
-      {status && <p className="mt-2 text-green-600">{status}</p>}
+      {status && <p className="mt-2 text-secondary">{status}</p>}
     </form>
   )
 }

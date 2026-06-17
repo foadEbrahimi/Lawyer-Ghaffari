@@ -3,31 +3,75 @@
 html {
   scroll-behavior: smooth;
 }
+body {
+  font-family: var(--font-vazir), sans-serif;
+}
 ::-webkit-inner-spin-button {
   display: none;
 }
 
 @theme {
-  --color-athens-gray: rgb(249, 250, 251);
-  --color-blue-ribbon: rgb(26, 79, 242);
-  --color-bright-sun: rgb(253, 224, 71);
-  --color-dodger-blue: rgb(42, 109, 252);
-  --color-ebony-clay: rgb(31, 41, 55);
-  --color-french-pass: rgb(191, 219, 254);
-  --color-malibu: rgb(138, 186, 255);
-  --color-oxford-blue: rgb(55, 65, 81);
-  --color-pattents-blue: rgb(219, 234, 254);
-  --color-persian-blue: rgb(26, 51, 180);
-  --color-shamrock: rgb(74, 222, 128);
-  --color-white: rgb(255, 255, 255);
-  --color-white-10: rgba(255, 255, 255, 0.1);
-  --color-white-20: rgba(255, 255, 255, 0.2);
-  --color-white-95: rgba(255, 255, 255, 0.95);
-  --color-zumthor: rgb(248, 248, 248);
-  --color-yellow-custom: rgb(250, 204, 21);
-  --color-light-blue: #d9e7ff;
-  --color-light-green: #f0fdf4;
-  --color-dark-gray: #4b5563;
+  /* Material Design 3 Color Palette from code.html */
+  --color-background: #f9f9ff;
+  --color-surface: #f9f9ff;
+  --color-surface-dim: #cfdaf2;
+  --color-surface-bright: #f9f9ff;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f0f3ff;
+  --color-surface-container: #e7eeff;
+  --color-surface-container-high: #dee8ff;
+  --color-surface-container-highest: #d8e3fb;
+  --color-surface-variant: #d8e3fb;
+  --color-on-surface: #111c2d;
+  --color-on-surface-variant: #44474d;
+  --color-on-background: #111c2d;
+
+  /* Primary */
+  --color-primary: #000000;
+  --color-primary-container: #0d1c32;
+  --color-on-primary: #ffffff;
+  --color-on-primary-container: #76849f;
+  --color-primary-fixed: #d6e3ff;
+  --color-primary-fixed-dim: #b9c7e4;
+  --color-on-primary-fixed: #0d1c32;
+  --color-on-primary-fixed-variant: #39475f;
+  --color-inverse-primary: #b9c7e4;
+
+  /* Secondary */
+  --color-secondary: #775a19;
+  --color-secondary-container: #fed488;
+  --color-on-secondary: #ffffff;
+  --color-on-secondary-container: #785a1a;
+  --color-secondary-fixed: #ffdea5;
+  --color-secondary-fixed-dim: #e9c176;
+  --color-on-secondary-fixed: #261900;
+  --color-on-secondary-fixed-variant: #5d4201;
+
+  /* Tertiary */
+  --color-tertiary: #000000;
+  --color-tertiary-container: #191c1d;
+  --color-on-tertiary: #ffffff;
+  --color-on-tertiary-container: #828485;
+  --color-tertiary-fixed: #e1e3e4;
+  --color-tertiary-fixed-dim: #c5c7c8;
+  --color-on-tertiary-fixed: #191c1d;
+  --color-on-tertiary-fixed-variant: #454748;
+
+  /* Error */
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-on-error: #ffffff;
+  --color-on-error-container: #93000a;
+
+  /* Outline */
+  --color-outline: #75777e;
+  --color-outline-variant: #c5c6cd;
+
+  /* Inverse */
+  --color-inverse-surface: #263143;
+  --color-inverse-on-surface: #ecf1ff;
+
+  /* Shadows */
   --shadow-navbarShadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.1);
   --shadow-navbarShadow2: 0px 4px 6px -4px rgba(0, 0, 0, 0.1);
 }
@@ -46,15 +90,11 @@ html {
   border-radius: 20px;
   transition: all 0.3s ease;
   width: 0;
-  background: linear-gradient(90deg, #2a6dfc, #173cde);
+  background: linear-gradient(90deg, #775a19, #e9c176);
 }
 .navbar-item:hover::before {
   width: 110%;
 }
 .navbar-item:hover {
-  color: var(--color-blue-ribbon);
-}
-
-#hero {
-  background: linear-gradient(45deg, #1a4ff2 0%, #2a6dfc 50%, #173cde 100%);
+  color: var(--color-secondary);
 }

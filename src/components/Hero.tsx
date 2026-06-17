@@ -1,64 +1,50 @@
 import Image from 'next/image'
 
-import { CalendarCheck, Play, Star } from 'lucide-react'
-
-import HeroCounter from './HeroCounter'
-
 export default function Hero() {
   return (
     <section
       id="hero"
-      className="flex min-h-[89.1dvh] flex-col gap-5 px-5 py-10 md:flex-row md:items-center md:justify-between md:px-10 lg:px-14 xl:px-16 2xl:px-36"
+      className="relative flex min-h-[85vh] items-center overflow-hidden"
       aria-label="بخش معرفی"
     >
-      <div className="md:w-1/2">
-        <div className="mb-8 flex w-fit items-center gap-1 rounded-full border border-white/20 bg-white/10 px-4 py-2 font-medium text-white backdrop-blur-lg">
-          <Star className="fill-bright-sun h-5 w-5" stroke="" />
-          <span> بیش از 18 سال تجربه موفق</span>
-        </div>
-        <h1 className="mt-4 text-5xl leading-[4rem] font-bold text-white lg:text-6xl">
-          مشاوره حقوقی <br />
-          <span className="bg-gradient-to-l from-blue-200 to-white bg-clip-text text-transparent">
-            تخصصی و با تجربه
-          </span>
-        </h1>
-        <p className="text-pattents-blue my-8 max-w-2xl text-xl leading-relaxed font-medium">
-          دفاع از حقوق شما با بالاترین استانداردهای حرفه‌ای و تضمین دستیابی به
-          عدالت. ما در کنار شما هستیم تا حقوق قانونی‌تان را به بهترین شکل تأمین
-          کنیم.
-        </p>
-        <div className="flex items-center gap-3">
-          <a
-            href="#contact"
-            className="text-blue-ribbon flex cursor-pointer items-center justify-center gap-1.5 rounded-full border border-white/80 bg-white px-6 py-4 text-lg font-bold transition-all duration-300 hover:-translate-y-1.5"
-          >
-            <CalendarCheck className="h-5 w-5" />
-            مشاوره رایگان
-          </a>
-          <a
-            href="#services"
-            className="hover:bg-white-10 flex cursor-pointer items-center justify-center gap-1.5 rounded-full border border-white px-6 py-4 text-lg font-bold text-white transition-all duration-300 hover:-translate-y-1.5"
-          >
-            <Play fill="white" className="h-5 w-5" />
-            خدمات من
-          </a>
-        </div>
-        <HeroCounter />
+      <div className="absolute inset-0 z-0">
+        <Image
+          unoptimized
+          src="/images/office-hero.jpg"
+          fill
+          loading="lazy"
+          alt="دفتر حقوقی مرضیه غفاری"
+          className="object-cover grayscale"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/40"></div>
       </div>
-      <div className="flex items-center justify-center md:w-1/2">
-        <div className="relative h-[500px] w-[400px] rounded-2xl border border-white/20 bg-white/10 p-5 backdrop-blur-md">
-          <Image
-            unoptimized
-            src="/images/lawyer-ghafari.png"
-            width={500}
-            height={500}
-            loading="lazy"
-            alt="عکس وکیل مرضیه غفاری"
-            className="h-full w-full rounded-2xl object-cover"
-          />
-          <div className="absolute -right-2 -bottom-4 flex w-[150px] items-center justify-center gap-4 rounded-2xl border border-white/20 bg-white/10 py-4 text-sm font-medium text-white backdrop-blur-xl md:-right-5">
-            <span className="h-3 w-3 animate-pulse rounded-full bg-green-500"></span>
-            آماده پاسخگویی
+      <div className="relative z-10 mx-auto grid w-full max-w-[1200px] grid-cols-1 gap-6 px-6 py-20 md:grid-cols-12">
+        <div className="col-span-1 py-12 md:col-span-9">
+          <div className="mr-auto max-w-2xl">
+            <h1 className="mb-8 text-right text-[48px] font-bold leading-[60px] tracking-tight text-white">
+              مرضیه غفاری
+              <span className="mt-4 block text-[32px] font-semibold leading-[44px] text-secondary-container">
+                وکیل پایه یک دادگستری و مشاور حقوقی
+              </span>
+            </h1>
+            <p className="mb-10 border-r-2 border-secondary/50 pr-6 text-right text-[18px] font-normal leading-[30px] text-white/80">
+              تخصص در دعاوی پیچیده تجاری، ملکی و خانواده با رویکردی تحلیلی و
+              حرفه‌ای. ارائه راهکارهای حقوقی هوشمندانه برای چالش‌های پیچیده شما.
+            </p>
+            <div className="flex flex-col justify-end gap-6 sm:flex-row">
+              <a
+                href="#contact"
+                className="rounded bg-secondary px-10 py-4 text-[13px] font-semibold uppercase tracking-wider text-on-secondary shadow-lg transition-all duration-300 hover:shadow-none"
+              >
+                درخواست مشاوره آنلاین
+              </a>
+              <a
+                href="#biography"
+                className="rounded border border-white/40 bg-transparent px-10 py-4 text-[13px] font-semibold uppercase tracking-wider text-white transition-all duration-300 hover:bg-white hover:text-black"
+              >
+                درباره من
+              </a>
+            </div>
           </div>
         </div>
       </div>
