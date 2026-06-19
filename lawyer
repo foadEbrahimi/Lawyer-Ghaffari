@@ -15,6 +15,7 @@ Now let me update the Hero section to match the code.html design.
 **Tool: todowrite**
 
 **Input:**
+
 ```json
 {
   "todos": [
@@ -93,6 +94,7 @@ Now let me update the Hero section to match the code.html design.
 ```
 
 **Output:**
+
 ```
 [
   {
@@ -179,6 +181,7 @@ Now let me update the Hero section to match the code.html design. The code.html 
 **Tool: write**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Hero.tsx",
@@ -187,6 +190,7 @@ Now let me update the Hero section to match the code.html design. The code.html 
 ```
 
 **Output:**
+
 ```
 Wrote file successfully.
 ```
@@ -202,6 +206,7 @@ Now let me create the StatsBar component and update the other components.
 **Tool: todowrite**
 
 **Input:**
+
 ```json
 {
   "todos": [
@@ -280,6 +285,7 @@ Now let me create the StatsBar component and update the other components.
 ```
 
 **Output:**
+
 ```
 [
   {
@@ -366,6 +372,7 @@ Now let me create the StatsBar component.
 **Tool: write**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\StatsBar.tsx",
@@ -374,6 +381,7 @@ Now let me create the StatsBar component.
 ```
 
 **Output:**
+
 ```
 Wrote file successfully.
 ```
@@ -389,6 +397,7 @@ Now let me update the Services component with the Bento Grid layout.
 **Tool: todowrite**
 
 **Input:**
+
 ```json
 {
   "todos": [
@@ -467,6 +476,7 @@ Now let me update the Services component with the Bento Grid layout.
 ```
 
 **Output:**
+
 ```
 [
   {
@@ -553,6 +563,7 @@ Now let me update the Services component with the Bento Grid layout from code.ht
 **Tool: write**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Services.tsx",
@@ -561,6 +572,7 @@ Now let me update the Services component with the Bento Grid layout from code.ht
 ```
 
 **Output:**
+
 ```
 Wrote file successfully.
 ```
@@ -576,6 +588,7 @@ Now let me update the Biography component with the asymmetric layout.
 **Tool: todowrite**
 
 **Input:**
+
 ```json
 {
   "todos": [
@@ -654,6 +667,7 @@ Now let me update the Biography component with the asymmetric layout.
 ```
 
 **Output:**
+
 ```
 [
   {
@@ -740,6 +754,7 @@ Now let me update the Biography component with the asymmetric layout from code.h
 **Tool: write**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Biography.tsx",
@@ -748,6 +763,7 @@ Now let me update the Biography component with the asymmetric layout from code.h
 ```
 
 **Output:**
+
 ```
 Wrote file successfully.
 ```
@@ -763,6 +779,7 @@ Now let me create the ContactCTA component.
 **Tool: todowrite**
 
 **Input:**
+
 ```json
 {
   "todos": [
@@ -841,6 +858,7 @@ Now let me create the ContactCTA component.
 ```
 
 **Output:**
+
 ```
 [
   {
@@ -927,6 +945,7 @@ Now let me create the ContactCTA component.
 **Tool: write**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\ContactCTA.tsx",
@@ -935,6 +954,7 @@ Now let me create the ContactCTA component.
 ```
 
 **Output:**
+
 ```
 Wrote file successfully.
 ```
@@ -950,6 +970,7 @@ Now let me update the Testimonials component with the 3-card grid layout.
 **Tool: todowrite**
 
 **Input:**
+
 ```json
 {
   "todos": [
@@ -1028,6 +1049,7 @@ Now let me update the Testimonials component with the 3-card grid layout.
 ```
 
 **Output:**
+
 ```
 [
   {
@@ -1114,6 +1136,7 @@ Now let me update the Testimonials component with the 3-card grid layout.
 **Tool: write**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Testimonials.tsx",
@@ -1122,6 +1145,7 @@ Now let me update the Testimonials component with the 3-card grid layout.
 ```
 
 **Output:**
+
 ```
 Wrote file successfully.
 ```
@@ -1137,6 +1161,7 @@ Now let me update the Contact component with the 5/7 column layout.
 **Tool: todowrite**
 
 **Input:**
+
 ```json
 {
   "todos": [
@@ -1215,6 +1240,7 @@ Now let me update the Contact component with the 5/7 column layout.
 ```
 
 **Output:**
+
 ```
 [
   {
@@ -1301,6 +1327,7 @@ Now let me update the Contact component with the 5/7 column layout from code.htm
 **Tool: write**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Contact.tsx",
@@ -1309,6 +1336,7 @@ Now let me update the Contact component with the 5/7 column layout from code.htm
 ```
 
 **Output:**
+
 ```
 Wrote file successfully.
 ```
@@ -1324,6 +1352,7 @@ Now let me update the Footer component with the 4-column layout.
 **Tool: todowrite**
 
 **Input:**
+
 ```json
 {
   "todos": [
@@ -1402,6 +1431,7 @@ Now let me update the Footer component with the 4-column layout.
 ```
 
 **Output:**
+
 ```
 [
   {
@@ -1488,6 +1518,7 @@ Now let me update the Footer component with the 4-column layout from code.html.
 **Tool: write**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Footer.tsx",
@@ -1496,6 +1527,7 @@ Now let me update the Footer component with the 4-column layout from code.html.
 ```
 
 **Output:**
+
 ```
 Wrote file successfully.
 ```
@@ -1511,6 +1543,7 @@ Now let me update the SendForm component to match the code.html design.
 **Tool: write**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\SendForm.tsx",
@@ -1519,6 +1552,7 @@ Now let me update the SendForm component to match the code.html design.
 ```
 
 **Output:**
+
 ```
 Wrote file successfully.
 ```
@@ -1534,6 +1568,7 @@ Now let me update the page.tsx to include the new sections in the correct order.
 **Tool: todowrite**
 
 **Input:**
+
 ```json
 {
   "todos": [
@@ -1612,6 +1647,7 @@ Now let me update the page.tsx to include the new sections in the correct order.
 ```
 
 **Output:**
+
 ```
 [
   {
@@ -1698,6 +1734,7 @@ Now let me update the page.tsx to include the new sections in the correct order.
 **Tool: write**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\app\\page.tsx",
@@ -1706,6 +1743,7 @@ Now let me update the page.tsx to include the new sections in the correct order.
 ```
 
 **Output:**
+
 ```
 Wrote file successfully.
 ```
@@ -1721,6 +1759,7 @@ Now let me update the layout.tsx with enhanced SEO metatags including Twitter ca
 **Tool: todowrite**
 
 **Input:**
+
 ```json
 {
   "todos": [
@@ -1799,6 +1838,7 @@ Now let me update the layout.tsx with enhanced SEO metatags including Twitter ca
 ```
 
 **Output:**
+
 ```
 [
   {
@@ -1885,6 +1925,7 @@ Now let me update the layout.tsx with enhanced SEO metatags including Twitter ca
 **Tool: write**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\app\\layout.tsx",
@@ -1893,6 +1934,7 @@ Now let me update the layout.tsx with enhanced SEO metatags including Twitter ca
 ```
 
 **Output:**
+
 ```
 Wrote file successfully.
 ```
@@ -1908,6 +1950,7 @@ Now let me update the next-sitemap.config.js if needed and then run the build to
 **Tool: todowrite**
 
 **Input:**
+
 ```json
 {
   "todos": [
@@ -1986,6 +2029,7 @@ Now let me update the next-sitemap.config.js if needed and then run the build to
 ```
 
 **Output:**
+
 ```
 [
   {
@@ -2072,6 +2116,7 @@ Let me update the next-sitemap config to include more pages and better configura
 **Tool: write**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\next-sitemap.config.js",
@@ -2080,6 +2125,7 @@ Let me update the next-sitemap config to include more pages and better configura
 ```
 
 **Output:**
+
 ```
 Wrote file successfully.
 ```
@@ -2095,6 +2141,7 @@ Now let me run the build to verify everything works correctly.
 **Tool: todowrite**
 
 **Input:**
+
 ```json
 {
   "todos": [
@@ -2173,6 +2220,7 @@ Now let me run the build to verify everything works correctly.
 ```
 
 **Output:**
+
 ```
 [
   {
@@ -2259,6 +2307,7 @@ Now let me run the build to verify everything works correctly.
 **Tool: bash**
 
 **Input:**
+
 ```json
 {
   "command": "cd \"D:\\Lawyer-Ghaffari\" && npm run build 2>&1",
@@ -2268,6 +2317,7 @@ Now let me run the build to verify everything works correctly.
 ```
 
 **Output:**
+
 ```
 npm warn Unknown user config "chromedriver_cdnurl". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
 npm warn Unknown user config "sass-binary-site". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
@@ -2386,6 +2436,7 @@ Need to fix Lucide icon imports. Some icons have different names in lucide-react
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Biography.tsx",
@@ -2395,6 +2446,7 @@ Need to fix Lucide icon imports. Some icons have different names in lucide-react
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -2402,6 +2454,7 @@ Edit applied successfully.
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Biography.tsx",
@@ -2411,6 +2464,7 @@ Edit applied successfully.
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -2418,6 +2472,7 @@ Edit applied successfully.
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Contact.tsx",
@@ -2427,6 +2482,7 @@ Edit applied successfully.
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -2434,6 +2490,7 @@ Edit applied successfully.
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Footer.tsx",
@@ -2443,6 +2500,7 @@ Edit applied successfully.
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -2450,6 +2508,7 @@ Edit applied successfully.
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Services.tsx",
@@ -2459,6 +2518,7 @@ Edit applied successfully.
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -2466,6 +2526,7 @@ Edit applied successfully.
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\StatsBar.tsx",
@@ -2475,6 +2536,7 @@ Edit applied successfully.
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -2482,6 +2544,7 @@ Edit applied successfully.
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Testimonials.tsx",
@@ -2491,6 +2554,7 @@ Edit applied successfully.
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -2508,6 +2572,7 @@ Now fix the component references to the renamed icons:
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Contact.tsx",
@@ -2517,6 +2582,7 @@ Now fix the component references to the renamed icons:
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -2524,6 +2590,7 @@ Edit applied successfully.
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Contact.tsx",
@@ -2533,6 +2600,7 @@ Edit applied successfully.
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -2540,6 +2608,7 @@ Edit applied successfully.
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Contact.tsx",
@@ -2549,6 +2618,7 @@ Edit applied successfully.
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -2556,6 +2626,7 @@ Edit applied successfully.
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Footer.tsx",
@@ -2565,6 +2636,7 @@ Edit applied successfully.
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -2572,6 +2644,7 @@ Edit applied successfully.
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Footer.tsx",
@@ -2581,6 +2654,7 @@ Edit applied successfully.
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -2588,6 +2662,7 @@ Edit applied successfully.
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Footer.tsx",
@@ -2597,6 +2672,7 @@ Edit applied successfully.
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -2604,6 +2680,7 @@ Edit applied successfully.
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Footer.tsx",
@@ -2613,6 +2690,7 @@ Edit applied successfully.
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -2620,6 +2698,7 @@ Edit applied successfully.
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Services.tsx",
@@ -2629,6 +2708,7 @@ Edit applied successfully.
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -2636,6 +2716,7 @@ Edit applied successfully.
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Services.tsx",
@@ -2645,6 +2726,7 @@ Edit applied successfully.
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -2652,6 +2734,7 @@ Edit applied successfully.
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\StatsBar.tsx",
@@ -2661,6 +2744,7 @@ Edit applied successfully.
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -2668,6 +2752,7 @@ Edit applied successfully.
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\StatsBar.tsx",
@@ -2677,6 +2762,7 @@ Edit applied successfully.
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -2684,6 +2770,7 @@ Edit applied successfully.
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Testimonials.tsx",
@@ -2693,6 +2780,7 @@ Edit applied successfully.
 ```
 
 **Error:**
+
 ```
 Found multiple matches for oldString. Provide more surrounding context to make the match unique.
 ```
@@ -2708,6 +2796,7 @@ Need more context for the FormatQuote → Quote replacement in Testimonials.tsx.
 **Tool: read**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Testimonials.tsx"
@@ -2715,12 +2804,13 @@ Need more context for the FormatQuote → Quote replacement in Testimonials.tsx.
 ```
 
 **Output:**
+
 ```
 <path>D:\Lawyer-Ghaffari\src\components\Testimonials.tsx</path>
 <type>file</type>
 <content>
 1: import { Quote } from 'lucide-react'
-2: 
+2:
 3: export default function Testimonials() {
 4:   return (
 5:     <section
@@ -2805,6 +2895,7 @@ I see - the import was already fixed to `Quote` but the usages still say `Format
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Testimonials.tsx",
@@ -2815,6 +2906,7 @@ I see - the import was already fixed to `Quote` but the usages still say `Format
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -2830,6 +2922,7 @@ Now let me run the build again to verify everything works correctly.
 **Tool: bash**
 
 **Input:**
+
 ```json
 {
   "command": "cd \"D:\\Lawyer-Ghaffari\" && npm run build 2>&1",
@@ -2839,6 +2932,7 @@ Now let me run the build again to verify everything works correctly.
 ```
 
 **Output:**
+
 ```
 npm warn Unknown user config "chromedriver_cdnurl". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
 npm warn Unknown user config "sass-binary-site". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
@@ -2875,6 +2969,7 @@ I need to fix the lint errors by using `Link` from `next/link` instead of `<a>` 
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Footer.tsx",
@@ -2884,6 +2979,7 @@ I need to fix the lint errors by using `Link` from `next/link` instead of `<a>` 
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -2891,6 +2987,7 @@ Edit applied successfully.
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Footer.tsx",
@@ -2900,6 +2997,7 @@ Edit applied successfully.
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -2907,6 +3005,7 @@ Edit applied successfully.
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\NavbarMobile.tsx",
@@ -2916,6 +3015,7 @@ Edit applied successfully.
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -2923,6 +3023,7 @@ Edit applied successfully.
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\NavbarMobile.tsx",
@@ -2932,6 +3033,7 @@ Edit applied successfully.
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -2947,6 +3049,7 @@ Now let me run the build again to verify everything works correctly.
 **Tool: bash**
 
 **Input:**
+
 ```json
 {
   "command": "cd \"D:\\Lawyer-Ghaffari\" && npm run build 2>&1",
@@ -2956,6 +3059,7 @@ Now let me run the build again to verify everything works correctly.
 ```
 
 **Output:**
+
 ```
 npm warn Unknown user config "chromedriver_cdnurl". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
 npm warn Unknown user config "sass-binary-site". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
@@ -2970,9 +3074,9 @@ npm warn Unknown user config "sass-binary-site". This will stop working in the n
    Linting and checking validity of types ...
    Collecting page data ...
    Generating static pages (0/5) ...
-   Generating static pages (1/5) 
-   Generating static pages (2/5) 
-   Generating static pages (3/5) 
+   Generating static pages (1/5)
+   Generating static pages (2/5)
+   Generating static pages (3/5)
  ✓ Generating static pages (5/5)
    Finalizing page optimization ...
    Collecting build traces ...
@@ -3004,14 +3108,14 @@ Route (app)                                 Size  First Load JS
 │ sitemaps      │ 1      │
 └───────────────┴────────┘
 -----------------------------------------------------
- SITEMAP INDICES 
+ SITEMAP INDICES
 -----------------------------------------------------
 
    ○ https://www.marziehghafari.com/sitemap.xml
 
 
 -----------------------------------------------------
- SITEMAPS 
+ SITEMAPS
 -----------------------------------------------------
 
    ○ https://www.marziehghafari.com/sitemap-0.xml
@@ -3033,6 +3137,7 @@ Build succeeded. Let me verify the generated SEO files:
 **Tool: read**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\out\\robots.txt"
@@ -3040,6 +3145,7 @@ Build succeeded. Let me verify the generated SEO files:
 ```
 
 **Output:**
+
 ```
 <path>D:\Lawyer-Ghaffari\out\robots.txt</path>
 <type>file</type>
@@ -3047,10 +3153,10 @@ Build succeeded. Let me verify the generated SEO files:
 1: # *
 2: User-agent: *
 3: Allow: /
-4: 
+4:
 5: # Host
 6: Host: https://www.marziehghafari.com
-7: 
+7:
 8: # Sitemaps
 9: Sitemap: https://www.marziehghafari.com/sitemap.xml
 
@@ -3061,6 +3167,7 @@ Build succeeded. Let me verify the generated SEO files:
 **Tool: read**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\out\\sitemap.xml"
@@ -3068,6 +3175,7 @@ Build succeeded. Let me verify the generated SEO files:
 ```
 
 **Output:**
+
 ```
 <path>D:\Lawyer-Ghaffari\out\sitemap.xml</path>
 <type>file</type>
@@ -3084,6 +3192,7 @@ Build succeeded. Let me verify the generated SEO files:
 **Tool: read**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\out\\sitemap-0.xml"
@@ -3091,6 +3200,7 @@ Build succeeded. Let me verify the generated SEO files:
 ```
 
 **Output:**
+
 ```
 <path>D:\Lawyer-Ghaffari\out\sitemap-0.xml</path>
 <type>file</type>
@@ -3116,6 +3226,7 @@ Everything looks good. Let me update the todo list and provide a summary.
 **Tool: todowrite**
 
 **Input:**
+
 ```json
 {
   "todos": [
@@ -3194,6 +3305,7 @@ Everything looks good. Let me update the todo list and provide a summary.
 ```
 
 **Output:**
+
 ```
 [
   {
@@ -3280,6 +3392,7 @@ All tasks completed successfully. Let me provide a summary to the user.
 All done. Build succeeded with 0 errors. Here's what was completed:
 
 ### Design Changes (matching code.html)
+
 - **Color scheme**: Material Design 3 palette (surface/secondary/primary-container)
 - **Navbar**: Sticky top bar with logo, nav links, CTA button
 - **Hero**: Full-width background image with gradient overlay
@@ -3292,12 +3405,14 @@ All done. Build succeeded with 0 errors. Here's what was completed:
 - **Footer**: 4-column layout with working hours
 
 ### SEO & Sitemap
+
 - **sitemap.xml**: Auto-generated via `next-sitemap` with 2 URLs
 - **robots.txt**: Auto-generated with `Allow: /` and sitemap reference
 - **Metatags**: Enhanced with Twitter cards, Open Graph images, keywords, structured data (JSON-LD for Attorney/LocalBusiness)
 - **Theme color**: `#0d1c32` added
 
 ### New Files Created
+
 - `src/components/StatsBar.tsx`
 - `src/components/ContactCTA.tsx`
 
@@ -3319,6 +3434,7 @@ The user wants me to update the SuccessCases component with a modern, minimal ca
 **Tool: read**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\SuccessCases.tsx"
@@ -3326,13 +3442,14 @@ The user wants me to update the SuccessCases component with a modern, minimal ca
 ```
 
 **Output:**
+
 ```
 <path>D:\Lawyer-Ghaffari\src\components\SuccessCases.tsx</path>
 <type>file</type>
 <content>
 1: import React from 'react'
 2: import { Baby, Gavel, LandPlot } from 'lucide-react'
-3: 
+3:
 4: export default function SuccessCases() {
 5:   return (
 6:     <section
@@ -3469,6 +3586,7 @@ Let me write the new component.
 **Tool: write**
 
 **Input:**
+
 ```json
 {
   "content": "import {\n  Building,\n  Users,\n  Gavel,\n  ArrowLeft,\n  CheckCircle2,\n} from 'lucide-react'\n\nconst cases = [\n  {\n    icon: Building,\n    title: 'الزام به تنظیم سند رسمی',\n    category: 'دعاوی ملکی',\n    duration: '۳ ماه',\n    description:\n      'موکل مالک یک واحد آپارتمان در منطقه ولنجک بود که فروشنده از تنظیم سند رسمی امتناع می‌کرد. با ارائه قولنامه رسمی و مستندات پرداخت، حکم الزام به تنظیم سند اخذ شد.',\n    result: 'حکم قطعی به نفع موکل',\n  },\n  {\n    icon: Users,\n    title: 'حضانت فرزند',\n    category: 'دعاوی خانواده',\n    duration: '۲ ماه',\n    description:\n      'پس از صدور حکم اولیه حضانت به نفع پدر، با تهیه گزارش مددکاری اجتماعی و اثبات شرایط مساعد مادر، رأی تجدیدنظر نقض و حضانت به مادر واگذار شد.',\n    result: 'نقض حکم اولیه',\n  },\n  {\n    icon: Gavel,\n    title: 'اقرار به جعل سند',\n    category: 'حقوق کیفری',\n    duration: '۴ ماه',\n    description:\n      'موکل متهم به جعل اسناد بانکی بود. با بررسی کارشناسی و تطبیق امضاها و همچنین ارائه آلیبی محرز، اتهام مردود اعلام و قرار منع تعقیب صادر شد.',\n    result: 'قرار منع تعقیب',\n  },\n]\n\nexport default function SuccessCases() {\n  return (\n    <section\n      id=\"success-cases\"\n      className=\"bg-surface-bright py-20\"\n      aria-label=\"پرونده‌های موفق\"\n    >\n      <div className=\"mx-auto max-w-[1200px] px-6\">\n        <div className=\"mb-16 text-center\">\n          <h2 className=\"mb-4 font-[Vazirmatn] text-[32px] font-semibold leading-[44px] text-on-surface\">\n            پرونده‌های موفق\n          </h2>\n          <div className=\"mx-auto h-px w-24 bg-secondary\"></div>\n        </div>\n        <div className=\"grid grid-cols-1 gap-6 md:grid-cols-3\">\n          {cases.map((item) => (\n            <article\n              key={item.title}\n              className=\"group relative overflow-hidden rounded border border-outline-variant/30 bg-surface-container-lowest p-6 transition-all duration-300 hover:border-secondary\"\n            >\n              <div className=\"mb-5 flex items-center justify-between\">\n                <div className=\"flex h-10 w-10 items-center justify-center rounded bg-surface-container\">\n                  <item.icon className=\"text-secondary\" size={20} />\n                </div>\n                <span className=\"rounded bg-surface-container px-3 py-1 font-[Vazirmatn] text-[12px] font-semibold text-on-surface-variant\">\n                  {item.category}\n                </span>\n              </div>\n              <h3 className=\"mb-2 font-[Vazirmatn] text-[18px] font-semibold leading-[28px] text-on-surface\">\n                {item.title}\n              </h3>\n              <p className=\"mb-4 font-[Vazirmatn] text-[14px] leading-[24px] text-on-surface-variant\">\n                {item.description}\n              </p>\n              <div className=\"flex items-center justify-between border-t border-outline-variant/20 pt-4\">\n                <div className=\"flex items-center gap-2\">\n                  <CheckCircle2 size={14} className=\"text-secondary\" />\n                  <span className=\"font-[Vazirmatn] text-[13px] font-semibold text-secondary\">\n                    {item.result}\n                  </span>\n                </div>\n                <span className=\"font-[Vazirmatn] text-[12px] text-on-surface-variant\">\n                  {item.duration}\n                </span>\n              </div>\n              <div className=\"absolute top-0 right-0 h-full w-2 origin-top scale-y-0 bg-secondary transition-transform duration-300 group-hover:scale-y-100\"></div>\n            </article>\n          ))}\n        </div>\n        <div className=\"mt-12 text-center\">\n          <a\n            href=\"#contact\"\n            className=\"inline-flex items-center gap-2 rounded bg-primary-container px-8 py-3 font-[Vazirmatn] text-[13px] font-semibold uppercase tracking-wider text-on-primary-container transition-all duration-300 hover:bg-primary hover:text-on-primary\"\n          >\n            مشاهده تمام پرونده‌ها\n            <ArrowLeft size={16} />\n          </a>\n        </div>\n      </div>\n    </section>\n  )\n}\n",
@@ -3477,6 +3595,7 @@ Let me write the new component.
 ```
 
 **Output:**
+
 ```
 Wrote file successfully.
 ```
@@ -3492,6 +3611,7 @@ Now let me run the build to verify everything works correctly.
 **Tool: bash**
 
 **Input:**
+
 ```json
 {
   "command": "cd \"D:\\Lawyer-Ghaffari\" && npm run build 2>&1",
@@ -3501,6 +3621,7 @@ Now let me run the build to verify everything works correctly.
 ```
 
 **Output:**
+
 ```
 npm warn Unknown user config "chromedriver_cdnurl". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
 npm warn Unknown user config "sass-binary-site". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
@@ -3515,9 +3636,9 @@ npm warn Unknown user config "sass-binary-site". This will stop working in the n
    Linting and checking validity of types ...
    Collecting page data ...
    Generating static pages (0/5) ...
-   Generating static pages (1/5) 
-   Generating static pages (2/5) 
-   Generating static pages (3/5) 
+   Generating static pages (1/5)
+   Generating static pages (2/5)
+   Generating static pages (3/5)
  ✓ Generating static pages (5/5)
    Finalizing page optimization ...
    Collecting build traces ...
@@ -3549,14 +3670,14 @@ Route (app)                                 Size  First Load JS
 │ sitemaps      │ 1      │
 └───────────────┴────────┘
 -----------------------------------------------------
- SITEMAP INDICES 
+ SITEMAP INDICES
 -----------------------------------------------------
 
    ○ https://www.marziehghafari.com/sitemap.xml
 
 
 -----------------------------------------------------
- SITEMAPS 
+ SITEMAPS
 -----------------------------------------------------
 
    ○ https://www.marziehghafari.com/sitemap-0.xml
@@ -3576,6 +3697,7 @@ Build succeeded with 0 errors. The SuccessCases component has been updated with 
 Build succeeded. Updated `SuccessCases.tsx` with:
 
 **Design changes:**
+
 - Minimal cards with subtle borders (no heavy shadows)
 - Consistent Material Design 3 theme
 - Icon in a small container + category badge
@@ -3583,6 +3705,7 @@ Build succeeded. Updated `SuccessCases.tsx` with:
 - Clean layout: title, description, result + duration footer
 
 **Realistic case data:**
+
 1. **الزام به تنظیم سند رسمی** – Real estate dispute, 3 months, court ruled for client
 2. **حضانت فرزند** – Family custody case, 2 months, appeal overturned initial ruling
 3. **اقرار به جعل سند** – Criminal case (forgery accusation), 4 months, prosecution dismissed
@@ -3604,6 +3727,7 @@ The user is saying the font doesn't apply. Let me check the font configuration i
 **Tool: read**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\font.ts"
@@ -3611,12 +3735,13 @@ The user is saying the font doesn't apply. Let me check the font configuration i
 ```
 
 **Output:**
+
 ```
 <path>D:\Lawyer-Ghaffari\src\font.ts</path>
 <type>file</type>
 <content>
 1: import localFont from 'next/font/local'
-2: 
+2:
 3: export const vazir = localFont({
 4:   src: [
 5:     {
@@ -3676,6 +3801,7 @@ The user is saying the font doesn't apply. Let me check the font configuration i
 **Tool: read**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\app\\globals.css"
@@ -3683,19 +3809,20 @@ The user is saying the font doesn't apply. Let me check the font configuration i
 ```
 
 **Output:**
+
 ```
 <path>D:\Lawyer-Ghaffari\src\app\globals.css</path>
 <type>file</type>
 <content>
 1: @import 'tailwindcss';
-2: 
+2:
 3: html {
 4:   scroll-behavior: smooth;
 5: }
 6: ::-webkit-inner-spin-button {
 7:   display: none;
 8: }
-9: 
+9:
 10: @theme {
 11:   /* Material Design 3 Color Palette from code.html */
 12:   --color-background: #f9f9ff;
@@ -3711,7 +3838,7 @@ The user is saying the font doesn't apply. Let me check the font configuration i
 22:   --color-on-surface: #111c2d;
 23:   --color-on-surface-variant: #44474d;
 24:   --color-on-background: #111c2d;
-25: 
+25:
 26:   /* Primary */
 27:   --color-primary: #000000;
 28:   --color-primary-container: #0d1c32;
@@ -3722,7 +3849,7 @@ The user is saying the font doesn't apply. Let me check the font configuration i
 33:   --color-on-primary-fixed: #0d1c32;
 34:   --color-on-primary-fixed-variant: #39475f;
 35:   --color-inverse-primary: #b9c7e4;
-36: 
+36:
 37:   /* Secondary */
 38:   --color-secondary: #775a19;
 39:   --color-secondary-container: #fed488;
@@ -3732,7 +3859,7 @@ The user is saying the font doesn't apply. Let me check the font configuration i
 43:   --color-secondary-fixed-dim: #e9c176;
 44:   --color-on-secondary-fixed: #261900;
 45:   --color-on-secondary-fixed-variant: #5d4201;
-46: 
+46:
 47:   /* Tertiary */
 48:   --color-tertiary: #000000;
 49:   --color-tertiary-container: #191c1d;
@@ -3742,26 +3869,26 @@ The user is saying the font doesn't apply. Let me check the font configuration i
 53:   --color-tertiary-fixed-dim: #c5c7c8;
 54:   --color-on-tertiary-fixed: #191c1d;
 55:   --color-on-tertiary-fixed-variant: #454748;
-56: 
+56:
 57:   /* Error */
 58:   --color-error: #ba1a1a;
 59:   --color-error-container: #ffdad6;
 60:   --color-on-error: #ffffff;
 61:   --color-on-error-container: #93000a;
-62: 
+62:
 63:   /* Outline */
 64:   --color-outline: #75777e;
 65:   --color-outline-variant: #c5c6cd;
-66: 
+66:
 67:   /* Inverse */
 68:   --color-inverse-surface: #263143;
 69:   --color-inverse-on-surface: #ecf1ff;
-70: 
+70:
 71:   /* Shadows */
 72:   --shadow-navbarShadow: 0px 10px 15px -3px rgba(0, 0, 0, 0.1);
 73:   --shadow-navbarShadow2: 0px 4px 6px -4px rgba(0, 0, 0, 0.1);
 74: }
-75: 
+75:
 76: .navbar-item {
 77:   position: relative;
 78:   cursor: pointer;
@@ -3784,7 +3911,7 @@ The user is saying the font doesn't apply. Let me check the font configuration i
 95: .navbar-item:hover {
 96:   color: var(--color-secondary);
 97: }
-98: 
+98:
 99: #hero {
 100:   background: linear-gradient(135deg, #0d1c32 0%, #263143 50%, #111c2d 100%);
 101: }
@@ -3796,6 +3923,7 @@ The user is saying the font doesn't apply. Let me check the font configuration i
 **Tool: read**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\app\\layout.tsx"
@@ -3803,15 +3931,16 @@ The user is saying the font doesn't apply. Let me check the font configuration i
 ```
 
 **Output:**
+
 ```
 <path>D:\Lawyer-Ghaffari\src\app\layout.tsx</path>
 <type>file</type>
 <content>
 1: import type { Metadata } from 'next'
-2: 
+2:
 3: import { vazir } from '@/font'
 4: import './globals.css'
-5: 
+5:
 6: export const metadata: Metadata = {
 7:   title: 'مرضیه غفاری | وکیل پایه یک دادگستری و مشاور حقوقی',
 8:   description:
@@ -3885,7 +4014,7 @@ The user is saying the font doesn't apply. Let me check the font configuration i
 76:     google: 'your-google-verification-code',
 77:   },
 78: }
-79: 
+79:
 80: export default function RootLayout({
 81:   children,
 82: }: Readonly<{
@@ -3914,15 +4043,18 @@ _Thinking:_
 The issue is that the font is applied via `vazir.className` on the body, but in all the components I'm using `font-[Vazirmatn]` which is trying to reference a font family called "Vazirmatn". However, Next.js's `next/font/local` generates a unique CSS class name for the font and applies a hashed font-family name - it doesn't create a "Vazirmatn" font family.
 
 There are two approaches to fix this:
+
 1. Use `vazir.variable` (CSS variable) and apply it to the html element, then use `var(--font-vazir)` in Tailwind
 2. Remove all `font-[Vazirmatn]` from components and rely on the body's font inheritance
 
 The simplest and most correct approach is:
+
 - Add `vazir.variable` to the html element (CSS variable approach)
 - Add a global CSS rule to set the body font using that variable
 - Remove all the `font-[Vazirmatn]` classes from components since the font will inherit from body
 
 Actually, the cleanest approach with Tailwind CSS v4 is:
+
 1. Add `--font-vazir` as a CSS variable on the html element
 2. Set `font-family: var(--font-vazir)` on the body globally
 3. Remove all `font-[Vazirmatn]` from individual components (they'll inherit from body)
@@ -3932,6 +4064,7 @@ The problem is that all components use `font-[Vazirmatn]` but Next.js `localFont
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\app\\layout.tsx",
@@ -3941,6 +4074,7 @@ The problem is that all components use `font-[Vazirmatn]` but Next.js `localFont
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -3956,6 +4090,7 @@ Now I need to add a global CSS rule to set the font-family on the body using the
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\app\\globals.css",
@@ -3965,6 +4100,7 @@ Now I need to add a global CSS rule to set the font-family on the body using the
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -3982,6 +4118,7 @@ Now remove all `font-[Vazirmatn]` from every component — the body font will in
 **Tool: bash**
 
 **Input:**
+
 ```json
 {
   "command": "cd \"D:\\Lawyer-Ghaffari\" && rg -c \"font-\\[Vazirmatn\\]\" src/components/ 2>&1",
@@ -3990,6 +4127,7 @@ Now remove all `font-[Vazirmatn]` from every component — the body font will in
 ```
 
 **Output:**
+
 ```
 /usr/bin/bash: line 1: rg: command not found
 
@@ -4006,6 +4144,7 @@ Let me use grep instead
 **Tool: grep**
 
 **Input:**
+
 ```json
 {
   "pattern": "font-\\[Vazirmatn\\]",
@@ -4014,6 +4153,7 @@ Let me use grep instead
 ```
 
 **Output:**
+
 ```
 Found 76 matches
 D:\Lawyer-Ghaffari\src\components\SendForm.tsx:
@@ -4204,6 +4344,7 @@ _Thinking:_
 **Tool: task**
 
 **Input:**
+
 ```json
 {
   "description": "Remove font-[Vazirmatn] from all components",
@@ -4213,6 +4354,7 @@ _Thinking:_
 ```
 
 **Output:**
+
 ```
 <task id="ses_129d32b4effep6878xjpL3Bh0p" state="completed">
 <task_result>
@@ -4247,6 +4389,7 @@ Good, all font-[Vazirmatn] instances have been removed. Now let me build to veri
 **Tool: bash**
 
 **Input:**
+
 ```json
 {
   "command": "cd \"D:\\Lawyer-Ghaffari\" && npm run build 2>&1",
@@ -4256,6 +4399,7 @@ Good, all font-[Vazirmatn] instances have been removed. Now let me build to veri
 ```
 
 **Output:**
+
 ```
 npm warn Unknown user config "chromedriver_cdnurl". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
 npm warn Unknown user config "sass-binary-site". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
@@ -4289,6 +4433,7 @@ There's a build error about `/_not-found`. This might be because the `out/` dire
 **Tool: glob**
 
 **Input:**
+
 ```json
 {
   "pattern": "src/app/not-found*"
@@ -4296,6 +4441,7 @@ There's a build error about `/_not-found`. This might be because the `out/` dire
 ```
 
 **Output:**
+
 ```
 No files found
 ```
@@ -4311,6 +4457,7 @@ The error is about `/_not-found` page. This is a Next.js internal page. Let me t
 **Tool: bash**
 
 **Input:**
+
 ```json
 {
   "command": "cd \"D:\\Lawyer-Ghaffari\" && rm -rf .next && npm run build 2>&1",
@@ -4320,6 +4467,7 @@ The error is about `/_not-found` page. This is a Next.js internal page. Let me t
 ```
 
 **Output:**
+
 ```
 npm warn Unknown user config "chromedriver_cdnurl". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
 npm warn Unknown user config "sass-binary-site". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
@@ -4334,9 +4482,9 @@ npm warn Unknown user config "sass-binary-site". This will stop working in the n
    Linting and checking validity of types ...
    Collecting page data ...
    Generating static pages (0/5) ...
-   Generating static pages (1/5) 
-   Generating static pages (2/5) 
-   Generating static pages (3/5) 
+   Generating static pages (1/5)
+   Generating static pages (2/5)
+   Generating static pages (3/5)
  ✓ Generating static pages (5/5)
    Finalizing page optimization ...
    Collecting build traces ...
@@ -4368,14 +4516,14 @@ Route (app)                                 Size  First Load JS
 │ sitemaps      │ 1      │
 └───────────────┴────────┘
 -----------------------------------------------------
- SITEMAP INDICES 
+ SITEMAP INDICES
 -----------------------------------------------------
 
    ○ https://www.marziehghafari.com/sitemap.xml
 
 
 -----------------------------------------------------
- SITEMAPS 
+ SITEMAPS
 -----------------------------------------------------
 
    ○ https://www.marziehghafari.com/sitemap-0.xml
@@ -4415,6 +4563,7 @@ The user wants to fix the navbar links gap. Let me look at the current Navbar co
 **Tool: read**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Navbar.tsx"
@@ -4422,15 +4571,16 @@ The user wants to fix the navbar links gap. Let me look at the current Navbar co
 ```
 
 **Output:**
+
 ```
 <path>D:\Lawyer-Ghaffari\src\components\Navbar.tsx</path>
 <type>file</type>
 <content>
 1: import Image from 'next/image'
 2: import Link from 'next/link'
-3: 
+3:
 4: import NavbarMobile from './NavbarMobile'
-5: 
+5:
 6: export default function Navbar() {
 7:   return (
 8:     <nav
@@ -4503,22 +4653,26 @@ The user wants to fix the navbar links gap. Let me look at the current Navbar co
 _Thinking:_
 
 I see the issue - the font-[Vazirmatn] removal by the task agent corrupted some class names. For example:
+
 - `text-on-sur lg:text-lgface-variant` should be `text-on-surface-variant lg:text-lg`
 - `text-on-sur lg:text-lgface-variant` should be `text-on-surface-variant lg:text-lg`
 
 Also, the spacing issue - `space-x-8` with `space-x-reverse` might not be working well. Let me look at the code.html reference for the navbar spacing:
 
 From code.html:
+
 ```
 <div class="hidden md:flex space-x-8 space-x-reverse items-center">
 ```
 
 And the links have:
+
 ```
 class="font-title-md text-title-md text-on-surface-variant dark:text-on-tertiary-container hover:text-secondary transition-all duration-300"
 ```
 
 The issue is:
+
 1. The font-[Vazirmatn] removal corrupted some class names (e.g., `text-on-sur` + `face-variant` became `text-on-sur lg:text-lgface-variant`)
 2. The spacing might need adjustment
 
@@ -4529,6 +4683,7 @@ The font-[Vazirmatn] removal corrupted some class names. Let me fix the Navbar:
 **Tool: write**
 
 **Input:**
+
 ```json
 {
   "content": "import Image from 'next/image'\nimport Link from 'next/link'\n\nimport NavbarMobile from './NavbarMobile'\n\nexport default function Navbar() {\n  return (\n    <nav\n      className=\"bg-surface border-outline-variant sticky top-0 z-50 border-b\"\n      aria-label=\"ناوبری اصلی\"\n    >\n      <div className=\"mx-auto flex max-w-[1200px] items-center justify-between px-6 py-4\">\n        <Link href=\"/\" className=\"block h-12 w-auto\">\n          <Image\n            unoptimized\n            width={48}\n            height={48}\n            alt=\"لوگو مرضیه غفاری\"\n            src=\"/images/logo.png\"\n            className=\"h-full w-auto object-contain\"\n          />\n        </Link>\n        <div className=\"hidden items-center gap-8 md:flex\">\n          <Link\n            href=\"/\"\n            className=\"border-b-2 border-secondary pb-1 text-sm font-semibold leading-[28px] text-primary lg:text-lg\"\n          >\n            خانه\n          </Link>\n          <a\n            href=\"#services\"\n            className=\"text-sm font-semibold leading-[28px] text-on-surface-variant transition-all duration-300 hover:text-secondary lg:text-lg\"\n          >\n            خدمات حقوقی\n          </a>\n          <a\n            href=\"#biography\"\n            className=\"text-sm font-semibold leading-[28px] text-on-surface-variant transition-all duration-300 hover:text-secondary lg:text-lg\"\n          >\n            درباره ما\n          </a>\n          <a\n            href=\"#success-cases\"\n            className=\"text-sm font-semibold leading-[28px] text-on-surface-variant transition-all duration-300 hover:text-secondary lg:text-lg\"\n          >\n            پرونده‌های موفق\n          </a>\n          <a\n            href=\"#contact\"\n            className=\"text-sm font-semibold leading-[28px] text-on-surface-variant transition-all duration-300 hover:text-secondary lg:text-lg\"\n          >\n            تماس\n          </a>\n        </div>\n        <a\n          href=\"#contact\"\n          className=\"bg-secondary text-on-secondary hover:bg-on-secondary-fixed hover:text-secondary-fixed rounded px-6 py-2 text-[13px] font-semibold tracking-wider uppercase transition-colors\"\n        >\n          درخواست مشاوره\n        </a>\n        <NavbarMobile />\n      </div>\n    </nav>\n  )\n}\n",
@@ -4537,6 +4692,7 @@ The font-[Vazirmatn] removal corrupted some class names. Let me fix the Navbar:
 ```
 
 **Output:**
+
 ```
 Wrote file successfully.
 ```
@@ -4554,6 +4710,7 @@ Let me also check and fix any other corrupted class names from the font removal:
 **Tool: grep**
 
 **Input:**
+
 ```json
 {
   "path": "D:\\Lawyer-Ghaffari\\src\\components",
@@ -4562,6 +4719,7 @@ Let me also check and fix any other corrupted class names from the font removal:
 ```
 
 **Output:**
+
 ```
 No files found
 ```
@@ -4577,6 +4735,7 @@ Good, the corruption was only in Navbar. Let me verify the build works.
 **Tool: bash**
 
 **Input:**
+
 ```json
 {
   "command": "cd \"D:\\Lawyer-Ghaffari\" && rm -rf .next && npm run build 2>&1",
@@ -4586,6 +4745,7 @@ Good, the corruption was only in Navbar. Let me verify the build works.
 ```
 
 **Output:**
+
 ```
 npm warn Unknown user config "chromedriver_cdnurl". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
 npm warn Unknown user config "sass-binary-site". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
@@ -4600,9 +4760,9 @@ npm warn Unknown user config "sass-binary-site". This will stop working in the n
    Linting and checking validity of types ...
    Collecting page data ...
    Generating static pages (0/5) ...
-   Generating static pages (1/5) 
-   Generating static pages (2/5) 
-   Generating static pages (3/5) 
+   Generating static pages (1/5)
+   Generating static pages (2/5)
+   Generating static pages (3/5)
  ✓ Generating static pages (5/5)
    Finalizing page optimization ...
    Collecting build traces ...
@@ -4634,14 +4794,14 @@ Route (app)                                 Size  First Load JS
 │ sitemaps      │ 1      │
 └───────────────┴────────┘
 -----------------------------------------------------
- SITEMAP INDICES 
+ SITEMAP INDICES
 -----------------------------------------------------
 
    ○ https://www.marziehghafari.com/sitemap.xml
 
 
 -----------------------------------------------------
- SITEMAPS 
+ SITEMAPS
 -----------------------------------------------------
 
    ○ https://www.marziehghafari.com/sitemap-0.xml
@@ -4678,6 +4838,7 @@ The user wants to add creator/developer info in the footer - the name of the per
 **Tool: bash**
 
 **Input:**
+
 ```json
 {
   "command": "cd \"D:\\Lawyer-Ghaffari\" && cat package.json | head -10",
@@ -4686,6 +4847,7 @@ The user wants to add creator/developer info in the footer - the name of the per
 ```
 
 **Output:**
+
 ```
 {
   "name": "lawyer-ghaffari",
@@ -4703,6 +4865,7 @@ The user wants to add creator/developer info in the footer - the name of the per
 **Tool: read**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Footer.tsx",
@@ -4711,6 +4874,7 @@ The user wants to add creator/developer info in the footer - the name of the per
 ```
 
 **Output:**
+
 ```
 <path>D:\Lawyer-Ghaffari\src\components\Footer.tsx</path>
 <type>file</type>
@@ -4733,6 +4897,7 @@ Let me read the full footer to see the bottom bar section.
 **Tool: read**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Footer.tsx",
@@ -4741,12 +4906,13 @@ Let me read the full footer to see the bottom bar section.
 ```
 
 **Output:**
+
 ```
 <path>D:\Lawyer-Ghaffari\src\components\Footer.tsx</path>
 <type>file</type>
 <content>
 125:         </div>
-126: 
+126:
 127:         {/* Bottom Bar */}
 128:         <div className="border-outline-variant/20 mt-16 border-t pt-8 text-center">
 129:           <p className="text-on-surface-variant text-[13px] font-semibold tracking-wider uppercase opacity-80">
@@ -4773,6 +4939,7 @@ Now let me update the footer to add the creator info with a link to their websit
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Footer.tsx",
@@ -4782,6 +4949,7 @@ Now let me update the footer to add the creator info with a link to their websit
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -4819,6 +4987,7 @@ I don't have image generation capabilities, but I can find a suitable profession
 **Tool: websearch**
 
 **Input:**
+
 ```json
 {
   "query": "free stock photo professional modern law office interior minimalist high quality",
@@ -4827,6 +4996,7 @@ I don't have image generation capabilities, but I can find a suitable profession
 ```
 
 **Output:**
+
 ```
 Title: Free Photos - Modern Law Office With Desk, Chair, And Scales Of Justice | FreePixel.com
 URL: https://www.freepixel.com/images/free-photos-modern-law-office-with-desk-scales-of-justice-silver-lamp-accompanied-by-a-brown-leather-chair-on-a-1004385107
@@ -5046,6 +5216,7 @@ I can't directly download images from these stock photo sites due to licensing r
 **Tool: websearch**
 
 **Input:**
+
 ```json
 {
   "query": "site:unsplash.com modern minimalist law office interior",
@@ -5054,6 +5225,7 @@ I can't directly download images from these stock photo sites due to licensing r
 ```
 
 **Output:**
+
 ```
 Title: A bright and modern office space with glass walls. photo – Free Green Image on Unsplash
 URL: https://unsplash.com/photos/a-bright-and-modern-office-space-with-glass-walls-6i3J5ULpIR0
@@ -5235,6 +5407,7 @@ Let me download a suitable professional office image and save it to the public/i
 **Tool: bash**
 
 **Input:**
+
 ```json
 {
   "command": "cd \"D:\\Lawyer-Ghaffari\" && curl -L -o public/images/office-hero.jpg \"https://images.unsplash.com/photo-1497366216548-37526070297c?w=1920&q=80\" 2>&1",
@@ -5244,10 +5417,16 @@ Let me download a suitable professional office image and save it to the public/i
 ```
 
 **Output:**
+
 ```
   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
                                  Dload  Upload   Total   Spent    Left  Speed
-  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0
 curl: (7) Failed to connect to images.unsplash.com port 443 after 2702 ms: Could not connect to server
 
 ```
@@ -5263,6 +5442,7 @@ Network connection failed. Let me try Pexels or another approach.
 **Tool: bash**
 
 **Input:**
+
 ```json
 {
   "command": "cd \"D:\\Lawyer-Ghaffari\" && curl -L -o public/images/office-hero.jpg \"https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1920\" 2>&1",
@@ -5272,10 +5452,15 @@ Network connection failed. Let me try Pexels or another approach.
 ```
 
 **Output:**
+
 ```
   % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
                                  Dload  Upload   Total   Spent    Left  Speed
-  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:01 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0
+  0     0    0     0    0     0      0      0 --:--:--  0:00:02 --:--:--     0
 curl: (7) Failed to connect to images.pexels.com port 443 after 2424 ms: Could not connect to server
 
 ```
@@ -5301,8 +5486,8 @@ External image downloads are blocked in this environment. I can't download image
 3. **Use an AI image generator** — Use a tool like [Midjourney](https://midjourney.com), [DALL-E](https://chat.openai.com), or [Leonardo.ai](https://leonardo.ai) with this prompt:
 
 ```
-Modern minimalist law office interior, clean white walls, dark wood desk, 
-legal books on shelves, natural light from large windows, neutral tones, 
+Modern minimalist law office interior, clean white walls, dark wood desk,
+legal books on shelves, natural light from large windows, neutral tones,
 professional and elegant atmosphere, wide angle, high resolution photography
 ```
 
@@ -5327,6 +5512,7 @@ The user has placed the image at `public/images/office-hero.jpg`. Now I need to 
 **Tool: read**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Hero.tsx"
@@ -5334,12 +5520,13 @@ The user has placed the image at `public/images/office-hero.jpg`. Now I need to 
 ```
 
 **Output:**
+
 ```
 <path>D:\Lawyer-Ghaffari\src\components\Hero.tsx</path>
 <type>file</type>
 <content>
 1: import Image from 'next/image'
-2: 
+2:
 3: export default function Hero() {
 4:   return (
 5:     <section
@@ -5407,6 +5594,7 @@ I just need to update the `src` attribute from `/images/lawyer-ghafari.png` to `
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Hero.tsx",
@@ -5416,6 +5604,7 @@ I just need to update the `src` attribute from `/images/lawyer-ghafari.png` to `
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -5431,6 +5620,7 @@ Done. The Hero component now uses the new office image. Let me verify with a bui
 **Tool: bash**
 
 **Input:**
+
 ```json
 {
   "command": "cd \"D:\\Lawyer-Ghaffari\" && rm -rf .next && npm run build 2>&1",
@@ -5440,6 +5630,7 @@ Done. The Hero component now uses the new office image. Let me verify with a bui
 ```
 
 **Output:**
+
 ```
 npm warn Unknown user config "chromedriver_cdnurl". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
 npm warn Unknown user config "sass-binary-site". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
@@ -5474,6 +5665,7 @@ Unused imports in Footer.tsx. Let me fix those.
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Footer.tsx",
@@ -5483,6 +5675,7 @@ Unused imports in Footer.tsx. Let me fix those.
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -5498,6 +5691,7 @@ Now let me rebuild.
 **Tool: bash**
 
 **Input:**
+
 ```json
 {
   "command": "cd \"D:\\Lawyer-Ghaffari\" && rm -rf .next && npm run build 2>&1",
@@ -5507,6 +5701,7 @@ Now let me rebuild.
 ```
 
 **Output:**
+
 ```
 npm warn Unknown user config "chromedriver_cdnurl". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
 npm warn Unknown user config "sass-binary-site". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
@@ -5544,6 +5739,7 @@ Stale .next dir issue. Let me clean properly.
 **Tool: bash**
 
 **Input:**
+
 ```json
 {
   "command": "cd \"D:\\Lawyer-Ghaffari\" && rm -rf .next out && npm run build 2>&1",
@@ -5553,6 +5749,7 @@ Stale .next dir issue. Let me clean properly.
 ```
 
 **Output:**
+
 ```
 npm warn Unknown user config "chromedriver_cdnurl". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
 npm warn Unknown user config "sass-binary-site". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
@@ -5586,6 +5783,7 @@ This is a Windows issue with `rm -rf` in bash. Let me use `rmdir /s /q` or anoth
 **Tool: bash**
 
 **Input:**
+
 ```json
 {
   "command": "cd \"D:\\Lawyer-Ghaffari\" && npx next build 2>&1",
@@ -5595,6 +5793,7 @@ This is a Windows issue with `rm -rf` in bash. Let me use `rmdir /s /q` or anoth
 ```
 
 **Output:**
+
 ```
 npm warn Unknown user config "chromedriver_cdnurl". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
 npm warn Unknown user config "sass-binary-site". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
@@ -5605,9 +5804,9 @@ npm warn Unknown user config "sass-binary-site". This will stop working in the n
    Linting and checking validity of types ...
    Collecting page data ...
    Generating static pages (0/5) ...
-   Generating static pages (1/5) 
-   Generating static pages (2/5) 
-   Generating static pages (3/5) 
+   Generating static pages (1/5)
+   Generating static pages (2/5)
+   Generating static pages (3/5)
  ✓ Generating static pages (5/5)
    Finalizing page optimization ...
    Collecting build traces ...
@@ -5657,6 +5856,7 @@ The user wants to fix the hero section gradient so the text is more visible. Let
 **Tool: read**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Hero.tsx"
@@ -5664,12 +5864,13 @@ The user wants to fix the hero section gradient so the text is more visible. Let
 ```
 
 **Output:**
+
 ```
 <path>D:\Lawyer-Ghaffari\src\components\Hero.tsx</path>
 <type>file</type>
 <content>
 1: import Image from 'next/image'
-2: 
+2:
 3: export default function Hero() {
 4:   return (
 5:     <section
@@ -5737,8 +5938,11 @@ The issue is that the gradient `bg-gradient-to-l from-surface-dim/90 via-surface
 For an RTL site, I need the gradient to be darker on the right side (where text is) and fade to transparent on the left side. So I should use `bg-gradient-to-r` instead of `bg-gradient-to-l`, or better yet, use a gradient that covers the text area properly.
 
 Actually, looking at the code.html reference:
+
 ```html
-<div class="absolute inset-0 bg-gradient-to-l from-surface-dim/90 via-surface-dim/40 to-transparent"></div>
+<div
+  class="from-surface-dim/90 via-surface-dim/40 absolute inset-0 bg-gradient-to-l to-transparent"
+></div>
 ```
 
 The gradient goes from left (dark) to right (transparent). In RTL, the text is on the right side, so the transparent part is where the text is - that's the problem.
@@ -5752,6 +5956,7 @@ The gradient fades to transparent where the text sits (right side in RTL). I'll 
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Hero.tsx",
@@ -5761,6 +5966,7 @@ The gradient fades to transparent where the text sits (right side in RTL). I'll 
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -5780,6 +5986,7 @@ Let me make the gradient stronger and more uniform to ensure readability.
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Hero.tsx",
@@ -5789,6 +5996,7 @@ Let me make the gradient stronger and more uniform to ensure readability.
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -5806,6 +6014,7 @@ Now let me also change the text to light colors for better contrast:
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Hero.tsx",
@@ -5815,6 +6024,7 @@ Now let me also change the text to light colors for better contrast:
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -5828,6 +6038,7 @@ _Thinking:_
 Wait, the text colors I chose (`text-on-surface` which is `#111c2d`) are dark. On a light gradient background (`surface-dim` is `#cfdaf2`), dark text should be visible. But maybe the issue is that the gradient isn't covering enough of the image.
 
 Let me reconsider. The user said "I can't see the text clearly". This could mean:
+
 1. The text blends with the image (not enough contrast)
 2. The gradient doesn't cover enough area
 
@@ -5840,11 +6051,15 @@ But wait - the image opacity is only 20%, and the gradient covers the whole thin
 Let me change the approach - use a dark overlay gradient instead of the light surface-dim color. This will make the text (which is dark) stand out against a dark overlay, but then I need to make the text light.
 
 Actually, looking at the code.html reference again:
+
 ```html
-<div class="absolute inset-0 bg-gradient-to-l from-surface-dim/90 via-surface-dim/40 to-transparent"></div>
+<div
+  class="from-surface-dim/90 via-surface-dim/40 absolute inset-0 bg-gradient-to-l to-transparent"
+></div>
 ```
 
 And the text in code.html:
+
 - `text-on-surface` for the name (dark color `#111c2d`)
 - `text-secondary` for the subtitle (brown `#775a19`)
 
@@ -5861,6 +6076,7 @@ Actually, let me take a cleaner approach — dark overlay with light text for gu
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Hero.tsx",
@@ -5870,6 +6086,7 @@ Actually, let me take a cleaner approach — dark overlay with light text for gu
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -5885,6 +6102,7 @@ Let me read the full hero file to see the current state and make a comprehensive
 **Tool: read**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Hero.tsx"
@@ -5892,12 +6110,13 @@ Let me read the full hero file to see the current state and make a comprehensive
 ```
 
 **Output:**
+
 ```
 <path>D:\Lawyer-Ghaffari\src\components\Hero.tsx</path>
 <type>file</type>
 <content>
 1: import Image from 'next/image'
-2: 
+2:
 3: export default function Hero() {
 4:   return (
 5:     <section
@@ -5971,6 +6190,7 @@ Let me use a darker overlay for proper contrast:
 **Tool: write**
 
 **Input:**
+
 ```json
 {
   "content": "import Image from 'next/image'\n\nexport default function Hero() {\n  return (\n    <section\n      id=\"hero\"\n      className=\"relative flex min-h-[85vh] items-center overflow-hidden\"\n      aria-label=\"بخش معرفی\"\n    >\n      <div className=\"absolute inset-0 z-0\">\n        <Image\n          unoptimized\n          src=\"/images/office-hero.jpg\"\n          fill\n          loading=\"lazy\"\n          alt=\"دفتر حقوقی مرضیه غفاری\"\n          className=\"object-cover grayscale\"\n        />\n        <div className=\"absolute inset-0 bg-gradient-to-r from-black/80 via-black/60 to-black/40\"></div>\n      </div>\n      <div className=\"relative z-10 mx-auto grid w-full max-w-[1200px] grid-cols-1 gap-6 px-6 py-20 md:grid-cols-12\">\n        <div className=\"col-span-1 py-12 md:col-span-9\">\n          <div className=\"mr-auto max-w-2xl\">\n            <h1 className=\"mb-8 text-right text-[48px] font-bold leading-[60px] tracking-tight text-white\">\n              مرضیه غفاری\n              <span className=\"mt-4 block text-[32px] font-semibold leading-[44px] text-secondary-container\">\n                وکیل پایه یک دادگستری و مشاور حقوقی\n              </span>\n            </h1>\n            <p className=\"mb-10 border-r-2 border-secondary/50 pr-6 text-right text-[18px] font-normal leading-[30px] text-white/80\">\n              تخصص در دعاوی پیچیده تجاری، ملکی و خانواده با رویکردی تحلیلی و\n              حرفه‌ای. ارائه راهکارهای حقوقی هوشمندانه برای چالش‌های پیچیده شما.\n            </p>\n            <div className=\"flex flex-col justify-end gap-6 sm:flex-row\">\n              <a\n                href=\"#contact\"\n                className=\"rounded bg-secondary px-10 py-4 text-[13px] font-semibold uppercase tracking-wider text-on-secondary shadow-lg transition-all duration-300 hover:shadow-none\"\n              >\n                درخواست مشاوره آنلاین\n              </a>\n              <a\n                href=\"#biography\"\n                className=\"rounded border border-white/40 bg-transparent px-10 py-4 text-[13px] font-semibold uppercase tracking-wider text-white transition-all duration-300 hover:bg-white hover:text-black\"\n              >\n                درباره من\n              </a>\n            </div>\n          </div>\n        </div>\n      </div>\n    </section>\n  )\n}\n",
@@ -5979,6 +6199,7 @@ Let me use a darker overlay for proper contrast:
 ```
 
 **Output:**
+
 ```
 Wrote file successfully.
 ```
@@ -5994,6 +6215,7 @@ Now let me also update the `#hero` CSS in globals.css since it's no longer neede
 **Tool: read**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\app\\globals.css",
@@ -6002,6 +6224,7 @@ Now let me also update the `#hero` CSS in globals.css since it's no longer neede
 ```
 
 **Output:**
+
 ```
 <path>D:\Lawyer-Ghaffari\src\app\globals.css</path>
 <type>file</type>
@@ -6012,7 +6235,7 @@ Now let me also update the `#hero` CSS in globals.css since it's no longer neede
 98: .navbar-item:hover {
 99:   color: var(--color-secondary);
 100: }
-101: 
+101:
 102: #hero {
 103:   background: linear-gradient(135deg, #0d1c32 0%, #263143 50%, #111c2d 100%);
 104: }
@@ -6032,6 +6255,7 @@ Let me remove the `#hero` CSS rule since the hero now uses its own dark overlay.
 **Tool: edit**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\app\\globals.css",
@@ -6041,6 +6265,7 @@ Let me remove the `#hero` CSS rule since the hero now uses its own dark overlay.
 ```
 
 **Output:**
+
 ```
 Edit applied successfully.
 ```
@@ -6056,6 +6281,7 @@ Let me verify the build works.
 **Tool: bash**
 
 **Input:**
+
 ```json
 {
   "command": "cd \"D:\\Lawyer-Ghaffari\" && npx next build 2>&1",
@@ -6065,6 +6291,7 @@ Let me verify the build works.
 ```
 
 **Output:**
+
 ```
 npm warn Unknown user config "chromedriver_cdnurl". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
 npm warn Unknown user config "sass-binary-site". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
@@ -6075,9 +6302,9 @@ npm warn Unknown user config "sass-binary-site". This will stop working in the n
    Linting and checking validity of types ...
    Collecting page data ...
    Generating static pages (0/5) ...
-   Generating static pages (1/5) 
-   Generating static pages (2/5) 
-   Generating static pages (3/5) 
+   Generating static pages (1/5)
+   Generating static pages (2/5)
+   Generating static pages (3/5)
  ✓ Generating static pages (5/5)
    Finalizing page optimization ...
    Collecting build traces ...
@@ -6118,6 +6345,7 @@ This looks like a stale .next cache issue. Let me clean it properly.
 **Tool: bash**
 
 **Input:**
+
 ```json
 {
   "command": "cd \"D:\\Lawyer-Ghaffari\" && rm -rf .next && npx next build 2>&1",
@@ -6127,6 +6355,7 @@ This looks like a stale .next cache issue. Let me clean it properly.
 ```
 
 **Output:**
+
 ```
 npm warn Unknown user config "chromedriver_cdnurl". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
 npm warn Unknown user config "sass-binary-site". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
@@ -6137,9 +6366,9 @@ npm warn Unknown user config "sass-binary-site". This will stop working in the n
    Linting and checking validity of types ...
    Collecting page data ...
    Generating static pages (0/5) ...
-   Generating static pages (1/5) 
-   Generating static pages (2/5) 
-   Generating static pages (3/5) 
+   Generating static pages (1/5)
+   Generating static pages (2/5)
+   Generating static pages (3/5)
  ✓ Generating static pages (5/5)
    Finalizing page optimization ...
    Collecting build traces ...
@@ -6169,7 +6398,7 @@ Route (app)                                 Size  First Load JS
 
 ## User
 
-change active navbar style 
+change active navbar style
 and add obervertory to navbar
 when user riched the section change the active nav
 
@@ -6180,6 +6409,7 @@ when user riched the section change the active nav
 _Thinking:_
 
 The user wants two things:
+
 1. Change the active navbar style
 2. Add Intersection Observer to navbar so when a user scrolls to a section, the corresponding nav link becomes active
 
@@ -6190,6 +6420,7 @@ Let me read the current Navbar to understand the structure, then implement the c
 **Tool: read**
 
 **Input:**
+
 ```json
 {
   "filePath": "D:\\Lawyer-Ghaffari\\src\\components\\Navbar.tsx"
@@ -6197,15 +6428,16 @@ Let me read the current Navbar to understand the structure, then implement the c
 ```
 
 **Output:**
+
 ```
 <path>D:\Lawyer-Ghaffari\src\components\Navbar.tsx</path>
 <type>file</type>
 <content>
 1: import Image from 'next/image'
 2: import Link from 'next/link'
-3: 
+3:
 4: import NavbarMobile from './NavbarMobile'
-5: 
+5:
 6: export default function Navbar() {
 7:   return (
 8:     <nav
@@ -6282,6 +6514,7 @@ I need to create a client component for the nav links that uses Intersection Obs
 **Tool: write**
 
 **Input:**
+
 ```json
 {
   "content": "'use client'\n\nimport Link from 'next/link'\nimport { useEffect, useState } from 'react'\n\nconst links = [\n  { id: 'hero', label: 'خانه', href: '/' },\n  { id: 'services', label: 'خدمات حقوقی', href: '#services' },\n  { id: 'biography', label: 'درباره ما', href: '#biography' },\n  { id: 'success-cases', label: 'پرونده‌های موفق', href: '#success-cases' },\n  { id: 'contact', label: 'تماس', href: '#contact' },\n]\n\nexport default function NavLinks() {\n  const [active, setActive] = useState('hero')\n\n  useEffect(() => {\n    const observers: IntersectionObserver[] = []\n\n    links.forEach((link) => {\n      const el = document.getElementById(link.id)\n      if (!el) return\n\n      const observer = new IntersectionObserver(\n        (entries) => {\n          entries.forEach((entry) => {\n            if (entry.isIntersecting) {\n              setActive(link.id)\n            }\n          })\n        },\n        { rootMargin: '-40% 0px -55% 0px' }\n      )\n\n      observer.observe(el)\n      observers.push(observer)\n    })\n\n    return () => {\n      observers.forEach((o) => o.disconnect())\n    }\n  }, [])\n\n  return (\n    <div className=\"hidden items-center gap-8 md:flex\">\n      {links.map((link) =>\n        link.href === '/' ? (\n          <Link\n            key={link.id}\n            href=\"/\"\n            className={`text-sm font-semibold leading-[28px] transition-all duration-300 lg:text-[17px] ${\n              active === link.id\n                ? 'border-b-2 border-secondary pb-1 text-primary'\n                : 'text-on-surface-variant hover:text-secondary'\n            }`}\n          >\n            {link.label}\n          </Link>\n        ) : (\n          <a\n            key={link.id}\n            href={link.href}\n            className={`text-sm font-semibold leading-[28px] transition-all duration-300 lg:text-[17px] ${\n              active === link.id\n                ? 'border-b-2 border-secondary pb-1 text-primary'\n                : 'text-on-surface-variant hover:text-secondary'\n            }`}\n          >\n            {link.label}\n          </a>\n        )\n      )}\n    </div>\n  )\n}\n",
@@ -6290,6 +6523,7 @@ I need to create a client component for the nav links that uses Intersection Obs
 ```
 
 **Output:**
+
 ```
 Wrote file successfully.
 ```
@@ -6305,6 +6539,7 @@ Now update the Navbar to use NavLinks instead of inline links.
 **Tool: write**
 
 **Input:**
+
 ```json
 {
   "content": "import Image from 'next/image'\nimport Link from 'next/link'\n\nimport NavbarMobile from './NavbarMobile'\nimport NavLinks from './NavLinks'\n\nexport default function Navbar() {\n  return (\n    <nav\n      className=\"bg-surface border-outline-variant sticky top-0 z-50 border-b\"\n      aria-label=\"ناوبری اصلی\"\n    >\n      <div className=\"mx-auto flex max-w-[1200px] items-center justify-between px-6 py-4\">\n        <Link href=\"/\" className=\"block h-12 w-auto\">\n          <Image\n            unoptimized\n            width={35}\n            height={35}\n            alt=\"لوگو مرضیه غفاری\"\n            src=\"/images/logo.png\"\n            className=\"h-full w-auto object-contain\"\n          />\n        </Link>\n        <NavLinks />\n        <a\n          href=\"#contact\"\n          className=\"bg-secondary text-on-secondary hover:bg-on-secondary-fixed hover:text-secondary-fixed rounded px-6 py-2 text-[13px] font-semibold tracking-wider uppercase transition-colors\"\n        >\n          درخواست مشاوره\n        </a>\n        <NavbarMobile />\n      </div>\n    </nav>\n  )\n}\n",
@@ -6313,6 +6548,7 @@ Now update the Navbar to use NavLinks instead of inline links.
 ```
 
 **Output:**
+
 ```
 Wrote file successfully.
 ```
@@ -6328,6 +6564,7 @@ Now let me build to verify.
 **Tool: bash**
 
 **Input:**
+
 ```json
 {
   "command": "cd \"D:\\Lawyer-Ghaffari\" && npx next build 2>&1",
@@ -6337,6 +6574,7 @@ Now let me build to verify.
 ```
 
 **Output:**
+
 ```
 npm warn Unknown user config "chromedriver_cdnurl". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
 npm warn Unknown user config "sass-binary-site". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
@@ -6347,9 +6585,9 @@ npm warn Unknown user config "sass-binary-site". This will stop working in the n
    Linting and checking validity of types ...
    Collecting page data ...
    Generating static pages (0/5) ...
-   Generating static pages (1/5) 
-   Generating static pages (2/5) 
-   Generating static pages (3/5) 
+   Generating static pages (1/5)
+   Generating static pages (2/5)
+   Generating static pages (3/5)
  ✓ Generating static pages (5/5)
    Finalizing page optimization ...
    Collecting build traces ...
@@ -6404,6 +6642,7 @@ You can commit all changes to git:
 **Tool: bash**
 
 **Input:**
+
 ```json
 {
   "command": "cd \"D:\\Lawyer-Ghaffari\" && git status",
@@ -6412,6 +6651,7 @@ You can commit all changes to git:
 ```
 
 **Output:**
+
 ```
 On branch main
 Your branch is up to date with 'origin/main'.
@@ -6431,6 +6671,7 @@ The working tree is clean - meaning all changes are already committed. Let me ch
 **Tool: bash**
 
 **Input:**
+
 ```json
 {
   "command": "cd \"D:\\Lawyer-Ghaffari\" && git log --oneline -5",
@@ -6439,6 +6680,7 @@ The working tree is clean - meaning all changes are already committed. Let me ch
 ```
 
 **Output:**
+
 ```
 1df33f1 redesign website
 25f5fc4 fix
@@ -6469,4 +6711,3 @@ If you want to save the **conversation itself** (the chat history), you have a f
 Would you like me to commit anything else, or is there something specific you want to save?
 
 ---
-

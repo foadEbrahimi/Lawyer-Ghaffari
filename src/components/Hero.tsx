@@ -12,7 +12,7 @@ export default function Hero() {
           unoptimized
           src="/images/office-hero.webp"
           fill
-          loading="lazy"
+          fetchPriority="high"
           alt="دفتر حقوقی مرضیه غفاری"
           className="object-cover grayscale-50"
         />
