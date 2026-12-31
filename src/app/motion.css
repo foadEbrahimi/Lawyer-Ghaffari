@@ -43,13 +43,6 @@
   }
 
   @supports (animation-timeline: view()) {
-    .spread h2, .spread article, .spread figure, .credentials span,
-    #biography > div, #contact form, .invite h2 {
-      animation: mg-rise linear both;
-      animation-timeline: view();
-      animation-range: entry 0% entry 65%;
-    }
-    .practice :focus-within:is(article, form, #biography > div) { animation: none }
     @media (min-width: 901px) {
       #hero { overflow: clip; view-timeline-name: --intro }
       .portrait {
@@ -84,4 +77,134 @@
 }
 @media (prefers-reduced-motion: reduce) {
   .practice :is(a,button,input,textarea) { transition: none }
+}
+
+/* All scroll effects leave the document flow and native scrolling intact. */
+@keyframes mg-read {
+  from { transform: scaleX(0) }
+  to { transform: scaleX(1) }
+}
+@keyframes mg-lift {
+  from { opacity: .24; transform: translateY(38px) scale(.985) }
+  to { opacity: 1; transform: none }
+}
+@keyframes mg-slide {
+  from { opacity: .25; transform: translateX(var(--offset, max(-22px, -2vw))) }
+  to { opacity: 1; transform: none }
+}
+@keyframes mg-leave {
+  to { transform: translateY(-9vh); opacity: .12 }
+}
+@keyframes mg-page {
+  from { transform: perspective(1200px) rotateX(9deg) translateY(44px); opacity: .45 }
+  to { transform: none; opacity: 1 }
+}
+@keyframes mg-highlight {
+  from { background-position: 0% 0 }
+  to { background-position: 100% 0 }
+}
+@keyframes mg-frame {
+  from { clip-path: inset(0 5% round 20px) }
+  to { clip-path: inset(0 0 round 0px) }
+}
+
+@media screen and (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) and (animation-range: entry 0% entry 100%) {
+    .practice::before {
+      content: '';
+      position: fixed;
+      z-index: 30;
+      inset: 0 0 auto;
+      height: 3px;
+      background: linear-gradient(90deg,#b68a50,#dfbd89,#ab8758);
+      pointer-events: none;
+      transform-origin: right;
+      animation: mg-read linear both;
+      animation-timeline: scroll(root block);
+    }
+
+    /* The rule under each sticky title tracks its own section. */
+    .spread { view-timeline-name: --chapter }
+    .spread h2::after {
+      content: '';
+      display: block;
+      width: min(38%, 128px);
+      height: 2px;
+      margin-top: .45em;
+      background: var(--accent);
+      transform-origin: right;
+      animation: mg-read linear both;
+      animation-timeline: --chapter;
+      animation-range: cover 5% cover 75%;
+    }
+
+    .practice :is(.spread h2, #services details, .credentials span,
+      #success-cases article, #testimonials figure, .invite > *, #contact h2,
+      #contact .space-y-8 > div, #contact form, #footer .grid > div) {
+      animation: var(--mg-entry, mg-lift) linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry var(--mg-end, 95%);
+    }
+    .practice :is(#services details,#contact form,.invite > *,#footer .grid > div):focus-within {
+      animation: none;
+    }
+    #services details, #testimonials figure, #contact .space-y-8 > div {
+      --mg-entry: mg-slide;
+    }
+    #testimonials figure:nth-child(even), #contact .space-y-8 > div {
+      --offset: min(22px, 2vw);
+    }
+    .credentials span:first-child, .invite h2, #footer .grid > div:first-child {
+      --mg-end: 50%;
+    }
+    .credentials span:nth-child(2), .invite .pill, #footer .grid > div:nth-child(2) {
+      --mg-end: 75%;
+    }
+    #contact form { --mg-end: 55% }
+    #success-cases article { --mg-entry: mg-page; transform-origin: center top }
+    .credentials, .invite {
+      animation: mg-frame linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 80%;
+    }
+    .invite:focus-within { animation: none }
+
+    @media (forced-colors: none) {
+      @supports (background-clip: text) {
+        #biography p {
+          background: linear-gradient(100deg,#566880 35%,var(--ink) 65%) 100% 0 / 320% 100%;
+          background-clip: text;
+          color: transparent;
+          animation: mg-highlight linear both;
+          animation-timeline: view();
+          animation-range: entry 5% cover 48%;
+        }
+        #biography p::selection { color: white; background: var(--accent) }
+      }
+    }
+
+    @media (min-width: 901px) {
+      .signature {
+        animation: mg-leave linear both;
+        animation-timeline: --intro;
+        animation-range: exit 5% exit 72%;
+      }
+      .signature:focus-within { animation: none }
+    }
+
+    /* Case files stack with their category tabs still visible. */
+    @media (min-width: 960px) and (min-height: 680px) {
+      #success-cases article {
+        position: sticky;
+        top: 8vh;
+        padding: 26px 32px 48px;
+        background: var(--paper);
+        border-radius: 14px 14px 0 0;
+        box-shadow: 0 -12px 30px -22px #07162d66;
+      }
+      #success-cases article:nth-child(2) { top: calc(8vh + 58px) }
+      #success-cases article:nth-child(3) { top: calc(8vh + 116px) }
+      #success-cases > div { padding-bottom: 16vh }
+    }
+  }
 }
