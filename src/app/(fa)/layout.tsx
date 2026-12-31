@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: '/images/lawyer.webp',
+        url: '/images/og-fa.webp',
         width: 1023,
         height: 1537,
         alt: 'مرضیه غفاری - وکیل پایه یک دادگستری',
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     title: 'مرضیه غفاری | وکیل پایه یک دادگستری و مشاور حقوقی',
     description:
       'وکالت و مشاوره حقوقی تخصصی در دعاوی حقوقی و کیفری، ملکی، خانواده و تجاری.',
-    images: ['/images/lawyer.webp'],
+    images: ['/images/og-fa.webp'],
     creator: '@marziehghafari',
   },
   robots: {
