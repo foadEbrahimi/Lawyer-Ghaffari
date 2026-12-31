@@ -208,3 +208,6 @@
     }
   }
 }
+
+/* Keep animated elements out of scroll restoration on reload. */
+.practice .mast, .practice #hero { overflow-anchor: none }
