@@ -1,0 +1,76 @@
+.quick-nav {
+  --gap-bottom: calc(18px + env(safe-area-inset-bottom, 0px));
+  position: fixed;
+  inset-inline-end: 14px;
+  bottom: var(--gap-bottom);
+  z-index: 40;
+}
+.quick-nav button,
+#section-menu {
+  background: var(--ink);
+  color: var(--paper);
+  border: 1px solid #dfbd8999;
+  box-shadow: 0 6px 24px #07162d33;
+}
+.quick-nav button {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  cursor: pointer;
+}
+.quick-nav button:hover,
+.quick-nav:has(:popover-open) button {
+  background: #193451;
+  color: #dfbd89;
+}
+#section-menu {
+  position: fixed;
+  inset: auto;
+  inset-inline-end: 14px;
+  bottom: calc(var(--gap-bottom) + 60px);
+  margin: 0;
+  width: min(230px, 90vw);
+  max-height: calc(100dvh - var(--gap-bottom) - 78px);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  padding: 8px;
+  border-radius: 16px;
+}
+#section-menu a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 44px;
+  padding-inline: 14px;
+  border-radius: 8px;
+}
+#section-menu a:is(:first-child, :last-child) {
+  color: #dfbd89;
+}
+#section-menu a:is(:hover, :focus-visible) {
+  background: #ffffff19;
+}
+@media (min-width: 1280px) and (min-height: 540px) {
+  .quick-nav,
+  #section-menu {
+    bottom: 50%;
+    translate: 0 50%;
+  }
+  #section-menu {
+    inset-inline-end: 74px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .quick-nav button,
+  #section-menu:popover-open {
+    animation: quick-show 0.25s ease-out;
+  }
+  @keyframes quick-show {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+  }
+}
