@@ -1,6 +1,7 @@
 import type { Metadata } from 'next'
 
 import { gofteh } from '@/font'
+import { cormorant, manrope } from '@/fonts/en'
 import '../globals.css'
 
 const title = 'Marzieh Ghaffari | Attorney at Law in Tehran'
@@ -37,7 +38,11 @@ export default function RootLayout({
       <head>
         <meta name="theme-color" content="#0d1c32" />
       </head>
-      <body className={`antialiased ${gofteh.variable}`}>{children}</body>
+      <body
+        className={`antialiased ${gofteh.variable} ${cormorant.variable} ${manrope.variable}`}
+      >
+        {children}
+      </body>
     </html>
   )
 }

@@ -265,9 +265,9 @@ body {
 }
 .locale span { display: grid; place-items: center; width: 31px; height: 29px; font-size: 12px }
 .locale .active { background: var(--paper); color: var(--ink); border-radius: 30px }
-html:lang(en) .practice { font-family: Arial, sans-serif }
-html:lang(en) :is(h1,h2,h3) { font-family: Georgia, serif; line-height: 1.13 }
-html:lang(en) .signature h1 { font-size: clamp(48px,min(7.7vw,14vh),115px); font-weight: 400 }
+html:lang(en) .practice { font-family: var(--font-manrope), Arial, sans-serif }
+html:lang(en) :is(h1,h2,h3,h4,summary) { font-family: var(--font-cormorant), Georgia, serif; font-weight: 700; line-height: 1.13 }
+html:lang(en) .signature h1 { font-size: clamp(48px,min(7.7vw,14vh),115px); font-weight: 600 }
 html:lang(en) .signature svg { transform: scaleX(-1) }
 html:lang(en) #hero small { font: 900 16px var(--font-gofteh), sans-serif; letter-spacing: normal }
 html:lang(en) .practice::before, html:lang(en) .spread h2::after { transform-origin: left }
@@ -297,3 +297,12 @@ html[lang="fa"] :is(.mast, .pill, .signature p, .signature a, .credentials, butt
 }
 html[lang="fa"] :is(h2, h3, h4, summary, strong) { font-weight: 700 }
 .locale [lang="fa"] { font-family: var(--font-peyda, var(--font-gofteh)), sans-serif }
+
+html:lang(en) :is(.mast, .pill, .signature a, button, label, strong) { font-weight: 500 }
+html:lang(en) .area-cycle ul {
+  font-family: var(--font-cormorant), Georgia, serif;
+  font-style: italic;
+  font-weight: 500;
+  font-size: clamp(19px, 1.65vw, 25px);
+  padding-inline: .15em;
+}
