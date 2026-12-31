@@ -9,21 +9,21 @@ import StatsBar from '@/components/StatsBar'
 import SuccessCases from '@/components/SuccessCases'
 import Testimonials from '@/components/Testimonials'
 
-export default function page() {
+export default function Home({ en = false }: { en?: boolean }) {
   return (
     <div className="practice">
-      <Navbar />
+      <Navbar en={en} />
       <main>
-        <Hero />
-        <Services />
-        <Biography />
-        <StatsBar />
-        <SuccessCases />
-        <Testimonials />
-        <ContactCTA />
-        <Contact />
+        <Hero en={en} />
+        <Services en={en} />
+        <Biography en={en} />
+        <StatsBar en={en} />
+        <SuccessCases en={en} />
+        <Testimonials en={en} />
+        <ContactCTA en={en} />
+        <Contact en={en} />
       </main>
-      <Footer />
+      <Footer en={en} />
     </div>
   )
 }

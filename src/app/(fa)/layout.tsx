@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 
 import { vazir } from '@/font'
-import './globals.css'
+import '../globals.css'
 
 export const metadata: Metadata = {
   title: 'مرضیه غفاری | وکیل پایه یک دادگستری و مشاور حقوقی',
@@ -30,6 +30,7 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://www.marziehghafari.com'),
   alternates: {
     canonical: '/',
+    languages: { fa: '/', en: '/en' },
   },
   openGraph: {
     title: 'مرضیه غفاری | وکیل پایه یک دادگستری و مشاور حقوقی',
@@ -41,9 +42,9 @@ export const metadata: Metadata = {
     type: 'website',
     images: [
       {
-        url: '/images/lawyer-ghafari.png',
-        width: 1200,
-        height: 630,
+        url: '/images/lawyer.webp',
+        width: 1023,
+        height: 1537,
         alt: 'مرضیه غفاری - وکیل پایه یک دادگستری',
       },
     ],
@@ -53,7 +54,7 @@ export const metadata: Metadata = {
     title: 'مرضیه غفاری | وکیل پایه یک دادگستری و مشاور حقوقی',
     description:
       'وکالت و مشاوره حقوقی تخصصی در دعاوی حقوقی و کیفری، ملکی، خانواده و تجاری.',
-    images: ['/images/lawyer-ghafari.png'],
+    images: ['/images/lawyer.webp'],
     creator: '@marziehghafari',
   },
   robots: {

@@ -1,4 +1,4 @@
-const cases = [
+const fa = [
   {
     title: 'الزام به تنظیم سند رسمی',
     category: 'دعاوی ملکی',
@@ -25,18 +25,50 @@ const cases = [
   },
 ]
 
-export default function SuccessCases() {
+const english = [
+  {
+    title: 'Enforcing a property transfer',
+    category: 'Real estate',
+    duration: '3 months',
+    description:
+      'The seller of an apartment in Velenjak refused to transfer the title. The purchase agreement and payment records helped the client obtain a court order requiring the transfer.',
+    result: 'Final judgment for the client',
+  },
+  {
+    title: 'Child custody',
+    category: 'Family law',
+    duration: '2 months',
+    description:
+      'The court initially granted custody to the father. A social worker’s report and evidence of the mother’s living conditions helped secure custody for her on appeal.',
+    result: 'Initial ruling overturned',
+  },
+  {
+    title: 'Document forgery allegation',
+    category: 'Criminal law',
+    duration: '4 months',
+    description:
+      'The client was accused of forging bank documents. Expert analysis, signature comparisons and evidence of an alibi led to the dismissal of the allegation.',
+    result: 'Decision not to prosecute',
+  },
+]
+
+export default function SuccessCases({ en }: { en: boolean }) {
+  const cases = en ? english : fa
   return (
     <section id="success-cases" className="spread">
-      <h2>منتخبی از پرونده‌ها</h2>
-      <div>{cases.map(item => (
-        <article key={item.title}>
-          <small>{item.category} · {item.duration}</small>
-          <h3>{item.title}</h3>
-          <p>{item.description}</p>
-          <strong>{item.result}</strong>
-        </article>
-      ))}</div>
+      <h2>{en ? 'Selected cases' : 'منتخبی از پرونده‌ها'}</h2>
+      <div>
+        {cases.map((item) => (
+          <article key={item.title}>
+            <small>
+              {item.category} · {item.duration}
+            </small>
+            <h3>{item.title}</h3>
+            <p>{item.description}</p>
+            <strong>{item.result}</strong>
+          </article>
+        ))}
+      </div>
     </section>
   )
 }

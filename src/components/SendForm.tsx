@@ -3,7 +3,7 @@ import { useRef, useState } from 'react'
 
 import emailjs from '@emailjs/browser'
 
-export default function SendForm() {
+export default function SendForm({ en }: { en: boolean }) {
   const form = useRef<HTMLFormElement | null>(null)
   const [status, setStatus] = useState<string | null>(null)
 
@@ -21,31 +21,31 @@ export default function SendForm() {
       )
 
       .then(() => {
-        setStatus('پیام با موفقیت ارسال شد!')
+        setStatus(en ? 'Your message was sent.' : 'پیام با موفقیت ارسال شد!')
         form.current?.reset()
       })
       .catch(() => {
-        setStatus('ارسال پیام با خطا مواجه شد!')
+        setStatus(
+          en
+            ? 'Could not send your message. Please try again.'
+            : 'ارسال پیام با خطا مواجه شد!'
+        )
       })
   }
   return (
-    <form
-      onSubmit={sendEmail}
-      ref={form}
-      className="space-y-6 scroll-mt-5"
-    >
+    <form onSubmit={sendEmail} ref={form} className="scroll-mt-5 space-y-6">
       <div className="grid grid-cols-1 gap-6 sm:grid-cols-2">
         <div>
           <label
             htmlFor="user_name"
-            className="mb-2 block text-[13px] font-semibold uppercase tracking-wider text-on-surface-variant"
+            className="text-on-surface-variant mb-2 block text-[13px] font-semibold tracking-wider uppercase"
           >
-            نام و نام خانوادگی
+            {en ? 'Full name' : 'نام و نام خانوادگی'}
           </label>
           <input
             required
             type="text"
-            className="w-full rounded border border-outline-variant bg-surface-container-lowest p-3 outline-none transition-colors focus:border-secondary"
+            className="border-outline-variant bg-surface-container-lowest focus:border-secondary w-full rounded border p-3 transition-colors outline-none"
             id="user_name"
             name="user_name"
           />
@@ -53,14 +53,14 @@ export default function SendForm() {
         <div>
           <label
             htmlFor="user_phone"
-            className="mb-2 block text-[13px] font-semibold uppercase tracking-wider text-on-surface-variant"
+            className="text-on-surface-variant mb-2 block text-[13px] font-semibold tracking-wider uppercase"
           >
-            ایمیل یا شماره تماس
+            {en ? 'Email or phone number' : 'ایمیل یا شماره تماس'}
           </label>
           <input
             required
             type="text"
-            className="w-full rounded border border-outline-variant bg-surface-container-lowest p-3 outline-none transition-colors focus:border-secondary"
+            className="border-outline-variant bg-surface-container-lowest focus:border-secondary w-full rounded border p-3 transition-colors outline-none"
             id="user_phone"
             name="user_phone"
           />
@@ -69,25 +69,29 @@ export default function SendForm() {
       <div>
         <label
           htmlFor="message"
-          className="mb-2 block text-[13px] font-semibold uppercase tracking-wider text-on-surface-variant"
+          className="text-on-surface-variant mb-2 block text-[13px] font-semibold tracking-wider uppercase"
         >
-          پیام شما
+          {en ? 'Your message' : 'پیام شما'}
         </label>
         <textarea
           required
           id="message"
           name="message"
           rows={4}
-          className="w-full rounded border border-outline-variant bg-surface-container-lowest p-3 outline-none transition-colors focus:border-secondary"
+          className="border-outline-variant bg-surface-container-lowest focus:border-secondary w-full rounded border p-3 transition-colors outline-none"
         />
       </div>
       <button
         type="submit"
-        className="w-full rounded bg-primary-container py-4 text-[13px] font-semibold uppercase tracking-wider text-on-primary-container transition-colors hover:bg-primary hover:text-on-primary"
+        className="bg-primary-container text-on-primary-container hover:bg-primary hover:text-on-primary w-full rounded py-4 text-[13px] font-semibold tracking-wider uppercase transition-colors"
       >
-        ارسال پیام
+        {en ? 'Send message' : 'ارسال پیام'}
       </button>
-      {status && <p className="mt-2 text-secondary">{status}</p>}
+      {status && (
+        <p role="status" className="text-secondary mt-2">
+          {status}
+        </p>
+      )}
     </form>
   )
 }

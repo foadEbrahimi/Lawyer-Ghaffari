@@ -139,7 +139,7 @@ body {
   isolation: isolate;
   background: var(--ink);
   color: var(--paper);
-  min-height: clamp(460px, 94svh, 1060px);
+  min-height: max(460px, 100dvh);
   display: grid;
   align-items: center;
   padding: clamp(106px, 15svh, 134px) var(--edge) 64px;
@@ -212,7 +212,7 @@ body {
 }
 @media(max-width: 680px) {
   .mast div { font-size: clamp(12px,3.5vw,15px) }
-  #hero { min-height: max(520px,96svh); align-items: end; padding-bottom: 60px }
+  #hero { min-height: max(520px,100dvh); align-items: end; padding-bottom: 60px }
   .portrait { width: 100%; top: 105px; bottom: 115px; mask-image: linear-gradient(transparent,black 18%,black 50%,transparent 98%) }
   .signature h1 { font-size: clamp(40px,12vw,68px); display: flex; gap: .22em }
   .signature span { padding: 0 }
@@ -244,6 +244,46 @@ body {
 @media (min-width: 681px) and (max-height: 520px) {
   .signature h1 { font-size: min(6vw, 11svh); display: flex; gap: .25em }
   .signature span { padding: 0 }
-  #hero { min-height: max(320px, 96svh); padding-bottom: 35px }
+  #hero { min-height: max(320px, 100dvh); padding-bottom: 35px }
   #hero small { font-size: 10px; bottom: 14px }
+}
+
+#footer .office-hours {
+  color: #fffaf1;
+  background: #142940;
+  border-color: #42566d;
+}
+#footer .office-hours p { color: #fffaf1 }
+.nav-actions, .locale { display: inline-flex; align-items: center; gap: 14px }
+.mast .locale {
+  border: 1px solid #ffffff70;
+  border-radius: 40px;
+  gap: 2px;
+  padding: 3px;
+  text-decoration: none;
+  background: #07162d80;
+}
+.locale span { display: grid; place-items: center; width: 31px; height: 29px; font-size: 12px }
+.locale .active { background: var(--paper); color: var(--ink); border-radius: 30px }
+html:lang(en) .practice { font-family: Arial, sans-serif }
+html:lang(en) :is(h1,h2,h3) { font-family: Georgia, serif; line-height: 1.13 }
+html:lang(en) .signature h1 { font-size: clamp(48px,min(7.7vw,14vh),115px); font-weight: 400 }
+html:lang(en) .signature svg { transform: scaleX(-1) }
+html:lang(en) #hero small { font: 600 16px var(--font-vazir); letter-spacing: normal }
+html:lang(en) .practice::before, html:lang(en) .spread h2::after { transform-origin: left }
+html:lang(en) .spread h2 { font-size: clamp(28px,3.45vw,52px) }
+html:lang(en) #footer .grid > div { min-width: 0 }
+@media (min-width: 681px) {
+  html:lang(en) .portrait { left: auto; right: 0; mask-image: linear-gradient(to left, black 55%, transparent) }
+  html:lang(en) #hero small { left: auto; right: var(--edge) }
+}
+@media (max-width: 680px) {
+  .nav-actions { gap: 8px }
+  .mast .pill { font-size: 12px; padding: .75em 1em }
+  .mast { column-gap: 5px }
+  html:lang(en) .signature h1 { font-size: 10.4vw }
+  html:lang(en) #hero small { font-size: 13px }
+}
+@media (min-width:681px) and (max-height:520px) {
+  html:lang(en) .signature h1 { font-size: min(5.4vw,11svh) }
 }
