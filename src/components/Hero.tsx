@@ -1,3 +1,4 @@
+import PracticeAreas from './PracticeAreas'
 import Image from 'next/image'
 import { ArrowDownLeft } from 'lucide-react'
 
@@ -18,6 +19,7 @@ export default function Hero({ en }: { en: boolean }) {
         <h1 id="name">
           {en ? 'Marzieh' : 'مرضیه'} <span>{en ? 'Ghaffari' : 'غفاری'}</span>
         </h1>
+        <PracticeAreas en={en} />
         <a href="#biography">
           {en ? 'About me' : 'آشنایی با من'} <ArrowDownLeft aria-hidden />
         </a>

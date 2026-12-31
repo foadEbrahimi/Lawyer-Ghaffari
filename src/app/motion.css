@@ -211,3 +211,45 @@
 
 /* Keep animated elements out of scroll restoration on reload. */
 .practice .mast, .practice #hero { overflow-anchor: none }
+
+/* One fixed grid cell keeps the hero still as the four labels rotate. */
+.area-cycle {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  margin-block: 0 1.1rem;
+  color: #bed9f3;
+  font-size: clamp(15px, 1.35vw, 20px);
+}
+.area-cycle ul { display: grid; overflow: hidden; line-height: 2 }
+.area-cycle li { grid-area: 1 / 1; opacity: 0 }
+.area-cycle li:first-child { opacity: 1 }
+.area-cycle button {
+  display: grid;
+  place-items: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid #bed9f380;
+  cursor: pointer;
+}
+.area-cycle button:hover { background: #bed9f324 }
+@keyframes mg-area {
+  0% { opacity: 0; transform: translateY(100%) }
+  3%, 24% { opacity: 1; transform: translateY(0) }
+  27%, 100% { opacity: 0; transform: translateY(-100%) }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .area-cycle li { animation: mg-area 16s cubic-bezier(.2,.75,.22,1) infinite both }
+  .area-cycle[data-paused="true"] li { animation-play-state: paused }
+}
+@media (prefers-reduced-motion: reduce) {
+  .area-cycle button { display: none }
+  .area-cycle ul { display: flex; flex-wrap: wrap; max-width: min(36vw, 370px); gap: 0 .45em }
+  .area-cycle li { opacity: 1 }
+  .area-cycle li + li::before { content: '· '; }
+  @media (max-width: 680px) { .area-cycle ul { max-width: 86vw } }
+}
+@media (max-width: 680px), (max-height: 550px) {
+  .area-cycle { margin-bottom: .5rem; font-size: 14px }
+}
