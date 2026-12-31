@@ -18,7 +18,7 @@ export default function Footer() {
                 width={64}
                 height={64}
                 alt="لوگو مرضیه غفاری"
-                src="/images/logo.png"
+                src="/images/mg.svg"
                 className="h-full w-auto object-contain"
               />
             </div>
@@ -88,11 +88,11 @@ export default function Footer() {
               <li className="flex items-center gap-3">
                 <Phone className="text-secondary text-xl" />
                 <a
-                  href="tel:+9802177935324"
+                  href="tel:+982177935324"
                   dir="ltr"
                   className="text-on-surface-variant text-[16px] leading-[26px] font-normal"
                 >
-                  +9802177935324
+                  +982177935324
                 </a>
               </li>
               <li className="flex items-center gap-3">
@@ -114,7 +114,7 @@ export default function Footer() {
                 شنبه تا چهارشنبه:
               </p>
               <p className="text-on-surface text-[20px] leading-[28px] font-semibold">
-                ۹ صبح تا 4 عصر
+                ۹ صبح تا ۴ عصر
               </p>
               <div className="bg-outline-variant/30 my-3 h-px"></div>
               <p className="text-on-surface-variant text-[16px] leading-[26px] font-normal">

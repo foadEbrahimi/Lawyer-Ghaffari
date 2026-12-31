@@ -36,11 +36,11 @@ export default function Contact() {
                   </h4>
                   <div className="flex flex-col">
                     <a
-                      href="tel:+9802177935324"
+                      href="tel:+982177935324"
                       dir="ltr"
                       className="text-on-surface-variant text-[16px] leading-[26px] font-normal"
                     >
-                      +9802177935324
+                      +982177935324
                     </a>
                     <a
                       href="tel:+989122409217"
@@ -50,11 +50,11 @@ export default function Contact() {
                       +989122409217
                     </a>
                     <a
-                      href="tel:+49015906105113"
+                      href="tel:+4915906105113"
                       dir="ltr"
                       className="text-on-surface-variant text-[16px] leading-[26px] font-normal"
                     >
-                      +49015906105113
+                      +4915906105113
                     </a>
                   </div>
                 </div>
@@ -66,7 +66,7 @@ export default function Contact() {
                     ساعات کاری
                   </h4>
                   <p className="text-on-surface-variant text-[16px] leading-[26px] font-normal">
-                    شنبه تا چهارشنبه: ۹ صبح تا 4 عصر
+                    شنبه تا چهارشنبه: ۹ صبح تا ۴ عصر
                   </p>
                 </div>
               </div>
@@ -77,14 +77,14 @@ export default function Contact() {
                     ایمیل
                   </h4>
                   <p className="text-on-surface-variant text-[16px] leading-[26px] font-normal">
-                    Info@marziehghafari.com
+                    <a href="mailto:Info@marziehghafari.com">Info@marziehghafari.com</a>
                   </p>
                 </div>
               </div>
             </div>
           </div>
           {/* Contact Form */}
-          <div className="border-outline-variant/20 bg-surface-container-low rounded border p-8 md:col-span-7">
+          <div className="min-w-0 md:col-span-7">
             <SendForm />
           </div>
         </div>

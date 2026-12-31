@@ -11,16 +11,16 @@ import Testimonials from '@/components/Testimonials'
 
 export default function page() {
   return (
-    <div>
+    <div className="practice">
       <Navbar />
       <main>
         <Hero />
-        <StatsBar />
         <Services />
         <Biography />
-        <ContactCTA />
+        <StatsBar />
         <SuccessCases />
         <Testimonials />
+        <ContactCTA />
         <Contact />
       </main>
       <Footer />
