@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 
-import { vazir } from '@/font'
+import { gofteh } from '@/font'
 import '../globals.css'
 
 const title = 'Marzieh Ghaffari | Attorney at Law in Tehran'
@@ -37,7 +37,7 @@ export default function RootLayout({
       <head>
         <meta name="theme-color" content="#0d1c32" />
       </head>
-      <body className={`antialiased ${vazir.variable}`}>{children}</body>
+      <body className={`antialiased ${gofteh.variable}`}>{children}</body>
     </html>
   )
 }

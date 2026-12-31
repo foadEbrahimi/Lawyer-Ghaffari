@@ -5,7 +5,7 @@ html {
   scroll-behavior: smooth;
 }
 body {
-  font-family: var(--font-vazir), sans-serif;
+  font-family: var(--font-peyda, Arial), sans-serif;
 }
 ::-webkit-inner-spin-button {
   display: none;
@@ -269,7 +269,7 @@ html:lang(en) .practice { font-family: Arial, sans-serif }
 html:lang(en) :is(h1,h2,h3) { font-family: Georgia, serif; line-height: 1.13 }
 html:lang(en) .signature h1 { font-size: clamp(48px,min(7.7vw,14vh),115px); font-weight: 400 }
 html:lang(en) .signature svg { transform: scaleX(-1) }
-html:lang(en) #hero small { font: 600 16px var(--font-vazir); letter-spacing: normal }
+html:lang(en) #hero small { font: 900 16px var(--font-gofteh), sans-serif; letter-spacing: normal }
 html:lang(en) .practice::before, html:lang(en) .spread h2::after { transform-origin: left }
 html:lang(en) .spread h2 { font-size: clamp(28px,3.45vw,52px) }
 html:lang(en) #footer .grid > div { min-width: 0 }
@@ -287,3 +287,13 @@ html:lang(en) #footer .grid > div { min-width: 0 }
 @media (min-width:681px) and (max-height:520px) {
   html:lang(en) .signature h1 { font-size: min(5.4vw,11svh) }
 }
+
+html[lang="fa"] .signature h1 {
+  font-family: var(--font-gofteh), var(--font-peyda), sans-serif;
+  font-weight: 900;
+}
+html[lang="fa"] :is(.mast, .pill, .signature p, .signature a, .credentials, button, label) {
+  font-weight: 500;
+}
+html[lang="fa"] :is(h2, h3, h4, summary, strong) { font-weight: 700 }
+.locale [lang="fa"] { font-family: var(--font-peyda, var(--font-gofteh)), sans-serif }

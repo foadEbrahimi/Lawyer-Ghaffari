@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 
-import { vazir } from '@/font'
+import { gofteh, peyda } from '@/font'
 import '../globals.css'
 
 export const metadata: Metadata = {
@@ -88,7 +88,7 @@ export default function RootLayout({
       <head>
         <meta name="theme-color" content="#0d1c32" />
       </head>
-      <body className={`antialiased ${vazir.variable}`}>{children}</body>
+      <body className={`antialiased ${gofteh.variable} ${peyda.variable}`}>{children}</body>
     </html>
   )
 }
