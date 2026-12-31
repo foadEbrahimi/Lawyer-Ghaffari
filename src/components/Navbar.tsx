@@ -1,35 +1,43 @@
 import Image from 'next/image'
-import Link from 'next/link'
 
-import NavbarMobile from './NavbarMobile'
-import NavLinks from './NavLinks'
-
-export default function Navbar() {
+export default function Navbar({ en }: { en: boolean }) {
   return (
-    <nav
-      className="bg-surface border-outline-variant sticky top-0 z-50 border-b"
-      aria-label="ناوبری اصلی"
-    >
-      <div className="mx-auto flex max-w-[1200px] items-center justify-between px-6 py-4">
-        <Link href="/" className="block h-12 w-auto">
-          <Image
-            unoptimized
-            width={35}
-            height={35}
-            alt="لوگو مرضیه غفاری"
-            src="/images/logo.png"
-            className="h-full w-auto object-contain"
-          />
-        </Link>
-        <NavLinks />
-        <a
-          href="#contact"
-          className="bg-secondary text-on-secondary hover:bg-on-secondary-fixed hover:text-secondary-fixed rounded px-6 py-2 text-[13px] font-semibold tracking-wider uppercase transition-colors"
-        >
-          درخواست مشاوره
-        </a>
-        <NavbarMobile />
+    <nav className="mast" aria-label={en ? 'Main navigation' : 'ناوبری اصلی'}>
+      <a href="#hero">
+        <Image
+          unoptimized
+          src="/images/mg.svg"
+          width={102}
+          height={58}
+          alt={en ? 'Marzieh Ghaffari' : 'مرضیه غفاری'}
+        />
+      </a>
+      <div>
+        <a href="#biography">{en ? 'About' : 'درباره من'}</a>
+        <a href="#services">{en ? 'Services' : 'خدمات'}</a>
+        <a href="#success-cases">{en ? 'Cases' : 'پرونده‌ها'}</a>
+        <a href="#testimonials">{en ? 'Reviews' : 'دیدگاه‌ها'}</a>
+        <a href="#contact">{en ? 'Contact' : 'تماس'}</a>
       </div>
+      <span className="nav-actions">
+        <a
+          href={en ? '/' : '/en'}
+          className="locale"
+          dir="ltr"
+          hrefLang={en ? 'fa' : 'en'}
+          aria-label={en ? 'Switch to Persian' : 'تغییر زبان به انگلیسی'}
+        >
+          <span className={en ? '' : 'active'} lang="fa">
+            فا
+          </span>
+          <span className={en ? 'active' : ''} lang="en">
+            EN
+          </span>
+        </a>
+        <a className="pill" href="#contact">
+          {en ? 'Consultation' : 'درخواست مشاوره'}
+        </a>
+      </span>
     </nav>
   )
 }
