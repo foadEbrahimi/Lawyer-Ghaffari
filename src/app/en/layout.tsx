@@ -18,13 +18,13 @@ export const metadata: Metadata = {
     url: '/en',
     locale: 'en_US',
     type: 'website',
-    images: [{ url: '/images/lawyer.webp', alt: 'Marzieh Ghaffari' }],
+    images: [{ url: '/images/og-en.webp', alt: 'Marzieh Ghaffari' }],
   },
   twitter: {
     card: 'summary_large_image',
     title,
     description,
-    images: ['/images/lawyer.webp'],
+    images: ['/images/og-en.webp'],
   },
 }
 

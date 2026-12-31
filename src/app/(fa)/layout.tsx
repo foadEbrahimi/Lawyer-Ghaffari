@@ -70,6 +70,9 @@ export const metadata: Metadata = {
       'max-snippet': -1,
     },
   },
+  icons: {
+    icon: '/images/mg.svg',
+  },
   verification: {
     google: 'your-google-verification-code',
   },
