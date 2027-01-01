@@ -27,7 +27,7 @@ export const metadata: Metadata = {
     address: false,
     telephone: false,
   },
-  metadataBase: new URL('https://www.marziehghafari.com'),
+  metadataBase: new URL('https://marziehghafari.com'),
   alternates: {
     canonical: '/',
     languages: { fa: '/', en: '/en' },
@@ -36,15 +36,16 @@ export const metadata: Metadata = {
     title: 'مرضیه غفاری | وکیل پایه یک دادگستری و مشاور حقوقی',
     description:
       'وکالت و مشاوره حقوقی تخصصی در دعاوی حقوقی و کیفری، ملکی، خانواده و تجاری.',
-    url: 'https://www.marziehghafari.com',
+    url: 'https://marziehghafari.com',
     siteName: 'دفتر وکالت مرضیه غفاری',
     locale: 'fa_IR',
     type: 'website',
     images: [
       {
         url: '/images/og-fa.webp',
-        width: 1023,
-        height: 1537,
+        width: 1536,
+        height: 806,
+        type: 'image/webp',
         alt: 'مرضیه غفاری - وکیل پایه یک دادگستری',
       },
     ],

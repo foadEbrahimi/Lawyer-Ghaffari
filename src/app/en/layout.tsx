@@ -8,7 +8,7 @@ const title = 'Marzieh Ghaffari | Attorney at Law in Tehran'
 const description =
   'Legal advice and representation in real estate, commercial, family and criminal matters in Tehran.'
 export const metadata: Metadata = {
-  metadataBase: new URL('https://www.marziehghafari.com'),
+  metadataBase: new URL('https://marziehghafari.com'),
   title,
   description,
   alternates: { canonical: '/en', languages: { fa: '/', en: '/en' } },
@@ -18,7 +18,15 @@ export const metadata: Metadata = {
     url: '/en',
     locale: 'en_US',
     type: 'website',
-    images: [{ url: '/images/og-en.webp', alt: 'Marzieh Ghaffari' }],
+    images: [
+      {
+        url: '/images/og-en.webp',
+        width: 1536,
+        height: 806,
+        type: 'image/webp',
+        alt: 'Marzieh Ghaffari',
+      },
+    ],
   },
   twitter: {
     card: 'summary_large_image',
